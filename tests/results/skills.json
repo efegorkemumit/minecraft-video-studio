@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "codex_source": "codex/skills/minecraft-video-studio",
+  "claude_source": "claude/skills/minecraft-video-studio",
+  "validator": "skill-creator/scripts/quick_validate.py",
+  "project_install": true,
+  "wrapper_doctor": true,
+  "agent_session_invocation": "not_tested",
+  "claude_wrapper_project_validation": true,
+  "project_reference_updated": "All five recipe types documented in both source and installed skills; ZIP CRC rechecked",
+  "github_distribution": {
+    "codex_structure": "passed",
+    "claude_structure": "passed",
+    "project_installation": "passed",
+    "codex_wrapper_validate": "passed",
+    "claude_wrapper_validate": "passed",
+    "explicit_relative_root": "passed",
+    "new_assistant_session": "not_tested"
+  }
+}

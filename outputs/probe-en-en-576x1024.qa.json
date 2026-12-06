@@ -1,0 +1,25 @@
+{
+  "file": "probe-en-en-576x1024.mp4",
+  "sha256": "501c35da88811d464458e637776a31d65a5deb39e1ad2579cbfb60002f5cb860",
+  "full_decode": true,
+  "frames": 240,
+  "duration": 8.0,
+  "width": 576,
+  "height": 1024,
+  "fps": "30/1",
+  "audio_duration": 8.0,
+  "source_duration": 8.0,
+  "shot_count": 1,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 240,
+      "sha256": "2dfaccef4babdbdc292e4174497a9667599994633a6f82febd7e03084c9b2ddf"
+    }
+  ],
+  "technical": "passed",
+  "visual": "pending",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested"
+}

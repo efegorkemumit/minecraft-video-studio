@@ -1,0 +1,39 @@
+{
+  "id": "chapter-example",
+  "language": "en",
+  "continuity_id": "probe-v1",
+  "output": "outputs/chapter-example.mp4",
+  "stress_test": true,
+  "chapters": [
+    {
+      "title": "English probe",
+      "video": "outputs/probe-en-en-576x1024.mp4",
+      "qa": "outputs/probe-en-en-576x1024.qa.json",
+      "language": "en",
+      "continuity_id": "probe-v1",
+      "state_in": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "state_out": {
+        "scene": "town",
+        "actor": "grandpa"
+      }
+    },
+    {
+      "title": "English probe",
+      "video": "outputs/probe-en-en-576x1024.mp4",
+      "qa": "outputs/probe-en-en-576x1024.qa.json",
+      "language": "en",
+      "continuity_id": "probe-v1",
+      "state_in": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "state_out": {
+        "scene": "town",
+        "actor": "grandpa"
+      }
+    }
+  ]
+}

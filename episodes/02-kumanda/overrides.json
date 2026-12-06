@@ -1,0 +1,150 @@
+{
+  "shot-013": {
+    "type": "reading_table",
+    "purpose": "Keep both hands in contact with the newspaper."
+  },
+  "shot-042": {
+    "type": "writing_table",
+    "camera_position": [
+      1.2,
+      -2.6,
+      2.95
+    ],
+    "camera_target": [
+      0,
+      -0.35,
+      1.65
+    ],
+    "camera_lens": 46,
+    "purpose": "Show grandmother writing on paper, with hands and pencil meeting the tabletop."
+  },
+  "shot-009": {
+    "type": "scene_details",
+    "purpose": "Give the television presenter a visible face while preserving the mute joke.",
+    "boxes": [
+      {
+        "name": "TV eye white",
+        "position": [
+          -2.71,
+          2.032,
+          1.92
+        ],
+        "size": [
+          0.095,
+          0.008,
+          0.085
+        ],
+        "color": "#fff3d7"
+      },
+      {
+        "name": "TV pupil",
+        "position": [
+          -2.71,
+          2.025,
+          1.92
+        ],
+        "size": [
+          0.043,
+          0.006,
+          0.055
+        ],
+        "color": "#273038"
+      },
+      {
+        "name": "TV brow",
+        "position": [
+          -2.71,
+          2.023,
+          2.0
+        ],
+        "size": [
+          0.12,
+          0.008,
+          0.018
+        ],
+        "color": "#493328"
+      },
+      {
+        "name": "TV eye white",
+        "position": [
+          -2.49,
+          2.032,
+          1.92
+        ],
+        "size": [
+          0.095,
+          0.008,
+          0.085
+        ],
+        "color": "#fff3d7"
+      },
+      {
+        "name": "TV pupil",
+        "position": [
+          -2.49,
+          2.025,
+          1.92
+        ],
+        "size": [
+          0.043,
+          0.006,
+          0.055
+        ],
+        "color": "#273038"
+      },
+      {
+        "name": "TV brow",
+        "position": [
+          -2.49,
+          2.023,
+          2.0
+        ],
+        "size": [
+          0.12,
+          0.008,
+          0.018
+        ],
+        "color": "#493328"
+      },
+      {
+        "name": "TV hair",
+        "position": [
+          -2.6,
+          2.025,
+          2.12
+        ],
+        "size": [
+          0.46,
+          0.015,
+          0.065
+        ],
+        "color": "#493328"
+      },
+      {
+        "name": "TV mouth",
+        "position": [
+          -2.6,
+          2.024,
+          1.76
+        ],
+        "size": [
+          0.15,
+          0.008,
+          0.026
+        ],
+        "color": "#714b43"
+      }
+    ],
+    "move": {
+      "TV mute": [
+        -2.07,
+        2.02,
+        2.02
+      ]
+    }
+  },
+  "shot-026": {
+    "type": "sit_up",
+    "purpose": "Keep legs on the mattress and raise the upper body from the hips."
+  }
+}

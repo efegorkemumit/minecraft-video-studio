@@ -1,0 +1,92 @@
+{
+  "scope": "All 48 and 54 scene previews; reference contact sheets; full-resolution benchmark motion; early encoded scene midframes.",
+  "corrections": [
+    {
+      "problem": "Bed camera above ceiling caused obstructed views",
+      "fix": "Camera lowered inside bedroom",
+      "evidence": "build/02-kumanda/preview/shot-011/preview.png"
+    },
+    {
+      "problem": "Eyes projected like goggles; worried brows pointed in the wrong direction",
+      "fix": "Facial surfaces flattened and brow sign corrected",
+      "evidence": "inspection/production-check-1.jpg"
+    },
+    {
+      "problem": "Crawl head faced down and intersected table area",
+      "fix": "Lower torso and counter-rotate head; shared hand contact targets",
+      "evidence": "inspection/benchmark-motion.jpg"
+    },
+    {
+      "problem": "Handoff remote was obscured",
+      "fix": "One shared prop and world-space arm targets; closer hand camera",
+      "evidence": "build/02-kumanda/preview/shot-037/preview.png"
+    },
+    {
+      "problem": "Story numerals and two phrases were incorrectly recognized in synthetic speech",
+      "fix": "Numerals spelled out; two small wording adaptations; selective re-synthesis",
+      "evidence": "tests/results/audio-machine.json"
+    },
+    {
+      "problem": "German probe pronunciation mismatch",
+      "fix": "Alternative seed selected; new ASR transcript matches full sentence",
+      "evidence": "build/probe-de/audio/de/speech-qa.json"
+    },
+    {
+      "problem": "Writing action lacked visible paper and contact with table",
+      "fix": "Isolated writing_table recipe with paper, pencil, arm targets and closer camera",
+      "evidence": "build/02-kumanda/overrides/shot-042/preview.png"
+    },
+    {
+      "problem": "Newspaper lacked hand contact",
+      "fix": "Both hands now reach the newspaper corners in isolated reading_table recipes",
+      "evidence": "build/01-cizgiler/overrides/shot-015/preview.png"
+    },
+    {
+      "problem": "Grandfather seated without supporting foreground bench",
+      "fix": "Added a bench at the seated character position",
+      "evidence": "inspection/override-release-review.jpg"
+    },
+    {
+      "problem": "TV presenter face had no eyes or mouth",
+      "fix": "Added facial geometry and moved the mute marker to the side",
+      "evidence": "inspection/override-release-review.jpg"
+    },
+    {
+      "problem": "No-line label overlapped mother forehead",
+      "fix": "Removed the redundant label while retaining the spoken Evet card and visible unmarked forehead",
+      "evidence": "inspection/override-release-review.jpg"
+    },
+    {
+      "problem": "Bed rise rotated the entire character rigidly around its feet",
+      "fix": "Isolated hip rotation keeps legs on the mattress while torso rises and hands contact the bed",
+      "evidence": "inspection/sit-up-final.jpg"
+    },
+    {
+      "problem": "Mother slid behind the table and then walked partly out of frame",
+      "fix": "Actual gait, a path behind the chairs, and the existing walk camera tracking keep the actor framed",
+      "evidence": "inspection/blocking-walk-final.jpg"
+    },
+    {
+      "problem": "Fallen towel was outside the mirror insert frame",
+      "fix": "Moved the towel into the visible floor area and matched its stripes to the earlier covered mirror",
+      "evidence": "build/01-cizgiler/review/compare-6.jpg"
+    },
+    {
+      "problem": "Mother intersected the mattress in the final bedside remote scene",
+      "fix": "Changed only shot 51 character position and heading; re-rendered the shot and reassembled the film",
+      "evidence": "build/02-kumanda/review/compare-7.jpg"
+    },
+    {
+      "problem": "Concat duration rounding produced a near-30 rather than exact-30 average fps in the first mux",
+      "fix": "Explicit per-scene durations derived from frame count, 30000 Hz output timebase and exact per-packet timestamp validation; video bitstream unchanged",
+      "evidence": "tests/results/timing.json"
+    }
+  ],
+  "remaining_limits": [
+    "Approximate letter-based mouth motion, not phoneme-aligned lip sync",
+    "Source geometry and camera paths are approximated",
+    "Single synthetic narrator for each full film",
+    "Normal-speed full playback and listening have not been performed"
+  ],
+  "final_review": "Both encoded films reviewed by shot midframes, paired source frames and selected motion strips; normal-speed full playback and listening not performed"
+}

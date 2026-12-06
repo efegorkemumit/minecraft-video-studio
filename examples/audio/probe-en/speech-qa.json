@@ -1,0 +1,24 @@
+{
+  "lines": [
+    {
+      "id": "line-001",
+      "text": "In this town, every lie leaves a red line on your forehead. And that line never disappears.",
+      "recognized": "In this town, every lie leaves a red line on your forehead and that line never disappears.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.0,
+      "trim_start": 0,
+      "trim_end": 6.55,
+      "raw_sha256": "ec98386b5b0874b5fe5a123e3a156ef489fdb2288d9e934cd5e9f8191e45da5e",
+      "source_start": 0.0,
+      "source_end": 8.0,
+      "start": 0.0,
+      "end": 8.0,
+      "listening": "not_performed"
+    }
+  ],
+  "requires_retry": [],
+  "listening": "not_performed"
+}

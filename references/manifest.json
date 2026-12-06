@@ -1,0 +1,16 @@
+[
+  {
+    "file": "references/ssstik.io_1796497796984.mp4",
+    "original": "references/ssstik.io_1796497796984.mp4",
+    "sha256": "dc8e170f417b014352fab718f182ce0fbdab308927c2073effc8b57b84a15068",
+    "bytes": 4224912,
+    "role": "User-supplied reference for local reconstruction and comparison"
+  },
+  {
+    "file": "references/ssstik.io_1796499007996.mp4",
+    "original": "references/ssstik.io_1796499007996.mp4",
+    "sha256": "408542c8f0ea6d8fda125b96c7bc1cab48dd91d3dc1515558c3e6afb8bd54bb5",
+    "bytes": 4900882,
+    "role": "User-supplied reference for local reconstruction and comparison"
+  }
+]

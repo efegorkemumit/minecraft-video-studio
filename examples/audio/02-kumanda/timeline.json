@@ -1,0 +1,2051 @@
+{
+  "language": "tr",
+  "duration": 112.43333333333334,
+  "source_duration": 103.615986,
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      6.4,
+      7.185999999999999
+    ],
+    [
+      6.4,
+      7.185999999999999
+    ],
+    [
+      13.3,
+      15.283999999999999
+    ],
+    [
+      13.3,
+      15.283999999999999
+    ],
+    [
+      18.2,
+      21.589999999999996
+    ],
+    [
+      18.2,
+      21.589999999999996
+    ],
+    [
+      25.14,
+      29.127999999999997
+    ],
+    [
+      25.14,
+      29.127999999999997
+    ],
+    [
+      32.54,
+      36.69799999999999
+    ],
+    [
+      32.54,
+      36.69799999999999
+    ],
+    [
+      38.16,
+      42.395999999999994
+    ],
+    [
+      38.16,
+      42.395999999999994
+    ],
+    [
+      44.26,
+      48.495999999999995
+    ],
+    [
+      44.26,
+      48.495999999999995
+    ],
+    [
+      49.68,
+      54.257999999999996
+    ],
+    [
+      49.68,
+      54.257999999999996
+    ],
+    [
+      55.28,
+      60.419999999999995
+    ],
+    [
+      55.28,
+      60.419999999999995
+    ],
+    [
+      62.64,
+      67.78
+    ],
+    [
+      62.64,
+      67.78
+    ],
+    [
+      68.5,
+      74.07000000000001
+    ],
+    [
+      68.5,
+      74.07000000000001
+    ],
+    [
+      74.62,
+      80.248
+    ],
+    [
+      74.62,
+      80.248
+    ],
+    [
+      79.64,
+      85.268
+    ],
+    [
+      79.64,
+      85.268
+    ],
+    [
+      81.98,
+      88.07000000000001
+    ],
+    [
+      81.98,
+      88.07000000000001
+    ],
+    [
+      89.66,
+      96.56800000000001
+    ],
+    [
+      89.66,
+      96.56800000000001
+    ],
+    [
+      93.38,
+      101.162
+    ],
+    [
+      93.38,
+      101.162
+    ],
+    [
+      97.44,
+      106.25200000000001
+    ],
+    [
+      97.44,
+      106.25200000000001
+    ],
+    [
+      103.615986,
+      112.43333333333334
+    ]
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.20800000000000002,
+      "word": "Bu",
+      "line": "line-001"
+    },
+    {
+      "start": 0.20800000000000002,
+      "end": 0.608,
+      "word": "kasabada",
+      "line": "line-001"
+    },
+    {
+      "start": 0.608,
+      "end": 1.072,
+      "word": "herkesin",
+      "line": "line-001"
+    },
+    {
+      "start": 1.072,
+      "end": 1.232,
+      "word": "bir",
+      "line": "line-001"
+    },
+    {
+      "start": 1.232,
+      "end": 1.7280000000000002,
+      "word": "kumandası",
+      "line": "line-001"
+    },
+    {
+      "start": 1.7280000000000002,
+      "end": 1.936,
+      "word": "var.",
+      "line": "line-001"
+    },
+    {
+      "start": 2.352,
+      "end": 2.544,
+      "word": "Günde",
+      "line": "line-001"
+    },
+    {
+      "start": 2.544,
+      "end": 2.784,
+      "word": "bir",
+      "line": "line-001"
+    },
+    {
+      "start": 2.784,
+      "end": 2.992,
+      "word": "kere",
+      "line": "line-001"
+    },
+    {
+      "start": 2.992,
+      "end": 3.2960000000000003,
+      "word": "birine",
+      "line": "line-001"
+    },
+    {
+      "start": 3.2960000000000003,
+      "end": 3.776,
+      "word": "doğrultup",
+      "line": "line-001"
+    },
+    {
+      "start": 3.776,
+      "end": 4.256,
+      "word": "basıyorsun.",
+      "line": "line-001"
+    },
+    {
+      "start": 4.672,
+      "end": 4.912,
+      "word": "Gece",
+      "line": "line-001"
+    },
+    {
+      "start": 4.912,
+      "end": 5.2,
+      "word": "12",
+      "line": "line-001"
+    },
+    {
+      "start": 5.2,
+      "end": 5.392,
+      "word": "'ye",
+      "line": "line-001"
+    },
+    {
+      "start": 5.392,
+      "end": 5.616,
+      "word": "kadar",
+      "line": "line-001"
+    },
+    {
+      "start": 5.616,
+      "end": 5.888,
+      "word": "onun",
+      "line": "line-001"
+    },
+    {
+      "start": 5.888,
+      "end": 6.4159999999999995,
+      "word": "sesini",
+      "line": "line-001"
+    },
+    {
+      "start": 6.4159999999999995,
+      "end": 6.959999999999999,
+      "word": "duymuyorsun.",
+      "line": "line-001"
+    },
+    {
+      "start": 7.185999999999999,
+      "end": 7.537999999999999,
+      "word": "Annem",
+      "line": "line-002"
+    },
+    {
+      "start": 7.537999999999999,
+      "end": 7.729999999999999,
+      "word": "maç",
+      "line": "line-002"
+    },
+    {
+      "start": 7.729999999999999,
+      "end": 8.033999999999999,
+      "word": "günleri",
+      "line": "line-002"
+    },
+    {
+      "start": 8.033999999999999,
+      "end": 8.37,
+      "word": "babamı",
+      "line": "line-002"
+    },
+    {
+      "start": 8.37,
+      "end": 8.802,
+      "word": "kapatıyor.",
+      "line": "line-002"
+    },
+    {
+      "start": 9.218,
+      "end": 9.761999999999999,
+      "word": "Böğretmenim",
+      "line": "line-002"
+    },
+    {
+      "start": 9.761999999999999,
+      "end": 9.969999999999999,
+      "word": "her",
+      "line": "line-002"
+    },
+    {
+      "start": 9.969999999999999,
+      "end": 10.29,
+      "word": "sabah",
+      "line": "line-002"
+    },
+    {
+      "start": 10.29,
+      "end": 10.706,
+      "word": "sınıfın",
+      "line": "line-002"
+    },
+    {
+      "start": 10.706,
+      "end": 10.882,
+      "word": "en",
+      "line": "line-002"
+    },
+    {
+      "start": 10.882,
+      "end": 11.026,
+      "word": "çok",
+      "line": "line-002"
+    },
+    {
+      "start": 11.026,
+      "end": 11.553999999999998,
+      "word": "konuşanını.",
+      "line": "line-002"
+    },
+    {
+      "start": 11.825999999999999,
+      "end": 12.097999999999999,
+      "word": "Baba",
+      "line": "line-002"
+    },
+    {
+      "start": 12.097999999999999,
+      "end": 12.482,
+      "word": "annem",
+      "line": "line-002"
+    },
+    {
+      "start": 12.482,
+      "end": 12.578,
+      "word": "de",
+      "line": "line-002"
+    },
+    {
+      "start": 12.578,
+      "end": 13.073999999999998,
+      "word": "kimseyi",
+      "line": "line-002"
+    },
+    {
+      "start": 13.073999999999998,
+      "end": 13.617999999999999,
+      "word": "bulamazsa",
+      "line": "line-002"
+    },
+    {
+      "start": 13.617999999999999,
+      "end": 14.354,
+      "word": "televizyondaki",
+      "line": "line-002"
+    },
+    {
+      "start": 14.354,
+      "end": 14.69,
+      "word": "adama",
+      "line": "line-002"
+    },
+    {
+      "start": 14.69,
+      "end": 15.058,
+      "word": "basıyor.",
+      "line": "line-002"
+    },
+    {
+      "start": 15.283999999999999,
+      "end": 15.524,
+      "word": "Ama",
+      "line": "line-003"
+    },
+    {
+      "start": 15.524,
+      "end": 15.956,
+      "word": "o",
+      "line": "line-003"
+    },
+    {
+      "start": 15.956,
+      "end": 16.5,
+      "word": "saymıyor.",
+      "line": "line-003"
+    },
+    {
+      "start": 16.868,
+      "end": 17.06,
+      "word": "Ben",
+      "line": "line-003"
+    },
+    {
+      "start": 17.06,
+      "end": 17.54,
+      "word": "hattımı",
+      "line": "line-003"
+    },
+    {
+      "start": 17.54,
+      "end": 17.939999999999998,
+      "word": "hiç",
+      "line": "line-003"
+    },
+    {
+      "start": 17.939999999999998,
+      "end": 18.66,
+      "word": "kullanmadım.",
+      "line": "line-003"
+    },
+    {
+      "start": 18.868,
+      "end": 18.964,
+      "word": "Bir",
+      "line": "line-003"
+    },
+    {
+      "start": 18.964,
+      "end": 19.348,
+      "word": "sabah",
+      "line": "line-003"
+    },
+    {
+      "start": 19.348,
+      "end": 19.908,
+      "word": "uyandım.",
+      "line": "line-003"
+    },
+    {
+      "start": 20.148,
+      "end": 20.595999999999997,
+      "word": "Anneme",
+      "line": "line-003"
+    },
+    {
+      "start": 20.595999999999997,
+      "end": 21.235999999999997,
+      "word": "günaydın",
+      "line": "line-003"
+    },
+    {
+      "start": 21.235999999999997,
+      "end": 21.363999999999997,
+      "word": "dedim.",
+      "line": "line-003"
+    },
+    {
+      "start": 21.589999999999996,
+      "end": 22.069999999999997,
+      "word": "Bakmadı,",
+      "line": "line-004"
+    },
+    {
+      "start": 22.389999999999997,
+      "end": 22.853999999999996,
+      "word": "babamda",
+      "line": "line-004"
+    },
+    {
+      "start": 22.853999999999996,
+      "end": 23.221999999999998,
+      "word": "duymadı,",
+      "line": "line-004"
+    },
+    {
+      "start": 23.573999999999998,
+      "end": 23.957999999999995,
+      "word": "fırıncı,",
+      "line": "line-004"
+    },
+    {
+      "start": 24.149999999999995,
+      "end": 24.709999999999997,
+      "word": "servişçi,",
+      "line": "line-004"
+    },
+    {
+      "start": 24.885999999999996,
+      "end": 25.381999999999998,
+      "word": "öğretmenim",
+      "line": "line-004"
+    },
+    {
+      "start": 25.381999999999998,
+      "end": 25.573999999999998,
+      "word": "en",
+      "line": "line-004"
+    },
+    {
+      "start": 25.573999999999998,
+      "end": 25.877999999999997,
+      "word": "yakın",
+      "line": "line-004"
+    },
+    {
+      "start": 25.877999999999997,
+      "end": 26.389999999999997,
+      "word": "arkadaşım,",
+      "line": "line-004"
+    },
+    {
+      "start": 26.693999999999996,
+      "end": 26.917999999999996,
+      "word": "bütün",
+      "line": "line-004"
+    },
+    {
+      "start": 26.917999999999996,
+      "end": 27.621999999999996,
+      "word": "kasaba",
+      "line": "line-004"
+    },
+    {
+      "start": 27.621999999999996,
+      "end": 27.83,
+      "word": "beni",
+      "line": "line-004"
+    },
+    {
+      "start": 27.83,
+      "end": 28.405999999999995,
+      "word": "sessize",
+      "line": "line-004"
+    },
+    {
+      "start": 28.405999999999995,
+      "end": 28.901999999999997,
+      "word": "almıştı.",
+      "line": "line-004"
+    },
+    {
+      "start": 29.127999999999997,
+      "end": 29.367999999999995,
+      "word": "Bir",
+      "line": "line-005"
+    },
+    {
+      "start": 29.367999999999995,
+      "end": 29.799999999999997,
+      "word": "tuhaflık",
+      "line": "line-005"
+    },
+    {
+      "start": 29.799999999999997,
+      "end": 29.975999999999996,
+      "word": "daha",
+      "line": "line-005"
+    },
+    {
+      "start": 29.975999999999996,
+      "end": 30.247999999999998,
+      "word": "vardı.",
+      "line": "line-005"
+    },
+    {
+      "start": 30.615999999999996,
+      "end": 31.08,
+      "word": "Herkesin",
+      "line": "line-005"
+    },
+    {
+      "start": 31.08,
+      "end": 31.415999999999997,
+      "word": "gözü",
+      "line": "line-005"
+    },
+    {
+      "start": 31.415999999999997,
+      "end": 32.071999999999996,
+      "word": "uykusuzluktan",
+      "line": "line-005"
+    },
+    {
+      "start": 32.071999999999996,
+      "end": 32.632,
+      "word": "kızarmıştı.",
+      "line": "line-005"
+    },
+    {
+      "start": 32.919999999999995,
+      "end": 33.303999999999995,
+      "word": "Kapılara",
+      "line": "line-005"
+    },
+    {
+      "start": 33.303999999999995,
+      "end": 33.528,
+      "word": "yeni",
+      "line": "line-005"
+    },
+    {
+      "start": 33.528,
+      "end": 33.831999999999994,
+      "word": "kilit",
+      "line": "line-005"
+    },
+    {
+      "start": 33.831999999999994,
+      "end": 34.36,
+      "word": "takıyorlardı.",
+      "line": "line-005"
+    },
+    {
+      "start": 34.696,
+      "end": 34.93599999999999,
+      "word": "Annen",
+      "line": "line-005"
+    },
+    {
+      "start": 34.93599999999999,
+      "end": 35.144,
+      "word": "bana",
+      "line": "line-005"
+    },
+    {
+      "start": 35.144,
+      "end": 35.57599999999999,
+      "word": "sadece",
+      "line": "line-005"
+    },
+    {
+      "start": 35.57599999999999,
+      "end": 35.815999999999995,
+      "word": "bir",
+      "line": "line-005"
+    },
+    {
+      "start": 35.815999999999995,
+      "end": 36.135999999999996,
+      "word": "kağıt",
+      "line": "line-005"
+    },
+    {
+      "start": 36.135999999999996,
+      "end": 36.471999999999994,
+      "word": "uzattı.",
+      "line": "line-005"
+    },
+    {
+      "start": 36.69799999999999,
+      "end": 36.98599999999999,
+      "word": "12",
+      "line": "line-006"
+    },
+    {
+      "start": 36.98599999999999,
+      "end": 37.513999999999996,
+      "word": "olmadan",
+      "line": "line-006"
+    },
+    {
+      "start": 37.513999999999996,
+      "end": 37.88199999999999,
+      "word": "uyu",
+      "line": "line-006"
+    },
+    {
+      "start": 37.88199999999999,
+      "end": 38.45799999999999,
+      "word": "yazıyordu,",
+      "line": "line-006"
+    },
+    {
+      "start": 38.69799999999999,
+      "end": 38.82599999999999,
+      "word": "ta",
+      "line": "line-006"
+    },
+    {
+      "start": 38.82599999999999,
+      "end": 39.017999999999994,
+      "word": "ki",
+      "line": "line-006"
+    },
+    {
+      "start": 39.017999999999994,
+      "end": 39.209999999999994,
+      "word": "o",
+      "line": "line-006"
+    },
+    {
+      "start": 39.209999999999994,
+      "end": 39.56199999999999,
+      "word": "geceye",
+      "line": "line-006"
+    },
+    {
+      "start": 39.56199999999999,
+      "end": 39.785999999999994,
+      "word": "kadar.",
+      "line": "line-006"
+    },
+    {
+      "start": 40.24999999999999,
+      "end": 40.681999999999995,
+      "word": "Uyumadım.",
+      "line": "line-006"
+    },
+    {
+      "start": 41.001999999999995,
+      "end": 41.35399999999999,
+      "word": "Saat",
+      "line": "line-006"
+    },
+    {
+      "start": 41.35399999999999,
+      "end": 41.657999999999994,
+      "word": "12",
+      "line": "line-006"
+    },
+    {
+      "start": 41.657999999999994,
+      "end": 41.81799999999999,
+      "word": "'yi",
+      "line": "line-006"
+    },
+    {
+      "start": 41.81799999999999,
+      "end": 42.169999999999995,
+      "word": "geçti.",
+      "line": "line-006"
+    },
+    {
+      "start": 42.395999999999994,
+      "end": 43.02770802919707,
+      "word": "Dışarıdan",
+      "line": "line-007"
+    },
+    {
+      "start": 43.02770802919707,
+      "end": 43.238277372262765,
+      "word": "biri",
+      "line": "line-007"
+    },
+    {
+      "start": 43.238277372262765,
+      "end": 43.764700729927,
+      "word": "bağırdı.",
+      "line": "line-007"
+    },
+    {
+      "start": 44.16829197080291,
+      "end": 44.43150364963503,
+      "word": "Anne",
+      "line": "line-007"
+    },
+    {
+      "start": 44.43150364963503,
+      "end": 44.85264233576642,
+      "word": "kapıya",
+      "line": "line-007"
+    },
+    {
+      "start": 44.85264233576642,
+      "end": 45.11585401459853,
+      "word": "aç",
+      "line": "line-007"
+    },
+    {
+      "start": 45.11585401459853,
+      "end": 45.5545401459854,
+      "word": "dışarıda",
+      "line": "line-007"
+    },
+    {
+      "start": 45.5545401459854,
+      "end": 45.95813138686131,
+      "word": "kaldım.",
+      "line": "line-007"
+    },
+    {
+      "start": 46.11605839416058,
+      "end": 46.18624817518248,
+      "word": "O",
+      "line": "line-007"
+    },
+    {
+      "start": 46.18624817518248,
+      "end": 46.379270072992696,
+      "word": "benim",
+      "line": "line-007"
+    },
+    {
+      "start": 46.379270072992696,
+      "end": 46.90569343065693,
+      "word": "sesimdi",
+      "line": "line-007"
+    },
+    {
+      "start": 46.90569343065693,
+      "end": 47.18645255474452,
+      "word": "ama",
+      "line": "line-007"
+    },
+    {
+      "start": 47.18645255474452,
+      "end": 47.43211678832117,
+      "word": "ben",
+      "line": "line-007"
+    },
+    {
+      "start": 47.43211678832117,
+      "end": 48.256846715328464,
+      "word": "yatağımdaydım.",
+      "line": "line-007"
+    },
+    {
+      "start": 48.495999999999995,
+      "end": 48.864,
+      "word": "Meğer",
+      "line": "line-008"
+    },
+    {
+      "start": 48.864,
+      "end": 48.943999999999996,
+      "word": "o",
+      "line": "line-008"
+    },
+    {
+      "start": 48.943999999999996,
+      "end": 49.087999999999994,
+      "word": "şey",
+      "line": "line-008"
+    },
+    {
+      "start": 49.087999999999994,
+      "end": 49.263999999999996,
+      "word": "bir",
+      "line": "line-008"
+    },
+    {
+      "start": 49.263999999999996,
+      "end": 49.48799999999999,
+      "word": "gece",
+      "line": "line-008"
+    },
+    {
+      "start": 49.48799999999999,
+      "end": 49.775999999999996,
+      "word": "önce",
+      "line": "line-008"
+    },
+    {
+      "start": 49.775999999999996,
+      "end": 50.096,
+      "word": "benim",
+      "line": "line-008"
+    },
+    {
+      "start": 50.096,
+      "end": 50.592,
+      "word": "sesimle",
+      "line": "line-008"
+    },
+    {
+      "start": 50.592,
+      "end": 50.8,
+      "word": "bütün",
+      "line": "line-008"
+    },
+    {
+      "start": 50.8,
+      "end": 51.279999999999994,
+      "word": "kapıları",
+      "line": "line-008"
+    },
+    {
+      "start": 51.279999999999994,
+      "end": 51.696,
+      "word": "çalmış.",
+      "line": "line-008"
+    },
+    {
+      "start": 52.16,
+      "end": 52.495999999999995,
+      "word": "Herkes",
+      "line": "line-008"
+    },
+    {
+      "start": 52.495999999999995,
+      "end": 52.65599999999999,
+      "word": "de",
+      "line": "line-008"
+    },
+    {
+      "start": 52.65599999999999,
+      "end": 52.815999999999995,
+      "word": "beni",
+      "line": "line-008"
+    },
+    {
+      "start": 52.815999999999995,
+      "end": 53.071999999999996,
+      "word": "değil,",
+      "line": "line-008"
+    },
+    {
+      "start": 53.263999999999996,
+      "end": 53.35999999999999,
+      "word": "o",
+      "line": "line-008"
+    },
+    {
+      "start": 53.35999999999999,
+      "end": 53.504,
+      "word": "sesi",
+      "line": "line-008"
+    },
+    {
+      "start": 53.504,
+      "end": 54.032,
+      "word": "kapatmış.",
+      "line": "line-008"
+    },
+    {
+      "start": 54.257999999999996,
+      "end": 54.529999999999994,
+      "word": "Şimdi",
+      "line": "line-009"
+    },
+    {
+      "start": 54.529999999999994,
+      "end": 54.977999999999994,
+      "word": "saat",
+      "line": "line-009"
+    },
+    {
+      "start": 54.977999999999994,
+      "end": 55.361999999999995,
+      "word": "12",
+      "line": "line-009"
+    },
+    {
+      "start": 55.361999999999995,
+      "end": 55.489999999999995,
+      "word": "'yi",
+      "line": "line-009"
+    },
+    {
+      "start": 55.489999999999995,
+      "end": 55.986,
+      "word": "geçmişti.",
+      "line": "line-009"
+    },
+    {
+      "start": 56.273999999999994,
+      "end": 56.641999999999996,
+      "word": "Herkes",
+      "line": "line-009"
+    },
+    {
+      "start": 56.641999999999996,
+      "end": 57.05799999999999,
+      "word": "yeniden",
+      "line": "line-009"
+    },
+    {
+      "start": 57.05799999999999,
+      "end": 57.522,
+      "word": "duyuyordu.",
+      "line": "line-009"
+    },
+    {
+      "start": 57.76199999999999,
+      "end": 58.065999999999995,
+      "word": "Koşarak",
+      "line": "line-009"
+    },
+    {
+      "start": 58.065999999999995,
+      "end": 58.562,
+      "word": "indim.",
+      "line": "line-009"
+    },
+    {
+      "start": 58.69,
+      "end": 59.041999999999994,
+      "word": "Annem",
+      "line": "line-009"
+    },
+    {
+      "start": 59.041999999999994,
+      "end": 59.394,
+      "word": "çoktan",
+      "line": "line-009"
+    },
+    {
+      "start": 59.394,
+      "end": 59.76199999999999,
+      "word": "kapıya",
+      "line": "line-009"
+    },
+    {
+      "start": 59.76199999999999,
+      "end": 60.193999999999996,
+      "word": "yürüyordu.",
+      "line": "line-009"
+    },
+    {
+      "start": 60.419999999999995,
+      "end": 60.68406356413166,
+      "word": "Anne",
+      "line": "line-010"
+    },
+    {
+      "start": 60.68406356413166,
+      "end": 61.01414301929625,
+      "word": "açma,",
+      "line": "line-010"
+    },
+    {
+      "start": 61.212190692395,
+      "end": 61.377230419977295,
+      "word": "ben",
+      "line": "line-010"
+    },
+    {
+      "start": 61.377230419977295,
+      "end": 61.95486946651532,
+      "word": "buradayım.\"",
+      "line": "line-010"
+    },
+    {
+      "start": 61.95486946651532,
+      "end": 62.11990919409761,
+      "word": "derim.",
+      "line": "line-010"
+    },
+    {
+      "start": 62.466492622020425,
+      "end": 62.79657207718501,
+      "word": "Kapının",
+      "line": "line-010"
+    },
+    {
+      "start": 62.79657207718501,
+      "end": 63.374211123723036,
+      "word": "arkasındaki",
+      "line": "line-010"
+    },
+    {
+      "start": 63.374211123723036,
+      "end": 63.555754824063555,
+      "word": "de",
+      "line": "line-010"
+    },
+    {
+      "start": 63.555754824063555,
+      "end": 63.93534619750283,
+      "word": "aynısını",
+      "line": "line-010"
+    },
+    {
+      "start": 63.93534619750283,
+      "end": 64.11688989784335,
+      "word": "dedi.",
+      "line": "line-010"
+    },
+    {
+      "start": 64.41396140749148,
+      "end": 64.67802497162315,
+      "word": "Annem",
+      "line": "line-010"
+    },
+    {
+      "start": 64.67802497162315,
+      "end": 64.81005675368898,
+      "word": "bir",
+      "line": "line-010"
+    },
+    {
+      "start": 64.81005675368898,
+      "end": 65.0411123723042,
+      "word": "bana,",
+      "line": "line-010"
+    },
+    {
+      "start": 65.2721679909194,
+      "end": 65.35468785471055,
+      "word": "bir",
+      "line": "line-010"
+    },
+    {
+      "start": 65.35468785471055,
+      "end": 65.71777525539159,
+      "word": "kapıya",
+      "line": "line-010"
+    },
+    {
+      "start": 65.71777525539159,
+      "end": 66.04785471055618,
+      "word": "baktı.",
+      "line": "line-010"
+    },
+    {
+      "start": 66.36143019296253,
+      "end": 66.49346197502837,
+      "word": "Eli",
+      "line": "line-010"
+    },
+    {
+      "start": 66.49346197502837,
+      "end": 66.88955732122588,
+      "word": "kilidin",
+      "line": "line-010"
+    },
+    {
+      "start": 66.88955732122588,
+      "end": 67.54971623155504,
+      "word": "üzerindeydi.",
+      "line": "line-010"
+    },
+    {
+      "start": 67.78,
+      "end": 68.228,
+      "word": "Masadan",
+      "line": "line-011"
+    },
+    {
+      "start": 68.228,
+      "end": 68.772,
+      "word": "kumandasını",
+      "line": "line-011"
+    },
+    {
+      "start": 68.772,
+      "end": 69.156,
+      "word": "kaptım,",
+      "line": "line-011"
+    },
+    {
+      "start": 69.396,
+      "end": 69.796,
+      "word": "eline",
+      "line": "line-011"
+    },
+    {
+      "start": 69.796,
+      "end": 70.372,
+      "word": "verdim",
+      "line": "line-011"
+    },
+    {
+      "start": 70.372,
+      "end": 70.484,
+      "word": "ve",
+      "line": "line-011"
+    },
+    {
+      "start": 70.484,
+      "end": 70.9,
+      "word": "kendimi",
+      "line": "line-011"
+    },
+    {
+      "start": 70.9,
+      "end": 71.444,
+      "word": "gösterdim,",
+      "line": "line-011"
+    },
+    {
+      "start": 71.604,
+      "end": 72.164,
+      "word": "anlamadı",
+      "line": "line-011"
+    },
+    {
+      "start": 72.164,
+      "end": 72.884,
+      "word": "parmağının",
+      "line": "line-011"
+    },
+    {
+      "start": 72.884,
+      "end": 73.268,
+      "word": "üstüne",
+      "line": "line-011"
+    },
+    {
+      "start": 73.268,
+      "end": 73.46000000000001,
+      "word": "ben",
+      "line": "line-011"
+    },
+    {
+      "start": 73.46000000000001,
+      "end": 73.844,
+      "word": "bastım.",
+      "line": "line-011"
+    },
+    {
+      "start": 74.07000000000001,
+      "end": 74.31,
+      "word": "Ev",
+      "line": "line-012"
+    },
+    {
+      "start": 74.31,
+      "end": 74.438,
+      "word": "bir",
+      "line": "line-012"
+    },
+    {
+      "start": 74.438,
+      "end": 74.694,
+      "word": "anda",
+      "line": "line-012"
+    },
+    {
+      "start": 74.694,
+      "end": 74.95,
+      "word": "onun",
+      "line": "line-012"
+    },
+    {
+      "start": 74.95,
+      "end": 75.206,
+      "word": "için",
+      "line": "line-012"
+    },
+    {
+      "start": 75.206,
+      "end": 76.022,
+      "word": "sessizleşti.",
+      "line": "line-012"
+    },
+    {
+      "start": 76.34200000000001,
+      "end": 76.80600000000001,
+      "word": "Dışarıdaki",
+      "line": "line-012"
+    },
+    {
+      "start": 76.80600000000001,
+      "end": 77.36600000000001,
+      "word": "bağırıyordu,",
+      "line": "line-012"
+    },
+    {
+      "start": 77.542,
+      "end": 78.022,
+      "word": "duymuyordu.",
+      "line": "line-012"
+    },
+    {
+      "start": 78.47000000000001,
+      "end": 78.59800000000001,
+      "word": "Ben",
+      "line": "line-012"
+    },
+    {
+      "start": 78.59800000000001,
+      "end": 79.158,
+      "word": "ağlıyordum,",
+      "line": "line-012"
+    },
+    {
+      "start": 79.286,
+      "end": 79.382,
+      "word": "onu",
+      "line": "line-012"
+    },
+    {
+      "start": 79.382,
+      "end": 79.542,
+      "word": "da",
+      "line": "line-012"
+    },
+    {
+      "start": 79.542,
+      "end": 80.022,
+      "word": "duymuyordu.",
+      "line": "line-012"
+    },
+    {
+      "start": 80.248,
+      "end": 80.46342857142858,
+      "word": "Ama",
+      "line": "line-013"
+    },
+    {
+      "start": 80.46342857142858,
+      "end": 80.79485714285715,
+      "word": "kapıyı",
+      "line": "line-013"
+    },
+    {
+      "start": 80.79485714285715,
+      "end": 81.20914285714287,
+      "word": "bıraktı",
+      "line": "line-013"
+    },
+    {
+      "start": 81.20914285714287,
+      "end": 81.45771428571429,
+      "word": "çünkü",
+      "line": "line-013"
+    },
+    {
+      "start": 81.45771428571429,
+      "end": 81.93828571428571,
+      "word": "elini",
+      "line": "line-013"
+    },
+    {
+      "start": 81.93828571428571,
+      "end": 82.104,
+      "word": "ben",
+      "line": "line-013"
+    },
+    {
+      "start": 82.104,
+      "end": 82.60114285714286,
+      "word": "tutuyordum,",
+      "line": "line-013"
+    },
+    {
+      "start": 82.83314285714286,
+      "end": 83.29714285714286,
+      "word": "sabah",
+      "line": "line-013"
+    },
+    {
+      "start": 83.29714285714286,
+      "end": 83.91028571428572,
+      "word": "babaannem",
+      "line": "line-013"
+    },
+    {
+      "start": 83.91028571428572,
+      "end": 84.24171428571428,
+      "word": "kağıdı",
+      "line": "line-013"
+    },
+    {
+      "start": 84.24171428571428,
+      "end": 84.40742857142857,
+      "word": "her",
+      "line": "line-013"
+    },
+    {
+      "start": 84.40742857142857,
+      "end": 84.63942857142857,
+      "word": "şeyi",
+      "line": "line-013"
+    },
+    {
+      "start": 84.63942857142857,
+      "end": 85.03714285714285,
+      "word": "yazdı.",
+      "line": "line-013"
+    },
+    {
+      "start": 85.268,
+      "end": 85.652,
+      "word": "Meğer",
+      "line": "line-014"
+    },
+    {
+      "start": 85.652,
+      "end": 86.372,
+      "word": "susturduğumuz",
+      "line": "line-014"
+    },
+    {
+      "start": 86.372,
+      "end": 86.836,
+      "word": "sesler",
+      "line": "line-014"
+    },
+    {
+      "start": 86.836,
+      "end": 87.844,
+      "word": "kaybolmuyormuş.",
+      "line": "line-014"
+    },
+    {
+      "start": 88.07000000000001,
+      "end": 88.774,
+      "word": "Söyledikleri",
+      "line": "line-015"
+    },
+    {
+      "start": 88.774,
+      "end": 89.43,
+      "word": "duyulmayan",
+      "line": "line-015"
+    },
+    {
+      "start": 89.43,
+      "end": 89.67,
+      "word": "ne",
+      "line": "line-015"
+    },
+    {
+      "start": 89.67,
+      "end": 89.99000000000001,
+      "word": "varsa",
+      "line": "line-015"
+    },
+    {
+      "start": 89.99000000000001,
+      "end": 90.662,
+      "word": "yıllardır.",
+      "line": "line-015"
+    },
+    {
+      "start": 90.93400000000001,
+      "end": 91.414,
+      "word": "Kasabanın",
+      "line": "line-015"
+    },
+    {
+      "start": 91.414,
+      "end": 91.78200000000001,
+      "word": "dışında",
+      "line": "line-015"
+    },
+    {
+      "start": 91.78200000000001,
+      "end": 92.182,
+      "word": "birikmiş,",
+      "line": "line-015"
+    },
+    {
+      "start": 92.50200000000001,
+      "end": 92.902,
+      "word": "sonunda",
+      "line": "line-015"
+    },
+    {
+      "start": 92.902,
+      "end": 93.01400000000001,
+      "word": "bir",
+      "line": "line-015"
+    },
+    {
+      "start": 93.01400000000001,
+      "end": 93.23800000000001,
+      "word": "şeye",
+      "line": "line-015"
+    },
+    {
+      "start": 93.23800000000001,
+      "end": 93.70200000000001,
+      "word": "dönüşmüş.",
+      "line": "line-015"
+    },
+    {
+      "start": 94.102,
+      "end": 94.21400000000001,
+      "word": "Tek",
+      "line": "line-015"
+    },
+    {
+      "start": 94.21400000000001,
+      "end": 94.71000000000001,
+      "word": "istediği",
+      "line": "line-015"
+    },
+    {
+      "start": 94.71000000000001,
+      "end": 94.822,
+      "word": "biri",
+      "line": "line-015"
+    },
+    {
+      "start": 94.822,
+      "end": 95.11000000000001,
+      "word": "onu",
+      "line": "line-015"
+    },
+    {
+      "start": 95.11000000000001,
+      "end": 95.51,
+      "word": "duysun",
+      "line": "line-015"
+    },
+    {
+      "start": 95.51,
+      "end": 95.62200000000001,
+      "word": "da",
+      "line": "line-015"
+    },
+    {
+      "start": 95.62200000000001,
+      "end": 95.95800000000001,
+      "word": "kapıyı",
+      "line": "line-015"
+    },
+    {
+      "start": 95.95800000000001,
+      "end": 96.34200000000001,
+      "word": "açsın.",
+      "line": "line-015"
+    },
+    {
+      "start": 96.56800000000001,
+      "end": 96.84000000000002,
+      "word": "kendi",
+      "line": "line-016"
+    },
+    {
+      "start": 96.84000000000002,
+      "end": 97.06400000000001,
+      "word": "sesi",
+      "line": "line-016"
+    },
+    {
+      "start": 97.06400000000001,
+      "end": 97.59200000000001,
+      "word": "olmadığı",
+      "line": "line-016"
+    },
+    {
+      "start": 97.59200000000001,
+      "end": 97.784,
+      "word": "için",
+      "line": "line-016"
+    },
+    {
+      "start": 97.784,
+      "end": 97.96000000000001,
+      "word": "de",
+      "line": "line-016"
+    },
+    {
+      "start": 97.96000000000001,
+      "end": 98.44000000000001,
+      "word": "ödünç",
+      "line": "line-016"
+    },
+    {
+      "start": 98.44000000000001,
+      "end": 98.98400000000001,
+      "word": "alıyormuş,",
+      "line": "line-016"
+    },
+    {
+      "start": 99.28800000000001,
+      "end": 99.56000000000002,
+      "word": "o",
+      "line": "line-016"
+    },
+    {
+      "start": 99.56000000000002,
+      "end": 99.99200000000002,
+      "word": "hafta",
+      "line": "line-016"
+    },
+    {
+      "start": 99.99200000000002,
+      "end": 100.48800000000001,
+      "word": "benimkini",
+      "line": "line-016"
+    },
+    {
+      "start": 100.48800000000001,
+      "end": 100.936,
+      "word": "almış.",
+      "line": "line-016"
+    },
+    {
+      "start": 101.162,
+      "end": 101.498,
+      "word": "Şimdi",
+      "line": "line-017"
+    },
+    {
+      "start": 101.498,
+      "end": 101.89800000000001,
+      "word": "her",
+      "line": "line-017"
+    },
+    {
+      "start": 101.89800000000001,
+      "end": 102.17,
+      "word": "gece",
+      "line": "line-017"
+    },
+    {
+      "start": 102.17,
+      "end": 102.858,
+      "word": "12'de",
+      "line": "line-017"
+    },
+    {
+      "start": 102.858,
+      "end": 103.21000000000001,
+      "word": "annem",
+      "line": "line-017"
+    },
+    {
+      "start": 103.21000000000001,
+      "end": 103.37,
+      "word": "beni",
+      "line": "line-017"
+    },
+    {
+      "start": 103.37,
+      "end": 103.81800000000001,
+      "word": "sessize",
+      "line": "line-017"
+    },
+    {
+      "start": 103.81800000000001,
+      "end": 104.15400000000001,
+      "word": "alıyor,",
+      "line": "line-017"
+    },
+    {
+      "start": 104.57000000000001,
+      "end": 104.858,
+      "word": "sonra",
+      "line": "line-017"
+    },
+    {
+      "start": 104.858,
+      "end": 105.38600000000001,
+      "word": "gelip",
+      "line": "line-017"
+    },
+    {
+      "start": 105.38600000000001,
+      "end": 105.69000000000001,
+      "word": "yanıma",
+      "line": "line-017"
+    },
+    {
+      "start": 105.69000000000001,
+      "end": 106.02600000000001,
+      "word": "yatıyor.",
+      "line": "line-017"
+    },
+    {
+      "start": 106.25200000000001,
+      "end": 107.01845101049476,
+      "word": "Dışarıdaki",
+      "line": "line-018"
+    },
+    {
+      "start": 107.01845101049476,
+      "end": 107.49292068365818,
+      "word": "hala",
+      "line": "line-018"
+    },
+    {
+      "start": 107.49292068365818,
+      "end": 107.83964852173914,
+      "word": "anne",
+      "line": "line-018"
+    },
+    {
+      "start": 107.83964852173914,
+      "end": 108.11338102548727,
+      "word": "diye",
+      "line": "line-018"
+    },
+    {
+      "start": 108.11338102548727,
+      "end": 108.87983203598202,
+      "word": "sesleniyor.",
+      "line": "line-018"
+    },
+    {
+      "start": 109.33605287556223,
+      "end": 110.02950855172415,
+      "word": "Kumandaya",
+      "line": "line-018"
+    },
+    {
+      "start": 110.02950855172415,
+      "end": 110.24849455472265,
+      "word": "her",
+      "line": "line-018"
+    },
+    {
+      "start": 110.24849455472265,
+      "end": 111.08794089955025,
+      "word": "bastığımızda",
+      "line": "line-018"
+    },
+    {
+      "start": 111.08794089955025,
+      "end": 111.34342456971515,
+      "word": "biraz",
+      "line": "line-018"
+    },
+    {
+      "start": 111.34342456971515,
+      "end": 111.69015240779612,
+      "word": "daha",
+      "line": "line-018"
+    },
+    {
+      "start": 111.69015240779612,
+      "end": 112.18287091454275,
+      "word": "büyüyor.",
+      "line": "line-018"
+    }
+  ],
+  "lines": [
+    {
+      "id": "line-001",
+      "text": "Bu kasabada herkesin bir kumandası var. Günde bir kere birine doğrultup basıyorsun. Gece on ikiye kadar onun sesini duymuyorsun.",
+      "recognized": "Bu kasabada herkesin bir kumandası var. Günde bir kere birine doğrultup basıyorsun. Gece 12 'ye kadar onun sesini duymuyorsun.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 8.87,
+      "raw_sha256": "e7c15531b77c2f94a770a4623be0389ccfbe4bb034e9ba5ee04383f34fbb3855",
+      "source_start": 0.0,
+      "source_end": 6.4,
+      "start": 0.0,
+      "end": 7.185999999999999,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-002",
+      "text": "Annem maç günleri babamı kapatıyor. Öğretmenim her sabah sınıfın en çok konuşanını. Babaannem de kimseyi bulamazsa televizyondaki adama basıyor.",
+      "recognized": "Annem maç günleri babamı kapatıyor. Böğretmenim her sabah sınıfın en çok konuşanını. Baba annem de kimseyi bulamazsa televizyondaki adama basıyor.",
+      "word_error_rate": 0.0526,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 10.01,
+      "raw_sha256": "98bd887384d2806fa8068b832c19cceb99fbfcbdfa4cc11062bc269375f469a1",
+      "source_start": 6.4,
+      "source_end": 13.3,
+      "start": 7.185999999999999,
+      "end": 15.283999999999999,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-003",
+      "text": "Ama o saymıyor. Ben hakkımı hiç kullanmadım. Bir sabah uyandım. Anneme günaydın dedim.",
+      "recognized": "Ama o saymıyor. Ben hattımı hiç kullanmadım. Bir sabah uyandım. Anneme günaydın dedim.",
+      "word_error_rate": 0.0769,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.77,
+      "raw_sha256": "e6796c0faaf51a2c931d03566686366f6839d7014541e864393349ab56b4a1d7",
+      "source_start": 13.3,
+      "source_end": 18.2,
+      "start": 15.283999999999999,
+      "end": 21.589999999999996,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-004",
+      "text": "Bakmadı. Babam da duymadı. Fırıncı, servisçi, öğretmenim, en yakın arkadaşım. Bütün kasaba beni sessize almıştı.",
+      "recognized": "Bakmadı, babamda duymadı, fırıncı, servişçi, öğretmenim en yakın arkadaşım, bütün kasaba beni sessize almıştı.",
+      "word_error_rate": 0.2,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 9.31,
+      "raw_sha256": "decb8f63ad8ede290c230b285a89dd0cf768b12ad751f4c209e8f1070913ea68",
+      "source_start": 18.2,
+      "source_end": 25.14,
+      "start": 21.589999999999996,
+      "end": 29.127999999999997,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-005",
+      "text": "Bir tuhaflık daha vardı. Herkesin gözü uykusuzluktan kızarmıştı. Kapılara yeni kilit takıyorlardı. Annem bana sadece bir kağıt uzattı.",
+      "recognized": "Bir tuhaflık daha vardı. Herkesin gözü uykusuzluktan kızarmıştı. Kapılara yeni kilit takıyorlardı. Annen bana sadece bir kağıt uzattı.",
+      "word_error_rate": 0.0556,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 9.35,
+      "raw_sha256": "d60a33dbb4dc3be408736078a714f9dac82825760874ce0707f69494ca0bdc07",
+      "source_start": 25.14,
+      "source_end": 32.54,
+      "start": 29.127999999999997,
+      "end": 36.69799999999999,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-006",
+      "text": "On iki olmadan uyu, yazıyordu. Ta ki o geceye kadar. Uyumadım. Saat on ikiyi geçti.",
+      "recognized": "12 olmadan uyu yazıyordu, ta ki o geceye kadar. Uyumadım. Saat 12 'yi geçti.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.01,
+      "raw_sha256": "8e46b3a1053a475a5d4d166d06e9ca25672e363906e470e9dc385a0d1e6b3f62",
+      "source_start": 32.54,
+      "source_end": 38.16,
+      "start": 36.69799999999999,
+      "end": 42.395999999999994,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-007",
+      "text": "Dışarıdan biri bağırdı. Anne kapıyı aç dışarıda kaldım. O benim sesimdi. Ama ben yatağımdaydım.",
+      "recognized": "Dışarıdan biri bağırdı. Anne kapıya aç dışarıda kaldım. O benim sesimdi ama ben yatağımdaydım.",
+      "word_error_rate": 0.0714,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.1398,
+      "trim_start": 0,
+      "trim_end": 6.85,
+      "raw_sha256": "211778e87be7597c6581d32811d5e50a63f04418eb78c0bb3060cf4424df3cf7",
+      "source_start": 38.16,
+      "source_end": 44.26,
+      "start": 42.395999999999994,
+      "end": 48.495999999999995,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-008",
+      "text": "Meğer o şey bir gece önce benim sesimle bütün kapıları çalmış. Herkes de beni değil o sesi kapatmış.",
+      "recognized": "Meğer o şey bir gece önce benim sesimle bütün kapıları çalmış. Herkes de beni değil, o sesi kapatmış.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.09,
+      "raw_sha256": "7956134d2083676c72ab6daa581634ec93147dfdf4d094712ac1b6eb8ed24ced",
+      "source_start": 44.26,
+      "source_end": 49.68,
+      "start": 48.495999999999995,
+      "end": 54.257999999999996,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-009",
+      "text": "Şimdi saat on ikiyi geçmişti. Herkes yeniden duyuyordu. Koşarak indim. Annem çoktan kapıya yürüyordu.",
+      "recognized": "Şimdi saat 12 'yi geçmişti. Herkes yeniden duyuyordu. Koşarak indim. Annem çoktan kapıya yürüyordu.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.59,
+      "raw_sha256": "018650f7024b2a4bb7939e91e3f40a167b1df7ac03ebd1e93a12cb6d513f68f6",
+      "source_start": 49.68,
+      "source_end": 55.28,
+      "start": 54.257999999999996,
+      "end": 60.419999999999995,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-010",
+      "text": "Anne açma ben buradayım dedim. Kapının arkasındaki de aynısını dedi. Annem bir bana, bir kapıya baktı. Eli kilidin üzerindeydi.",
+      "recognized": "Anne açma, ben buradayım.\" derim. Kapının arkasındaki de aynısını dedi. Annem bir bana, bir kapıya baktı. Eli kilidin üzerindeydi.",
+      "word_error_rate": 0.0526,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.2118,
+      "trim_start": 0,
+      "trim_end": 8.81,
+      "raw_sha256": "6c5cd2b9efc3d2b22ee473b167e63daa273d6030b859f1f5e528cb9e99d17de0",
+      "source_start": 55.28,
+      "source_end": 62.64,
+      "start": 60.419999999999995,
+      "end": 67.78,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-011",
+      "text": "Masadan kumandasını kaptım, eline verdim ve kendimi gösterdim. Anlamadı, parmağının üstüne ben bastım.",
+      "recognized": "Masadan kumandasını kaptım, eline verdim ve kendimi gösterdim, anlamadı parmağının üstüne ben bastım.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.75,
+      "raw_sha256": "1383d95c3fe3c9ef8c20c33fedb75a4b1f51ab6c768b0b65428fefc3f96ebe00",
+      "source_start": 62.64,
+      "source_end": 68.5,
+      "start": 67.78,
+      "end": 74.07000000000001,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-012",
+      "text": "Ev bir anda onun için sessizleşti. Dışarıdaki bağırıyordu, duymuyordu. Ben ağlıyordum, onu da duymuyordu.",
+      "recognized": "Ev bir anda onun için sessizleşti. Dışarıdaki bağırıyordu, duymuyordu. Ben ağlıyordum, onu da duymuyordu.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 7.61,
+      "raw_sha256": "6d4fdb1f13a39feb438da36b42b7af6201e164813d660897a120dc9e8b979b00",
+      "source_start": 68.5,
+      "source_end": 74.62,
+      "start": 74.07000000000001,
+      "end": 80.248,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-013",
+      "text": "Ama kapıyı bıraktı. Çünkü elini ben tutuyordum. Sabah babaannem kağıda her şeyi yazdı.",
+      "recognized": "Ama kapıyı bıraktı çünkü elini ben tutuyordum, sabah babaannem kağıdı her şeyi yazdı.",
+      "word_error_rate": 0.0769,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.2069,
+      "trim_start": 0,
+      "trim_end": 5.95,
+      "raw_sha256": "01368df1ce33ba7f57d34fc359d4264e549472c1201f9c7172d1feff399f6aa6",
+      "source_start": 74.62,
+      "source_end": 79.64,
+      "start": 80.248,
+      "end": 85.268,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-014",
+      "text": "Meğer susturduğumuz sesler kaybolmuyormuş.",
+      "recognized": "Meğer susturduğumuz sesler kaybolmuyormuş.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 3.39,
+      "raw_sha256": "91643cf7b6b1b0625d5f22fa9dbf5cc45bb93727f754b57e7de53c21df4d4028",
+      "source_start": 79.64,
+      "source_end": 81.98,
+      "start": 85.268,
+      "end": 88.07000000000001,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-015",
+      "text": "Söyledikleri duyulmayan ne varsa yıllardır kasabanın dışında birikmiş, sonunda bir şeye dönüşmüş. Tek istediği biri onu duysun da kapıyı açsın.",
+      "recognized": "Söyledikleri duyulmayan ne varsa yıllardır. Kasabanın dışında birikmiş, sonunda bir şeye dönüşmüş. Tek istediği biri onu duysun da kapıyı açsın.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 10.51,
+      "raw_sha256": "cf58f5be2f1bfb14bc3303155c040e549b3f746d2a00fab1ece062aaa18d63f6",
+      "source_start": 81.98,
+      "source_end": 89.66,
+      "start": 88.07000000000001,
+      "end": 96.56800000000001,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-016",
+      "text": "Kendi sesi olmadığı için de ödünç alıyormuş. O hafta benimkini almış.",
+      "recognized": "kendi sesi olmadığı için de ödünç alıyormuş, o hafta benimkini almış.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 5.63,
+      "raw_sha256": "f7ce099b6db27c3f1f56dd7e518230f25d1c3c54bbb1621484639d0a05a1a978",
+      "source_start": 89.66,
+      "source_end": 93.38,
+      "start": 96.56800000000001,
+      "end": 101.162,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-017",
+      "text": "Şimdi her gece on ikide annem beni sessize alıyor, sonra gelip yanıma yatıyor.",
+      "recognized": "Şimdi her gece 12'de annem beni sessize alıyor, sonra gelip yanıma yatıyor.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.25,
+      "trim_start": 0,
+      "trim_end": 6.25,
+      "raw_sha256": "d1ef9c7f2fe8d7111129ca90ee54970d92c6b813efbd939ad2e3934f723fda6e",
+      "source_start": 93.38,
+      "source_end": 97.44,
+      "start": 101.162,
+      "end": 106.25200000000001,
+      "listening": "not_performed"
+    },
+    {
+      "id": "line-018",
+      "text": "Dışarıdaki hala anne diye sesleniyor. Kumandaya her bastığımızda biraz daha büyüyor.",
+      "recognized": "Dışarıdaki hala anne diye sesleniyor. Kumandaya her bastığımızda biraz daha büyüyor.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.096,
+      "trim_start": 0,
+      "trim_end": 6.67,
+      "raw_sha256": "cb78876348eb2751074729b49031d8a277d2ba2ee074144cc54ff0616caa4bf2",
+      "source_start": 97.44,
+      "source_end": 103.615986,
+      "start": 106.25200000000001,
+      "end": 112.42798600000002,
+      "listening": "not_performed"
+    }
+  ],
+  "mouth_method": "Approximate grapheme phases inside ASR word times; not phoneme forced alignment",
+  "listening": "not_performed"
+}

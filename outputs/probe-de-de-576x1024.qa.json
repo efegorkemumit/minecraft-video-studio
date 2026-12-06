@@ -1,0 +1,25 @@
+{
+  "file": "probe-de-de-576x1024.mp4",
+  "sha256": "f23793f2dae66a5007db4aee7618cd7943a54c409f76d15f841f090866f7c2b3",
+  "full_decode": true,
+  "frames": 240,
+  "duration": 8.0,
+  "width": 576,
+  "height": 1024,
+  "fps": "30/1",
+  "audio_duration": 8.0,
+  "source_duration": 8.0,
+  "shot_count": 1,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 240,
+      "sha256": "62fa28c33bfe445492cce1944c6f0468d2c17ea465a91b4fcbdb5571e9dc4146"
+    }
+  ],
+  "technical": "passed",
+  "visual": "pending",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested"
+}

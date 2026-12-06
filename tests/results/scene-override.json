@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "scenes": [
+    {
+      "project": "01-cizgiler",
+      "shot": "shot-015",
+      "frames": 43,
+      "sha256": "86d329c224bc31ff2807dc7ed89b6123759f1df4db149cc07ef694f2983b9f64",
+      "signature_verified": true
+    },
+    {
+      "project": "01-cizgiler",
+      "shot": "shot-004",
+      "frames": 72,
+      "sha256": "cf6286acf90933472a375b9e401029327d78b9552f3ba3b509a620822e9a86f7",
+      "signature_verified": true
+    },
+    {
+      "project": "01-cizgiler",
+      "shot": "shot-024",
+      "frames": 64,
+      "sha256": "6d3d5487f07f5ee88c12de425a5e7d473c663750ebc05aae63fb7995ad82dab3",
+      "signature_verified": true
+    },
+    {
+      "project": "01-cizgiler",
+      "shot": "shot-028",
+      "frames": 71,
+      "sha256": "8d2c1bbbeb78eb54b8bd831c050d8420c850671b83cd2a60dbdf6f630fe69b3b",
+      "signature_verified": true
+    },
+    {
+      "project": "02-kumanda",
+      "shot": "shot-013",
+      "frames": 51,
+      "sha256": "3e48118886b6ffb8870cb3f4f0a6c978ea39030ed2e75443112eb9ebc37dbf56",
+      "signature_verified": true
+    },
+    {
+      "project": "02-kumanda",
+      "shot": "shot-042",
+      "frames": 71,
+      "sha256": "e3fc685b66a5bf883f9c79c57005fe6a526446aa1ba5e5169d076bf4510bfb40",
+      "signature_verified": true
+    },
+    {
+      "project": "02-kumanda",
+      "shot": "shot-009",
+      "frames": 67,
+      "sha256": "f054efee9b283dcb8bfd78a03c1430ec84b05522ffde2c5c5596f9a69fdc163e",
+      "signature_verified": true
+    },
+    {
+      "project": "02-kumanda",
+      "shot": "shot-026",
+      "frames": 38,
+      "sha256": "c5d89d328b19c9bc341baaeb3f6f56e6ccf87a1c56a70418a924e921e1c92351",
+      "signature_verified": true
+    },
+    {
+      "project": "01-cizgiler",
+      "shot": "shot-042",
+      "frames": 56,
+      "sha256": "d8303748489ccd2a253eec7e4df0a6cd6b161a6291b6d54b3e456a840ccb7044",
+      "signature_verified": true
+    }
+  ],
+  "scope": "Current recipe signatures, source signatures, frame counts and video hashes verified; all clips decoded during render",
+  "visual": "All eight final encoded correction midframes inspected in inspection/override-release-review.jpg. Four-frame motion strips inspected for the hip-driven bed rise and camera-tracked walking transition; character remains framed and legs visibly step. The ninth correction exposes the fallen striped towel; inspected again in the final film comparison page 6.",
+  "listening": "not_performed",
+  "motion_evidence": [
+    "inspection/sit-up-final.jpg",
+    "inspection/blocking-walk-final.jpg",
+    "inspection/writing-motion.jpg"
+  ],
+  "cache_behavior": {
+    "current_signature_cache_hits": 9,
+    "rerendered_frames": 0
+  }
+}

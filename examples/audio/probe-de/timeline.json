@@ -1,0 +1,151 @@
+{
+  "language": "de",
+  "duration": 8.0,
+  "source_duration": 8.0,
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      8.0,
+      8.0
+    ]
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.2,
+      "word": "In",
+      "line": "line-001"
+    },
+    {
+      "start": 0.2,
+      "end": 0.44,
+      "word": "dieser",
+      "line": "line-001"
+    },
+    {
+      "start": 0.44,
+      "end": 0.86,
+      "word": "Stadt",
+      "line": "line-001"
+    },
+    {
+      "start": 0.86,
+      "end": 1.44,
+      "word": "erscheint",
+      "line": "line-001"
+    },
+    {
+      "start": 1.44,
+      "end": 1.64,
+      "word": "bei",
+      "line": "line-001"
+    },
+    {
+      "start": 1.64,
+      "end": 1.96,
+      "word": "jeder",
+      "line": "line-001"
+    },
+    {
+      "start": 1.96,
+      "end": 2.52,
+      "word": "Lüge",
+      "line": "line-001"
+    },
+    {
+      "start": 2.52,
+      "end": 2.86,
+      "word": "ein",
+      "line": "line-001"
+    },
+    {
+      "start": 2.86,
+      "end": 3.42,
+      "word": "roter",
+      "line": "line-001"
+    },
+    {
+      "start": 3.42,
+      "end": 3.92,
+      "word": "Strich",
+      "line": "line-001"
+    },
+    {
+      "start": 3.92,
+      "end": 4.14,
+      "word": "auf",
+      "line": "line-001"
+    },
+    {
+      "start": 4.14,
+      "end": 4.3,
+      "word": "der",
+      "line": "line-001"
+    },
+    {
+      "start": 4.3,
+      "end": 4.78,
+      "word": "Stirn",
+      "line": "line-001"
+    },
+    {
+      "start": 4.78,
+      "end": 5.46,
+      "word": "und",
+      "line": "line-001"
+    },
+    {
+      "start": 5.46,
+      "end": 5.84,
+      "word": "dieser",
+      "line": "line-001"
+    },
+    {
+      "start": 5.84,
+      "end": 6.36,
+      "word": "Strich",
+      "line": "line-001"
+    },
+    {
+      "start": 6.36,
+      "end": 7.04,
+      "word": "verschwindet",
+      "line": "line-001"
+    },
+    {
+      "start": 7.04,
+      "end": 7.3,
+      "word": "nie.",
+      "line": "line-001"
+    }
+  ],
+  "lines": [
+    {
+      "id": "line-001",
+      "text": "In dieser Stadt erscheint bei jeder Lüge ein roter Strich auf der Stirn. Und dieser Strich verschwindet nie.",
+      "recognized": "In dieser Stadt erscheint bei jeder Lüge ein roter Strich auf der Stirn und dieser Strich verschwindet nie.",
+      "word_error_rate": 0.0,
+      "missing_anchors": [],
+      "missing_ending": false,
+      "status": "machine_match",
+      "tempo": 1.0,
+      "trim_start": 0,
+      "trim_end": 7.47,
+      "raw_sha256": "cfdf6e011f1c7453ac9cd8206a3704cf61c3806b756dc6ec110de57d13c0e7ee",
+      "source_start": 0.0,
+      "source_end": 8.0,
+      "start": 0.0,
+      "end": 8.0,
+      "listening": "not_performed"
+    }
+  ],
+  "mouth_method": "Approximate grapheme phases inside ASR word times; not phoneme forced alignment",
+  "listening": "not_performed"
+}

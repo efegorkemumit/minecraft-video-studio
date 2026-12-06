@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "local_file_open": true,
+  "checked_links": 59,
+  "broken_links": [],
+  "javascript_errors": [],
+  "viewport_desktop": [
+    1440,
+    1000
+  ],
+  "viewport_mobile": [
+    390,
+    844
+  ],
+  "horizontal_overflow": false,
+  "media": [
+    {
+      "src": "outputs/01-cizgiler-tr-1080x1920.mp4",
+      "duration": 103.933333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/02-kumanda-tr-1080x1920.mp4",
+      "duration": 112.433333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "references/ssstik.io_1796497796984.mp4",
+      "duration": 91.605011,
+      "width": 576,
+      "height": 1024
+    },
+    {
+      "src": "outputs/01-cizgiler-tr-1080x1920.mp4",
+      "duration": 103.933333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "references/ssstik.io_1796499007996.mp4",
+      "duration": 103.615986,
+      "width": 576,
+      "height": 1024
+    },
+    {
+      "src": "outputs/02-kumanda-tr-1080x1920.mp4",
+      "duration": 112.433333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/probe-en-en-576x1024.mp4",
+      "duration": 8,
+      "width": 576,
+      "height": 1024
+    },
+    {
+      "src": "outputs/probe-de-de-576x1024.mp4",
+      "duration": 8,
+      "width": 576,
+      "height": 1024
+    }
+  ],
+  "paired_play_pause": "passed",
+  "playback_scope": "Automated short muted starts, not a full normal-speed visual or listening review",
+  "manual_layout_review": {
+    "desktop_hero": "reviewed",
+    "mobile_hero": "reviewed",
+    "scope": "Screenshots inspected after portable packaging; no full video or audio listening",
+    "setup_section": "reviewed",
+    "codex_setup_page": "reviewed"
+  }
+}

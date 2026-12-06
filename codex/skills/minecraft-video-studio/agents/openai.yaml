@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Video Studio"
+  short_description: "Yerel, sahne bazlı Minecraft video üretimi"
+  default_prompt: "Use $minecraft-video-studio to inspect the reference, produce the scenes and report separate technical, visual and listening checks."

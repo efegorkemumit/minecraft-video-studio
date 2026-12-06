@@ -1,0 +1,27 @@
+t: 90.599977  TARGET:-23 LUFS    M: -30.8 S: -14.9     I: -18.8 LUFS       LRA:   9.2 LU  FTPK: -29.4 -29.5 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 90.699977  TARGET:-23 LUFS    M: -36.7 S: -15.0     I: -18.8 LUFS       LRA:   9.2 LU  FTPK: -36.7 -36.3 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 90.799977  TARGET:-23 LUFS    M: -38.2 S: -15.0     I: -18.8 LUFS       LRA:   9.2 LU  FTPK: -37.1 -37.0 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 90.899977  TARGET:-23 LUFS    M: -41.4 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -37.4 -37.5 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 90.999977  TARGET:-23 LUFS    M: -44.5 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -37.1 -38.3 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.099977  TARGET:-23 LUFS    M: -43.5 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -36.3 -36.2 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.199977  TARGET:-23 LUFS    M: -44.6 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -38.7 -40.8 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.299977  TARGET:-23 LUFS    M: -45.5 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -38.7 -41.5 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.399977  TARGET:-23 LUFS    M: -45.4 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -39.9 -43.0 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.499977  TARGET:-23 LUFS    M: -48.8 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -44.7 -48.7 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] t: 91.599977  TARGET:-23 LUFS    M: -50.3 S: -15.0     I: -18.9 LUFS       LRA:   9.2 LU  FTPK: -58.4 -60.5 dBFS  TPK:   1.8   1.8 dBFS
+[Parsed_ebur128_0 @ 000002126e656780] Summary:
+
+  Integrated loudness:
+    I:         -18.9 LUFS
+    Threshold: -29.4 LUFS
+
+  Loudness range:
+    LRA:         9.2 LU
+    Threshold: -39.7 LUFS
+    LRA low:   -24.1 LUFS
+    LRA high:  -14.9 LUFS
+
+  True peak:
+    Peak:        1.8 dBFS
+[out#0/null @ 000002126c8f8b00] video:1138KiB audio:15780KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2748 fps=0.0 q=-0.0 Lsize=N/A time=00:01:31.60 bitrate=N/A speed= 150x elapsed=0:00:00.60    

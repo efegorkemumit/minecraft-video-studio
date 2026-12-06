@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "duration": 3600.021367,
+  "chapters": 450,
+  "unique_source_seconds": 8,
+  "elapsed_seconds": 107.47023105621338,
+  "output": "tests/results/hour-stress.mp4",
+  "full_decode": true,
+  "continuity_negative_test": "passed",
+  "scope": "Repeated 8-second 576x1024 EN clip; validates chapter assembly and duration only",
+  "one_hour_original_story_animation": "not_tested",
+  "one_hour_visual_review": "not_performed",
+  "listening": "not_performed",
+  "frames": 108000,
+  "fps": "30/1",
+  "constant_frame_grid": true,
+  "timing_scope": "Every video packet timestamp checked; constant 30 fps grid across all 450 joins"
+}

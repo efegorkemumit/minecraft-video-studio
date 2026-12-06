@@ -1,0 +1,27 @@
+  -7.0 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.499979 TARGET:-23 LUFS    M: -16.6 S: -17.1     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -11.6 -11.6 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.599979 TARGET:-23 LUFS    M: -16.1 S: -17.1     I: -17.4 LUFS       LRA:   2.1 LU  FTPK:  -7.8  -7.8 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.699979 TARGET:-23 LUFS    M: -17.1 S: -17.1     I: -17.4 LUFS       LRA:   2.1 LU  FTPK:  -9.7  -9.7 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.799979 TARGET:-23 LUFS    M: -18.9 S: -17.0     I: -17.4 LUFS       LRA:   2.1 LU  FTPK:  -6.6  -6.6 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.899979 TARGET:-23 LUFS    M: -19.4 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -16.2 -16.2 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 111.999979 TARGET:-23 LUFS    M: -20.5 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -16.4 -16.4 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 112.099979 TARGET:-23 LUFS    M: -20.7 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -18.6 -18.6 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 112.199979 TARGET:-23 LUFS    M: -25.2 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -21.6 -21.6 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 112.299979 TARGET:-23 LUFS    M: -26.3 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -27.3 -27.3 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] t: 112.399979 TARGET:-23 LUFS    M: -29.9 S: -16.9     I: -17.4 LUFS       LRA:   2.1 LU  FTPK: -42.9 -42.9 dBFS  TPK:  -3.6  -1.0 dBFS
+[Parsed_ebur128_0 @ 0000022defee8240] Summary:
+
+  Integrated loudness:
+    I:         -17.4 LUFS
+    Threshold: -27.8 LUFS
+
+  Loudness range:
+    LRA:         2.1 LU
+    Threshold: -37.8 LUFS
+    LRA low:   -18.9 LUFS
+    LRA high:  -16.8 LUFS
+
+  True peak:
+    Peak:       -1.0 dBFS
+[out#0/null @ 0000022dedde8280] video:1397KiB audio:21081KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 3373 fps=1230 q=-0.0 Lsize=N/A time=00:01:52.43 bitrate=N/A speed=  41x elapsed=0:00:02.74    

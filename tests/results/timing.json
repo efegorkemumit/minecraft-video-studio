@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "fix": "Explicit frame-derived concat durations and a 30000 Hz video timebase; every final video packet PTS checked against the exact 30 fps grid",
+  "films": [
+    {
+      "project": "01-cizgiler",
+      "frames": 3118,
+      "fps": "30/1",
+      "time_base": "1/30000",
+      "compressed_video_sha256": "a34fb458e31296d9cd2e1533bb9394eba3e36bc355329cffd42dec7f37e69c23",
+      "video_bitstream_unchanged": true,
+      "output_sha256": "01b17a2a3b549e84c8f9de00edada1de2c8d2a987496f8d9cad20f93138e9655"
+    },
+    {
+      "project": "02-kumanda",
+      "frames": 3373,
+      "fps": "30/1",
+      "time_base": "1/30000",
+      "compressed_video_sha256": "7c4b85faba921b05461c39bbaf66e6fb8579ccc7922e1a7eb9804051802f3c59",
+      "video_bitstream_unchanged": true,
+      "output_sha256": "f7df71241b0dcb5901ba68952e0c5cae97cd964c955a9c5597289a74f7ace93a"
+    }
+  ],
+  "listening": "not_performed",
+  "mixed_duration_chapters": {
+    "status": "passed",
+    "frames": 6491,
+    "duration": "216.366667",
+    "fps": "30/1",
+    "constant_frame_grid": true,
+    "scope": "Two different completed Turkish films concatenated as a technical fixture; no story-continuity claim"
+  }
+}

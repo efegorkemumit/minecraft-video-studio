@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "valid_full_project",
+    "valid_measured_audio",
+    "timeline_gap_rejected",
+    "timeline_overlap_rejected",
+    "unknown_actor_rejected",
+    "unsafe_build_id_rejected",
+    "duplicate_shot_ids_rejected",
+    "outside_reveal_rejected",
+    "stale_narration_rejected",
+    "scene_data_change_invalidates_render",
+    "sample_count_change_invalidates_render",
+    "independent_signature_matches_actual_blender_render"
+  ]
+}

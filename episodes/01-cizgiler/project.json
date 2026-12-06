@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "id": "01-cizgiler",
+  "title": "Alnındaki Çizgiler",
+  "language": "tr",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 91.605011,
+  "source_reference": "references/ssstik.io_1796497796984.mp4",
+  "source_sha256": "dc8e170f417b014352fab718f182ce0fbdab308927c2073effc8b57b84a15068",
+  "voice": {
+    "id": "eren",
+    "reference": "assets/voices/eren.tr.wav",
+    "engine": "chatterbox-v3",
+    "seed": 731
+  },
+  "narration": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "text": "Bu kasabada kim yalan söylerse alnında bir çizgi çıkıyor ve o çizgi bir daha silinmiyor.",
+      "id": "line-001",
+      "slot_end": 4.78
+    },
+    {
+      "start": 4.86,
+      "end": 10.2,
+      "text": "Dedemin alnında dört bin tane var. Uzaktan barkod gibi görünüyor. Öğretmenim kaşlarına kadar kâkül kestirdi.",
+      "id": "line-002",
+      "slot_end": 10.459999999999999
+    },
+    {
+      "start": 10.54,
+      "end": 16.36,
+      "text": "Emlakçılar yazın bile bereyle geziyor. Ve kimse burada yoldayım diyemiyor. Çünkü evden çıkmadığın alnından belli oluyor.",
+      "id": "line-003",
+      "slot_end": 16.78
+    },
+    {
+      "start": 16.86,
+      "end": 21.72,
+      "text": "Benim hiç çizgim yoktu. Dürüst olduğum için değil. Ne zaman biri bir şey sorsa susup kaldığım için.",
+      "id": "line-004",
+      "slot_end": 22.020000000000003
+    },
+    {
+      "start": 22.1,
+      "end": 28.1,
+      "text": "Annemin tam üç yüz on iki çizgisi vardı. Her gece aynada sayardı. Bir sabah mutfağa indim, annemin alnı tertemizdi.",
+      "id": "line-005",
+      "slot_end": 28.340000000000003
+    },
+    {
+      "start": 28.42,
+      "end": 33.64,
+      "text": "Babam fark etmedi bile. Çünkü o gün ilk defa yemek yanmamıştı. Annem bana adımla soyadımla seslendi.",
+      "id": "line-006",
+      "slot_end": 33.92
+    },
+    {
+      "start": 34.0,
+      "end": 40.0,
+      "text": "Yatmadan önce de aynanın karşısında gülmeye çalıştı. Sanki ilk defa deniyormuş gibi. Banyo aynasının üstüne de bir havlu asmıştı.",
+      "id": "line-007",
+      "slot_end": 40.22
+    },
+    {
+      "start": 40.3,
+      "end": 45.32,
+      "text": "Ta ki o geceye kadar. Cesaretimi toplayıp beni seviyor musun diye sordum. Evet dedi.",
+      "id": "line-008",
+      "slot_end": 45.68
+    },
+    {
+      "start": 45.76,
+      "end": 49.7,
+      "text": "Çizgi çıkmadı. Tam rahatlamıştım ki bir şey daha sordum. Sen benim annem misin?",
+      "id": "line-009",
+      "slot_end": 50.06
+    },
+    {
+      "start": 50.14,
+      "end": 55.5,
+      "text": "Gülümsedi. Evet dedi. Ve alnında ilk çizgisi çıktı. O da aynaya baktı. Çizgiyi gördü.",
+      "id": "line-010",
+      "slot_end": 55.7
+    },
+    {
+      "start": 55.78,
+      "end": 60.74,
+      "text": "Anladığımı anladı. Kapıyla benim arama geçti. Hayatımda ilk defa susmadım. Soru sormaya başladım.",
+      "id": "line-011",
+      "slot_end": 61.04
+    },
+    {
+      "start": 61.12,
+      "end": 67.04,
+      "text": "Annem çatıda mı? Hayır. Çizgi yok. Bodrumda mı? Hayır. Çizgi yok. Bahçedeki kulübede mi? Hayır.",
+      "id": "line-012",
+      "slot_end": 67.44
+    },
+    {
+      "start": 67.52,
+      "end": 72.9,
+      "text": "Alnında kocaman bir çizgi çıktı. Masanın altından kaçtım. Kulübeye koştum. Annem içerideydi. üç yüz on iki çizgisiyle.",
+      "id": "line-013",
+      "slot_end": 73.68
+    },
+    {
+      "start": 73.76,
+      "end": 79.46,
+      "text": "Hayatımda bir alnı gördüğüme bu kadar sevinmemiştim. Eve döndüğümüzde kadın yoktu. Banyodaki havlu yere düşmüştü.",
+      "id": "line-014",
+      "slot_end": 79.64
+    },
+    {
+      "start": 79.72,
+      "end": 83.48,
+      "text": "Aynada annem vardı ama onun alnında üç yüz on iki değil. Tek bir çizgi vardı.",
+      "id": "line-015",
+      "slot_end": 83.82000000000001
+    },
+    {
+      "start": 83.9,
+      "end": 88.24,
+      "text": "Annem bana sarıldı. Beni merak ettin mi diye sordu. Ağlamamak için omuzlarımı hafifçe kaldırdım.",
+      "id": "line-016",
+      "slot_end": 88.26
+    },
+    {
+      "start": 88.34,
+      "end": 90.32,
+      "text": "Hiç dedim. İlk çizgim öyle çıktı.",
+      "id": "line-017",
+      "slot_end": 91.355011
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "talk",
+      "lines": 5,
+      "id": "shot-001",
+      "end": 1.55
+    },
+    {
+      "start": 1.55,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "talk",
+      "lines": 85,
+      "id": "shot-002",
+      "end": 2.4
+    },
+    {
+      "start": 2.4,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "orange",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "rub",
+      "lines": 1,
+      "bubble": "Bugün topladım!",
+      "id": "shot-003",
+      "end": 4.8
+    },
+    {
+      "start": 4.8,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "talk",
+      "lines": 85,
+      "label": "4.000 ÇİZGİ",
+      "seated": true,
+      "id": "shot-004",
+      "end": 6.65
+    },
+    {
+      "start": 6.65,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "forehead",
+      "action": "talk",
+      "lines": 85,
+      "scan": true,
+      "id": "shot-005",
+      "end": 8.25
+    },
+    {
+      "start": 8.25,
+      "place": "classroom",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "gesture",
+      "id": "shot-006",
+      "end": 10.55
+    },
+    {
+      "start": 10.55,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "realtor",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "nervous",
+      "lines": 28,
+      "id": "shot-007",
+      "end": 12.65
+    },
+    {
+      "start": 12.65,
+      "place": "living",
+      "actors": [
+        {
+          "kind": "phone",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "wide",
+      "action": "phone",
+      "seated": true,
+      "bubble": "Yoldayım!",
+      "lines": 3,
+      "id": "shot-008",
+      "end": 16.65
+    },
+    {
+      "start": 16.65,
+      "place": "town",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "shrug",
+      "label": "0 ÇİZGİ",
+      "id": "shot-009",
+      "end": 19.65
+    },
+    {
+      "start": 19.65,
+      "place": "classroom",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "gesture",
+      "bubble": "Ödevin nerede?",
+      "id": "shot-010",
+      "end": 21.95
+    },
+    {
+      "start": 21.95,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "talk",
+      "lines": 72,
+      "label": "312 ÇİZGİ",
+      "id": "shot-011",
+      "end": 24.3
+    },
+    {
+      "start": 24.3,
+      "place": "mirror",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror",
+      "action": "count",
+      "lines": 72,
+      "reflection_lines": 72,
+      "label": "312",
+      "id": "shot-012",
+      "end": 25.75
+    },
+    {
+      "start": 25.75,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "mother",
+          "x": 0.7,
+          "y": 1.2,
+          "lines": 0
+        }
+      ],
+      "camera": "side",
+      "action": "walk",
+      "id": "shot-013",
+      "end": 27.0
+    },
+    {
+      "start": 27.0,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "talk",
+      "lines": 0,
+      "label": "0 ÇİZGİ",
+      "id": "shot-014",
+      "end": 28.35
+    },
+    {
+      "start": 28.35,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "father",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "read",
+      "seated": true,
+      "id": "shot-015",
+      "end": 29.5
+    },
+    {
+      "start": 29.5,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "father",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "food",
+      "action": "eat",
+      "seated": true,
+      "id": "shot-016",
+      "end": 31.65
+    },
+    {
+      "start": 31.65,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": -0.75,
+          "y": 0
+        },
+        {
+          "kind": "boy",
+          "x": 0.85,
+          "y": -0.15,
+          "seated": true
+        }
+      ],
+      "camera": "two",
+      "action": "call",
+      "id": "shot-017",
+      "end": 33.85
+    },
+    {
+      "start": 33.85,
+      "place": "mirror",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror",
+      "action": "smile",
+      "lines": 0,
+      "reflection_lines": 0,
+      "id": "shot-018",
+      "end": 35.1
+    },
+    {
+      "start": 35.1,
+      "place": "mirror",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "uncanny_smile",
+      "lines": 0,
+      "id": "shot-019",
+      "end": 36.55
+    },
+    {
+      "start": 36.55,
+      "place": "hall",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "worried",
+      "id": "shot-020",
+      "end": 38.1
+    },
+    {
+      "start": 38.1,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "none",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror_detail",
+      "action": "still",
+      "covered": true,
+      "id": "shot-021",
+      "end": 40.25
+    },
+    {
+      "start": 40.25,
+      "place": "exterior",
+      "actors": [
+        {
+          "kind": "none",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "house",
+      "action": "still",
+      "night": true,
+      "id": "shot-022",
+      "end": 41.85
+    },
+    {
+      "start": 41.85,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "question",
+      "bubble": "Beni seviyor musun?",
+      "id": "shot-023",
+      "end": 44.55
+    },
+    {
+      "start": 44.55,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "smile",
+      "bubble": "Evet.",
+      "label": "ÇİZGİ YOK",
+      "lines": 0,
+      "id": "shot-024",
+      "end": 46.6
+    },
+    {
+      "start": 46.6,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "question",
+      "bubble": "Sen benim annem misin?",
+      "id": "shot-025",
+      "end": 50.0
+    },
+    {
+      "start": 50.0,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "uncanny_smile",
+      "bubble": "Evet.",
+      "lines": 0,
+      "line_reveal": 1.9,
+      "id": "shot-026",
+      "end": 53.65
+    },
+    {
+      "start": 53.65,
+      "place": "mirror",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror",
+      "action": "worried",
+      "lines": 1,
+      "reflection_lines": 1,
+      "id": "shot-027",
+      "end": 55.7
+    },
+    {
+      "start": 55.7,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "side",
+      "action": "walk",
+      "lines": 1,
+      "id": "shot-028",
+      "end": 57.9
+    },
+    {
+      "start": 57.9,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "determined",
+      "id": "shot-029",
+      "end": 61.0
+    },
+    {
+      "start": 61.0,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "question",
+      "bubble": "Annem çatıda mı?",
+      "id": "shot-030",
+      "end": 62.35
+    },
+    {
+      "start": 62.35,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "deny",
+      "lines": 1,
+      "bubble": "Hayır.",
+      "id": "shot-031",
+      "end": 63.4
+    },
+    {
+      "start": 63.4,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "question",
+      "bubble": "Bodrumda mı?",
+      "id": "shot-032",
+      "end": 64.65
+    },
+    {
+      "start": 64.65,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "deny",
+      "lines": 1,
+      "bubble": "Hayır.",
+      "id": "shot-033",
+      "end": 65.65
+    },
+    {
+      "start": 65.65,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "question",
+      "bubble": "Bahçedeki kulübede mi?",
+      "id": "shot-034",
+      "end": 67.05
+    },
+    {
+      "start": 67.05,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "nervous",
+      "lines": 1,
+      "line_reveal": 0.45,
+      "bubble": "Hayır.",
+      "id": "shot-035",
+      "end": 69.45
+    },
+    {
+      "start": 69.45,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "crawl",
+      "action": "crawl",
+      "id": "shot-036",
+      "end": 70.65
+    },
+    {
+      "start": 70.65,
+      "place": "yard",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "run",
+      "action": "run",
+      "night": true,
+      "id": "shot-037",
+      "end": 71.5
+    },
+    {
+      "start": 71.5,
+      "place": "shed",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "sad",
+      "lines": 72,
+      "label": "312 ÇİZGİ",
+      "night": true,
+      "id": "shot-038",
+      "end": 73.6
+    },
+    {
+      "start": 73.6,
+      "place": "shed",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "relieved",
+      "night": true,
+      "tear": true,
+      "id": "shot-039",
+      "end": 75.0
+    },
+    {
+      "start": 75.0,
+      "place": "shed",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "relieved",
+      "lines": 72,
+      "night": true,
+      "id": "shot-040",
+      "end": 76.5
+    },
+    {
+      "start": 76.5,
+      "place": "kitchen",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": -0.7,
+          "y": 0,
+          "lines": 72
+        },
+        {
+          "kind": "boy",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "camera": "two",
+      "action": "still",
+      "id": "shot-041",
+      "end": 78.1
+    },
+    {
+      "start": 78.1,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "none",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror_detail",
+      "action": "still",
+      "covered": false,
+      "towel_floor": true,
+      "id": "shot-042",
+      "end": 79.65
+    },
+    {
+      "start": 79.65,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "mirror",
+      "action": "worried",
+      "lines": 72,
+      "reflection_lines": 1,
+      "extra_boy": true,
+      "id": "shot-043",
+      "end": 82.4
+    },
+    {
+      "start": 82.4,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "uncanny_smile",
+      "lines": 1,
+      "label": "1 ÇİZGİ",
+      "id": "shot-044",
+      "end": 83.9
+    },
+    {
+      "start": 83.9,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": -0.28,
+          "y": 0.3,
+          "lines": 72
+        },
+        {
+          "kind": "boy",
+          "x": 0.18,
+          "y": -0.16
+        }
+      ],
+      "camera": "two",
+      "action": "hug",
+      "id": "shot-045",
+      "end": 85.15
+    },
+    {
+      "start": 85.15,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "question",
+      "lines": 72,
+      "bubble": "Beni merak ettin mi?",
+      "id": "shot-046",
+      "end": 86.8
+    },
+    {
+      "start": 86.8,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "medium",
+      "action": "shrug",
+      "tear": true,
+      "bubble": "Hiç.",
+      "id": "shot-047",
+      "end": 89.2
+    },
+    {
+      "start": 89.2,
+      "place": "bathroom",
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "camera": "close",
+      "action": "sad",
+      "lines": 0,
+      "line_reveal": 0.25,
+      "tear": true,
+      "id": "shot-048",
+      "end": 91.605011
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "pending",
+    "listening": "not_performed"
+  },
+  "adaptation": "Same supplied story and shot order; new synthetic Turkish narration; no automatic publication."
+}

@@ -1,0 +1,1922 @@
+{
+  "status": "automatic_unreviewed",
+  "model": "faster-whisper small",
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.78,
+      "text": " Bu kasabada herkesin bir kumandası var.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.14,
+          "word": " Bu",
+          "probability": 0.5228388905525208
+        },
+        {
+          "start": 0.14,
+          "end": 0.52,
+          "word": " kasabada",
+          "probability": 0.8743069966634115
+        },
+        {
+          "start": 0.52,
+          "end": 1.08,
+          "word": " herkesin",
+          "probability": 0.9542501270771027
+        },
+        {
+          "start": 1.08,
+          "end": 1.18,
+          "word": " bir",
+          "probability": 0.9012439846992493
+        },
+        {
+          "start": 1.18,
+          "end": 1.58,
+          "word": " kumandası",
+          "probability": 0.9510589987039566
+        },
+        {
+          "start": 1.58,
+          "end": 1.78,
+          "word": " var.",
+          "probability": 0.996505618095398
+        }
+      ]
+    },
+    {
+      "start": 2.14,
+      "end": 3.66,
+      "text": " Günde bir kere birine doğrultuk basıyorsun.",
+      "words": [
+        {
+          "start": 2.14,
+          "end": 2.3,
+          "word": " Günde",
+          "probability": 0.8444835543632507
+        },
+        {
+          "start": 2.3,
+          "end": 2.46,
+          "word": " bir",
+          "probability": 0.9758230447769165
+        },
+        {
+          "start": 2.46,
+          "end": 2.66,
+          "word": " kere",
+          "probability": 0.9908691644668579
+        },
+        {
+          "start": 2.66,
+          "end": 2.96,
+          "word": " birine",
+          "probability": 0.9686403274536133
+        },
+        {
+          "start": 2.96,
+          "end": 3.34,
+          "word": " doğrultuk",
+          "probability": 0.7923894375562668
+        },
+        {
+          "start": 3.34,
+          "end": 3.66,
+          "word": " basıyorsun.",
+          "probability": 0.9868043661117554
+        }
+      ]
+    },
+    {
+      "start": 4.12,
+      "end": 5.88,
+      "text": " Gece 12'ye kadar onun sesini duymuyorsun.",
+      "words": [
+        {
+          "start": 4.12,
+          "end": 4.28,
+          "word": " Gece",
+          "probability": 0.9804292917251587
+        },
+        {
+          "start": 4.28,
+          "end": 4.58,
+          "word": " 12",
+          "probability": 0.6787475943565369
+        },
+        {
+          "start": 4.58,
+          "end": 4.7,
+          "word": "'ye",
+          "probability": 0.845257580280304
+        },
+        {
+          "start": 4.7,
+          "end": 4.9,
+          "word": " kadar",
+          "probability": 0.9975638389587402
+        },
+        {
+          "start": 4.9,
+          "end": 5.12,
+          "word": " onun",
+          "probability": 0.9800137281417847
+        },
+        {
+          "start": 5.12,
+          "end": 5.48,
+          "word": " sesini",
+          "probability": 0.9912517368793488
+        },
+        {
+          "start": 5.48,
+          "end": 5.88,
+          "word": " duymuyorsun.",
+          "probability": 0.9952842195828756
+        }
+      ]
+    },
+    {
+      "start": 6.4,
+      "end": 7.86,
+      "text": " Annem maç günleri babamı kapatıyor.",
+      "words": [
+        {
+          "start": 6.4,
+          "end": 6.66,
+          "word": " Annem",
+          "probability": 0.7937603890895844
+        },
+        {
+          "start": 6.66,
+          "end": 6.9,
+          "word": " maç",
+          "probability": 0.8587388396263123
+        },
+        {
+          "start": 6.9,
+          "end": 7.16,
+          "word": " günleri",
+          "probability": 0.9964821040630341
+        },
+        {
+          "start": 7.16,
+          "end": 7.46,
+          "word": " babamı",
+          "probability": 0.9807694852352142
+        },
+        {
+          "start": 7.46,
+          "end": 7.86,
+          "word": " kapatıyor.",
+          "probability": 0.9962530533472697
+        }
+      ]
+    },
+    {
+      "start": 8.18,
+      "end": 10.28,
+      "text": " Öğretmenim her sabah sınıfın en çok konuşanını.",
+      "words": [
+        {
+          "start": 8.18,
+          "end": 8.62,
+          "word": " Öğretmenim",
+          "probability": 0.9832915544509888
+        },
+        {
+          "start": 8.62,
+          "end": 8.8,
+          "word": " her",
+          "probability": 0.984929621219635
+        },
+        {
+          "start": 8.8,
+          "end": 9.08,
+          "word": " sabah",
+          "probability": 0.9966486990451813
+        },
+        {
+          "start": 9.08,
+          "end": 9.44,
+          "word": " sınıfın",
+          "probability": 0.9732829481363297
+        },
+        {
+          "start": 9.44,
+          "end": 9.62,
+          "word": " en",
+          "probability": 0.9910209774971008
+        },
+        {
+          "start": 9.62,
+          "end": 9.78,
+          "word": " çok",
+          "probability": 0.9824075102806091
+        },
+        {
+          "start": 9.78,
+          "end": 10.28,
+          "word": " konuşanını.",
+          "probability": 0.8660966753959656
+        }
+      ]
+    },
+    {
+      "start": 10.48,
+      "end": 13.12,
+      "text": " Baba annem de kimseyi bulamazsa televizyondaki adama basıyor.",
+      "words": [
+        {
+          "start": 10.48,
+          "end": 10.72,
+          "word": " Baba",
+          "probability": 0.8841509819030762
+        },
+        {
+          "start": 10.72,
+          "end": 11.02,
+          "word": " annem",
+          "probability": 0.8309185206890106
+        },
+        {
+          "start": 11.02,
+          "end": 11.1,
+          "word": " de",
+          "probability": 0.5544166564941406
+        },
+        {
+          "start": 11.1,
+          "end": 11.56,
+          "word": " kimseyi",
+          "probability": 0.9545211990674337
+        },
+        {
+          "start": 11.56,
+          "end": 11.96,
+          "word": " bulamazsa",
+          "probability": 0.9914823571840922
+        },
+        {
+          "start": 11.96,
+          "end": 12.52,
+          "word": " televizyondaki",
+          "probability": 0.9567614048719406
+        },
+        {
+          "start": 12.52,
+          "end": 12.78,
+          "word": " adama",
+          "probability": 0.9267079532146454
+        },
+        {
+          "start": 12.78,
+          "end": 13.12,
+          "word": " basıyor.",
+          "probability": 0.9968803524971008
+        }
+      ]
+    },
+    {
+      "start": 13.3,
+      "end": 13.88,
+      "text": " Ama o saymıyor.",
+      "words": [
+        {
+          "start": 13.3,
+          "end": 13.38,
+          "word": " Ama",
+          "probability": 0.9764906167984009
+        },
+        {
+          "start": 13.38,
+          "end": 13.5,
+          "word": " o",
+          "probability": 0.9743938446044922
+        },
+        {
+          "start": 13.5,
+          "end": 13.88,
+          "word": " saymıyor.",
+          "probability": 0.9799640973409017
+        }
+      ]
+    },
+    {
+      "start": 14.4,
+      "end": 15.68,
+      "text": " Ben hakkımı hiç kullanmadım.",
+      "words": [
+        {
+          "start": 14.4,
+          "end": 14.54,
+          "word": " Ben",
+          "probability": 0.9685249924659729
+        },
+        {
+          "start": 14.54,
+          "end": 14.96,
+          "word": " hakkımı",
+          "probability": 0.9934998452663422
+        },
+        {
+          "start": 14.96,
+          "end": 15.14,
+          "word": " hiç",
+          "probability": 0.9943928718566895
+        },
+        {
+          "start": 15.14,
+          "end": 15.68,
+          "word": " kullanmadım.",
+          "probability": 0.99667360385259
+        }
+      ]
+    },
+    {
+      "start": 16.08,
+      "end": 16.78,
+      "text": " Bir sabah uyandım.",
+      "words": [
+        {
+          "start": 16.08,
+          "end": 16.18,
+          "word": " Bir",
+          "probability": 0.9683129191398621
+        },
+        {
+          "start": 16.18,
+          "end": 16.38,
+          "word": " sabah",
+          "probability": 0.9885480999946594
+        },
+        {
+          "start": 16.38,
+          "end": 16.78,
+          "word": " uyandım.",
+          "probability": 0.9946581125259399
+        }
+      ]
+    },
+    {
+      "start": 17.0,
+      "end": 17.8,
+      "text": " Anneme günaydın dedim.",
+      "words": [
+        {
+          "start": 17.0,
+          "end": 17.24,
+          "word": " Anneme",
+          "probability": 0.9820179343223572
+        },
+        {
+          "start": 17.24,
+          "end": 17.68,
+          "word": " günaydın",
+          "probability": 0.9783620834350586
+        },
+        {
+          "start": 17.68,
+          "end": 17.8,
+          "word": " dedim.",
+          "probability": 0.9602552056312561
+        }
+      ]
+    },
+    {
+      "start": 18.2,
+      "end": 18.52,
+      "text": " Bakmadı.",
+      "words": [
+        {
+          "start": 18.2,
+          "end": 18.52,
+          "word": " Bakmadı.",
+          "probability": 0.9114550054073334
+        }
+      ]
+    },
+    {
+      "start": 18.94,
+      "end": 19.58,
+      "text": " Babam da duymadı.",
+      "words": [
+        {
+          "start": 18.94,
+          "end": 19.2,
+          "word": " Babam",
+          "probability": 0.9892688989639282
+        },
+        {
+          "start": 19.2,
+          "end": 19.28,
+          "word": " da",
+          "probability": 0.8625538349151611
+        },
+        {
+          "start": 19.28,
+          "end": 19.58,
+          "word": " duymadı.",
+          "probability": 0.9953546126683553
+        }
+      ]
+    },
+    {
+      "start": 20.08,
+      "end": 22.8,
+      "text": " Fırıncı, servisçi, öğretmenim, en yakın arkadaşım.",
+      "words": [
+        {
+          "start": 20.08,
+          "end": 20.46,
+          "word": " Fırıncı,",
+          "probability": 0.9695686846971512
+        },
+        {
+          "start": 20.66,
+          "end": 21.16,
+          "word": " servisçi,",
+          "probability": 0.8891935149828593
+        },
+        {
+          "start": 21.32,
+          "end": 21.84,
+          "word": " öğretmenim,",
+          "probability": 0.9910812973976135
+        },
+        {
+          "start": 21.98,
+          "end": 22.06,
+          "word": " en",
+          "probability": 0.992708146572113
+        },
+        {
+          "start": 22.06,
+          "end": 22.32,
+          "word": " yakın",
+          "probability": 0.9980315268039703
+        },
+        {
+          "start": 22.32,
+          "end": 22.8,
+          "word": " arkadaşım.",
+          "probability": 0.9956537485122681
+        }
+      ]
+    },
+    {
+      "start": 23.08,
+      "end": 24.66,
+      "text": " Bütün kasaba beni sessiz almıştı.",
+      "words": [
+        {
+          "start": 23.08,
+          "end": 23.32,
+          "word": " Bütün",
+          "probability": 0.993455708026886
+        },
+        {
+          "start": 23.32,
+          "end": 23.7,
+          "word": " kasaba",
+          "probability": 0.9852427542209625
+        },
+        {
+          "start": 23.7,
+          "end": 23.88,
+          "word": " beni",
+          "probability": 0.9802891612052917
+        },
+        {
+          "start": 23.88,
+          "end": 24.2,
+          "word": " sessiz",
+          "probability": 0.955302913983663
+        },
+        {
+          "start": 24.2,
+          "end": 24.66,
+          "word": " almıştı.",
+          "probability": 0.7830145259698232
+        }
+      ]
+    },
+    {
+      "start": 25.14,
+      "end": 26.02,
+      "text": " Bir tuhaflık daha vardı.",
+      "words": [
+        {
+          "start": 25.14,
+          "end": 25.28,
+          "word": " Bir",
+          "probability": 0.9866688251495361
+        },
+        {
+          "start": 25.28,
+          "end": 25.62,
+          "word": " tuhaflık",
+          "probability": 0.9727916419506073
+        },
+        {
+          "start": 25.62,
+          "end": 25.78,
+          "word": " daha",
+          "probability": 0.9947289824485779
+        },
+        {
+          "start": 25.78,
+          "end": 26.02,
+          "word": " vardı.",
+          "probability": 0.9974134564399719
+        }
+      ]
+    },
+    {
+      "start": 26.5,
+      "end": 28.4,
+      "text": " Herkesin gözü uykusuzluktan kızarmıştı.",
+      "words": [
+        {
+          "start": 26.5,
+          "end": 26.94,
+          "word": " Herkesin",
+          "probability": 0.9890482227007548
+        },
+        {
+          "start": 26.94,
+          "end": 27.14,
+          "word": " gözü",
+          "probability": 0.9928243458271027
+        },
+        {
+          "start": 27.14,
+          "end": 27.8,
+          "word": " uykusuzluktan",
+          "probability": 0.970782995223999
+        },
+        {
+          "start": 27.8,
+          "end": 28.4,
+          "word": " kızarmıştı.",
+          "probability": 0.9867034703493118
+        }
+      ]
+    },
+    {
+      "start": 28.4,
+      "end": 30.1,
+      "text": " Kapılara yenik kilit takıyorlardı.",
+      "words": [
+        {
+          "start": 28.4,
+          "end": 29.1,
+          "word": " Kapılara",
+          "probability": 0.4390219029349585
+        },
+        {
+          "start": 29.1,
+          "end": 29.38,
+          "word": " yenik",
+          "probability": 0.6188423931598663
+        },
+        {
+          "start": 29.38,
+          "end": 29.58,
+          "word": " kilit",
+          "probability": 0.756769448518753
+        },
+        {
+          "start": 29.58,
+          "end": 30.1,
+          "word": " takıyorlardı.",
+          "probability": 0.8455510810017586
+        }
+      ]
+    },
+    {
+      "start": 30.32,
+      "end": 32.22,
+      "text": " Annem bana sadece bir kağıt uzattı.",
+      "words": [
+        {
+          "start": 30.32,
+          "end": 30.88,
+          "word": " Annem",
+          "probability": 0.6936259418725967
+        },
+        {
+          "start": 30.88,
+          "end": 31.02,
+          "word": " bana",
+          "probability": 0.9784875512123108
+        },
+        {
+          "start": 31.02,
+          "end": 31.38,
+          "word": " sadece",
+          "probability": 0.9845684766769409
+        },
+        {
+          "start": 31.38,
+          "end": 31.58,
+          "word": " bir",
+          "probability": 0.9616977572441101
+        },
+        {
+          "start": 31.58,
+          "end": 31.84,
+          "word": " kağıt",
+          "probability": 0.9906259576479594
+        },
+        {
+          "start": 31.84,
+          "end": 32.22,
+          "word": " uzattı.",
+          "probability": 0.9968904058138529
+        }
+      ]
+    },
+    {
+      "start": 32.54,
+      "end": 34.12,
+      "text": " 12 olmadan uyuyup yazıyordu.",
+      "words": [
+        {
+          "start": 32.54,
+          "end": 32.8,
+          "word": " 12",
+          "probability": 0.7348138689994812
+        },
+        {
+          "start": 32.8,
+          "end": 33.24,
+          "word": " olmadan",
+          "probability": 0.9908649325370789
+        },
+        {
+          "start": 33.24,
+          "end": 33.68,
+          "word": " uyuyup",
+          "probability": 0.5128361582756042
+        },
+        {
+          "start": 33.68,
+          "end": 34.12,
+          "word": " yazıyordu.",
+          "probability": 0.9867481787999471
+        }
+      ]
+    },
+    {
+      "start": 34.62,
+      "end": 35.64,
+      "text": " Taki o geceye kadar.",
+      "words": [
+        {
+          "start": 34.62,
+          "end": 35.02,
+          "word": " Taki",
+          "probability": 0.3387731909751892
+        },
+        {
+          "start": 35.02,
+          "end": 35.16,
+          "word": " o",
+          "probability": 0.9841423630714417
+        },
+        {
+          "start": 35.16,
+          "end": 35.48,
+          "word": " geceye",
+          "probability": 0.9775174856185913
+        },
+        {
+          "start": 35.48,
+          "end": 35.64,
+          "word": " kadar.",
+          "probability": 0.9960417747497559
+        }
+      ]
+    },
+    {
+      "start": 36.02,
+      "end": 37.82,
+      "text": " Uyumadım. Saat 12'yi geçti.",
+      "words": [
+        {
+          "start": 36.02,
+          "end": 36.46,
+          "word": " Uyumadım.",
+          "probability": 0.9612918198108673
+        },
+        {
+          "start": 36.92,
+          "end": 37.14,
+          "word": " Saat",
+          "probability": 0.9452027976512909
+        },
+        {
+          "start": 37.14,
+          "end": 37.38,
+          "word": " 12",
+          "probability": 0.9806622862815857
+        },
+        {
+          "start": 37.38,
+          "end": 37.5,
+          "word": "'yi",
+          "probability": 0.8670574724674225
+        },
+        {
+          "start": 37.5,
+          "end": 37.82,
+          "word": " geçti.",
+          "probability": 0.9743230938911438
+        }
+      ]
+    },
+    {
+      "start": 38.16,
+      "end": 39.02,
+      "text": " Dışarıdan biri bağırdı.",
+      "words": [
+        {
+          "start": 38.16,
+          "end": 38.48,
+          "word": " Dışarıdan",
+          "probability": 0.9729656875133514
+        },
+        {
+          "start": 38.48,
+          "end": 38.62,
+          "word": " biri",
+          "probability": 0.9344209432601929
+        },
+        {
+          "start": 38.62,
+          "end": 39.02,
+          "word": " bağırdı.",
+          "probability": 0.9827876289685568
+        }
+      ]
+    },
+    {
+      "start": 39.36,
+      "end": 41.24,
+      "text": " Anne kapıyı aç dışarıda kaldım.",
+      "words": [
+        {
+          "start": 39.36,
+          "end": 39.62,
+          "word": " Anne",
+          "probability": 0.6745304465293884
+        },
+        {
+          "start": 39.62,
+          "end": 40.14,
+          "word": " kapıyı",
+          "probability": 0.8223048150539398
+        },
+        {
+          "start": 40.14,
+          "end": 40.36,
+          "word": " aç",
+          "probability": 0.9986230134963989
+        },
+        {
+          "start": 40.36,
+          "end": 40.86,
+          "word": " dışarıda",
+          "probability": 0.8073842028776804
+        },
+        {
+          "start": 40.86,
+          "end": 41.24,
+          "word": " kaldım.",
+          "probability": 0.9645697176456451
+        }
+      ]
+    },
+    {
+      "start": 41.78,
+      "end": 42.54,
+      "text": " O benim sesimdi.",
+      "words": [
+        {
+          "start": 41.78,
+          "end": 41.88,
+          "word": " O",
+          "probability": 0.8366885781288147
+        },
+        {
+          "start": 41.88,
+          "end": 42.06,
+          "word": " benim",
+          "probability": 0.9952284097671509
+        },
+        {
+          "start": 42.06,
+          "end": 42.54,
+          "word": " sesimdi.",
+          "probability": 0.9360460241635641
+        }
+      ]
+    },
+    {
+      "start": 42.92,
+      "end": 43.92,
+      "text": " Ama ben yatağımdaydım.",
+      "words": [
+        {
+          "start": 42.92,
+          "end": 43.02,
+          "word": " Ama",
+          "probability": 0.9435428380966187
+        },
+        {
+          "start": 43.02,
+          "end": 43.18,
+          "word": " ben",
+          "probability": 0.99504554271698
+        },
+        {
+          "start": 43.18,
+          "end": 43.92,
+          "word": " yatağımdaydım.",
+          "probability": 0.9764448574611119
+        }
+      ]
+    },
+    {
+      "start": 44.26,
+      "end": 47.42,
+      "text": " Meğer o şey bir gece önce benim sesimle bütün kapıları çalmış.",
+      "words": [
+        {
+          "start": 44.26,
+          "end": 44.58,
+          "word": " Meğer",
+          "probability": 0.8785102963447571
+        },
+        {
+          "start": 44.58,
+          "end": 44.68,
+          "word": " o",
+          "probability": 0.9880736470222473
+        },
+        {
+          "start": 44.68,
+          "end": 44.88,
+          "word": " şey",
+          "probability": 0.9803101420402527
+        },
+        {
+          "start": 44.88,
+          "end": 45.22,
+          "word": " bir",
+          "probability": 0.2880987823009491
+        },
+        {
+          "start": 45.22,
+          "end": 45.4,
+          "word": " gece",
+          "probability": 0.9843168258666992
+        },
+        {
+          "start": 45.4,
+          "end": 45.64,
+          "word": " önce",
+          "probability": 0.9929914474487305
+        },
+        {
+          "start": 45.64,
+          "end": 45.9,
+          "word": " benim",
+          "probability": 0.9904721975326538
+        },
+        {
+          "start": 45.9,
+          "end": 46.34,
+          "word": " sesimle",
+          "probability": 0.9595454533894857
+        },
+        {
+          "start": 46.34,
+          "end": 46.56,
+          "word": " bütün",
+          "probability": 0.9897890686988831
+        },
+        {
+          "start": 46.56,
+          "end": 47.0,
+          "word": " kapıları",
+          "probability": 0.987711230913798
+        },
+        {
+          "start": 47.0,
+          "end": 47.42,
+          "word": " çalmış.",
+          "probability": 0.9922050833702087
+        }
+      ]
+    },
+    {
+      "start": 47.66,
+      "end": 49.26,
+      "text": " Herkes de beni değil o sesi kapatmış.",
+      "words": [
+        {
+          "start": 47.66,
+          "end": 47.94,
+          "word": " Herkes",
+          "probability": 0.8894686698913574
+        },
+        {
+          "start": 47.94,
+          "end": 48.06,
+          "word": " de",
+          "probability": 0.8595342040061951
+        },
+        {
+          "start": 48.06,
+          "end": 48.22,
+          "word": " beni",
+          "probability": 0.983723521232605
+        },
+        {
+          "start": 48.22,
+          "end": 48.4,
+          "word": " değil",
+          "probability": 0.8295336365699768
+        },
+        {
+          "start": 48.4,
+          "end": 48.64,
+          "word": " o",
+          "probability": 0.7136831879615784
+        },
+        {
+          "start": 48.64,
+          "end": 48.78,
+          "word": " sesi",
+          "probability": 0.9571346044540405
+        },
+        {
+          "start": 48.78,
+          "end": 49.26,
+          "word": " kapatmış.",
+          "probability": 0.9868871172269186
+        }
+      ]
+    },
+    {
+      "start": 49.68,
+      "end": 51.08,
+      "text": " Şimdi saat 12'yi geçmişti.",
+      "words": [
+        {
+          "start": 49.68,
+          "end": 49.92,
+          "word": " Şimdi",
+          "probability": 0.9875598549842834
+        },
+        {
+          "start": 49.92,
+          "end": 50.14,
+          "word": " saat",
+          "probability": 0.9888073205947876
+        },
+        {
+          "start": 50.14,
+          "end": 50.48,
+          "word": " 12",
+          "probability": 0.9823581576347351
+        },
+        {
+          "start": 50.48,
+          "end": 50.58,
+          "word": "'yi",
+          "probability": 0.9442945122718811
+        },
+        {
+          "start": 50.58,
+          "end": 51.08,
+          "word": " geçmişti.",
+          "probability": 0.9951340357462565
+        }
+      ]
+    },
+    {
+      "start": 51.3,
+      "end": 52.36,
+      "text": " Herkes yeniden duyuyordu.",
+      "words": [
+        {
+          "start": 51.3,
+          "end": 51.6,
+          "word": " Herkes",
+          "probability": 0.9904702007770538
+        },
+        {
+          "start": 51.6,
+          "end": 51.96,
+          "word": " yeniden",
+          "probability": 0.9989329278469086
+        },
+        {
+          "start": 51.96,
+          "end": 52.36,
+          "word": " duyuyordu.",
+          "probability": 0.9421690305074056
+        }
+      ]
+    },
+    {
+      "start": 52.74,
+      "end": 53.28,
+      "text": " Koşarak indim.",
+      "words": [
+        {
+          "start": 52.74,
+          "end": 53.04,
+          "word": " Koşarak",
+          "probability": 0.9841450651486715
+        },
+        {
+          "start": 53.04,
+          "end": 53.28,
+          "word": " indim.",
+          "probability": 0.9925971329212189
+        }
+      ]
+    },
+    {
+      "start": 53.6,
+      "end": 54.88,
+      "text": " Annem çoktan kapıya yürüyordu.",
+      "words": [
+        {
+          "start": 53.6,
+          "end": 53.82,
+          "word": " Annem",
+          "probability": 0.9702800810337067
+        },
+        {
+          "start": 53.82,
+          "end": 54.2,
+          "word": " çoktan",
+          "probability": 0.9844871461391449
+        },
+        {
+          "start": 54.2,
+          "end": 54.54,
+          "word": " kapıya",
+          "probability": 0.9951558113098145
+        },
+        {
+          "start": 54.54,
+          "end": 54.88,
+          "word": " yürüyordu.",
+          "probability": 0.9885527342557907
+        }
+      ]
+    },
+    {
+      "start": 55.28,
+      "end": 56.92,
+      "text": " Anne açma ben buradayım dedim.",
+      "words": [
+        {
+          "start": 55.28,
+          "end": 55.48,
+          "word": " Anne",
+          "probability": 0.9026556015014648
+        },
+        {
+          "start": 55.48,
+          "end": 55.88,
+          "word": " açma",
+          "probability": 0.9914561212062836
+        },
+        {
+          "start": 55.88,
+          "end": 56.18,
+          "word": " ben",
+          "probability": 0.6859775185585022
+        },
+        {
+          "start": 56.18,
+          "end": 56.6,
+          "word": " buradayım",
+          "probability": 0.9712743759155273
+        },
+        {
+          "start": 56.6,
+          "end": 56.92,
+          "word": " dedim.",
+          "probability": 0.8097893595695496
+        }
+      ]
+    },
+    {
+      "start": 56.92,
+      "end": 58.9,
+      "text": " Kapının arkasındaki de aynısını dedi.",
+      "words": [
+        {
+          "start": 56.92,
+          "end": 57.66,
+          "word": " Kapının",
+          "probability": 0.5518537797033787
+        },
+        {
+          "start": 57.66,
+          "end": 58.14,
+          "word": " arkasındaki",
+          "probability": 0.9782470067342123
+        },
+        {
+          "start": 58.14,
+          "end": 58.3,
+          "word": " de",
+          "probability": 0.9632224440574646
+        },
+        {
+          "start": 58.3,
+          "end": 58.72,
+          "word": " aynısını",
+          "probability": 0.989394411444664
+        },
+        {
+          "start": 58.72,
+          "end": 58.9,
+          "word": " dedi.",
+          "probability": 0.8844898343086243
+        }
+      ]
+    },
+    {
+      "start": 59.3,
+      "end": 62.2,
+      "text": " Annem bir bana baktı, bir kapıya baktı, eli kilitteydi.",
+      "words": [
+        {
+          "start": 59.3,
+          "end": 59.64,
+          "word": " Annem",
+          "probability": 0.817384660243988
+        },
+        {
+          "start": 59.64,
+          "end": 59.78,
+          "word": " bir",
+          "probability": 0.8187779188156128
+        },
+        {
+          "start": 59.78,
+          "end": 59.96,
+          "word": " bana",
+          "probability": 0.9470933079719543
+        },
+        {
+          "start": 59.96,
+          "end": 60.34,
+          "word": " baktı,",
+          "probability": 0.9858193099498749
+        },
+        {
+          "start": 60.6,
+          "end": 60.64,
+          "word": " bir",
+          "probability": 0.9653432369232178
+        },
+        {
+          "start": 60.64,
+          "end": 60.96,
+          "word": " kapıya",
+          "probability": 0.9935214122136434
+        },
+        {
+          "start": 60.96,
+          "end": 61.28,
+          "word": " baktı,",
+          "probability": 0.9974861443042755
+        },
+        {
+          "start": 61.56,
+          "end": 61.68,
+          "word": " eli",
+          "probability": 0.9031962752342224
+        },
+        {
+          "start": 61.68,
+          "end": 62.2,
+          "word": " kilitteydi.",
+          "probability": 0.8332464496294657
+        }
+      ]
+    },
+    {
+      "start": 62.64,
+      "end": 65.56,
+      "text": " Masadan kumandasını kaptım, eline verdim ve kendimi gösterdim.",
+      "words": [
+        {
+          "start": 62.64,
+          "end": 62.96,
+          "word": " Masadan",
+          "probability": 0.9848721623420715
+        },
+        {
+          "start": 62.96,
+          "end": 63.48,
+          "word": " kumandasını",
+          "probability": 0.9761183857917786
+        },
+        {
+          "start": 63.48,
+          "end": 63.82,
+          "word": " kaptım,",
+          "probability": 0.99620121717453
+        },
+        {
+          "start": 64.04,
+          "end": 64.24,
+          "word": " eline",
+          "probability": 0.97622349858284
+        },
+        {
+          "start": 64.24,
+          "end": 64.56,
+          "word": " verdim",
+          "probability": 0.9914869368076324
+        },
+        {
+          "start": 64.56,
+          "end": 64.76,
+          "word": " ve",
+          "probability": 0.9582999348640442
+        },
+        {
+          "start": 64.76,
+          "end": 65.08,
+          "word": " kendimi",
+          "probability": 0.9950572550296783
+        },
+        {
+          "start": 65.08,
+          "end": 65.56,
+          "word": " gösterdim.",
+          "probability": 0.9111609756946564
+        }
+      ]
+    },
+    {
+      "start": 65.88,
+      "end": 67.98,
+      "text": " Anlamadı, parmağının üstüne ben bastım.",
+      "words": [
+        {
+          "start": 65.88,
+          "end": 66.32,
+          "word": " Anlamadı,",
+          "probability": 0.9804250399271647
+        },
+        {
+          "start": 66.74,
+          "end": 67.12,
+          "word": " parmağının",
+          "probability": 0.9645636081695557
+        },
+        {
+          "start": 67.12,
+          "end": 67.46,
+          "word": " üstüne",
+          "probability": 0.9757480919361115
+        },
+        {
+          "start": 67.46,
+          "end": 67.64,
+          "word": " ben",
+          "probability": 0.9787237644195557
+        },
+        {
+          "start": 67.64,
+          "end": 67.98,
+          "word": " bastım.",
+          "probability": 0.9805627465248108
+        }
+      ]
+    },
+    {
+      "start": 68.5,
+      "end": 70.22,
+      "text": " Ev bir anda onun için sessizleşti.",
+      "words": [
+        {
+          "start": 68.5,
+          "end": 68.66,
+          "word": " Ev",
+          "probability": 0.9644383788108826
+        },
+        {
+          "start": 68.66,
+          "end": 68.88,
+          "word": " bir",
+          "probability": 0.943141520023346
+        },
+        {
+          "start": 68.88,
+          "end": 69.08,
+          "word": " anda",
+          "probability": 0.9844850301742554
+        },
+        {
+          "start": 69.08,
+          "end": 69.3,
+          "word": " onun",
+          "probability": 0.9889512658119202
+        },
+        {
+          "start": 69.3,
+          "end": 69.54,
+          "word": " için",
+          "probability": 0.997890293598175
+        },
+        {
+          "start": 69.54,
+          "end": 70.22,
+          "word": " sessizleşti.",
+          "probability": 0.941232693195343
+        }
+      ]
+    },
+    {
+      "start": 70.66,
+      "end": 72.34,
+      "text": " Dışarıdaki bağırıyordu, duymuyordu.",
+      "words": [
+        {
+          "start": 70.66,
+          "end": 71.04,
+          "word": " Dışarıdaki",
+          "probability": 0.9661905884742736
+        },
+        {
+          "start": 71.04,
+          "end": 71.64,
+          "word": " bağırıyordu,",
+          "probability": 0.8783729821443558
+        },
+        {
+          "start": 71.86,
+          "end": 72.34,
+          "word": " duymuyordu.",
+          "probability": 0.9849003553390503
+        }
+      ]
+    },
+    {
+      "start": 72.74,
+      "end": 74.28,
+      "text": " Ben ağlıyordum, onu da duymuyordu.",
+      "words": [
+        {
+          "start": 72.74,
+          "end": 72.88,
+          "word": " Ben",
+          "probability": 0.9931716918945312
+        },
+        {
+          "start": 72.88,
+          "end": 73.32,
+          "word": " ağlıyordum,",
+          "probability": 0.8175613284111023
+        },
+        {
+          "start": 73.58,
+          "end": 73.66,
+          "word": " onu",
+          "probability": 0.9828449487686157
+        },
+        {
+          "start": 73.66,
+          "end": 73.8,
+          "word": " da",
+          "probability": 0.9948461055755615
+        },
+        {
+          "start": 73.8,
+          "end": 74.28,
+          "word": " duymuyordu.",
+          "probability": 0.9929151087999344
+        }
+      ]
+    },
+    {
+      "start": 74.62,
+      "end": 76.88,
+      "text": " Ama kapıyı bıraktı, çünkü elini ben tutuyordu.",
+      "words": [
+        {
+          "start": 74.62,
+          "end": 74.8,
+          "word": " Ama",
+          "probability": 0.9952943921089172
+        },
+        {
+          "start": 74.8,
+          "end": 75.1,
+          "word": " kapıyı",
+          "probability": 0.9954001903533936
+        },
+        {
+          "start": 75.1,
+          "end": 75.52,
+          "word": " bıraktı,",
+          "probability": 0.9926309982935587
+        },
+        {
+          "start": 75.8,
+          "end": 75.94,
+          "word": " çünkü",
+          "probability": 0.9913297891616821
+        },
+        {
+          "start": 75.94,
+          "end": 76.24,
+          "word": " elini",
+          "probability": 0.9958365857601166
+        },
+        {
+          "start": 76.24,
+          "end": 76.42,
+          "word": " ben",
+          "probability": 0.9896344542503357
+        },
+        {
+          "start": 76.42,
+          "end": 76.88,
+          "word": " tutuyordu.",
+          "probability": 0.832873264948527
+        }
+      ]
+    },
+    {
+      "start": 77.4,
+      "end": 79.28,
+      "text": " Sabah baba annem kağıda her şeyi yazdı.",
+      "words": [
+        {
+          "start": 77.4,
+          "end": 77.72,
+          "word": " Sabah",
+          "probability": 0.9815423488616943
+        },
+        {
+          "start": 77.72,
+          "end": 77.88,
+          "word": " baba",
+          "probability": 0.9075355529785156
+        },
+        {
+          "start": 77.88,
+          "end": 78.14,
+          "word": " annem",
+          "probability": 0.925520658493042
+        },
+        {
+          "start": 78.14,
+          "end": 78.48,
+          "word": " kağıda",
+          "probability": 0.8280553221702576
+        },
+        {
+          "start": 78.48,
+          "end": 78.7,
+          "word": " her",
+          "probability": 0.9933195114135742
+        },
+        {
+          "start": 78.7,
+          "end": 78.92,
+          "word": " şeyi",
+          "probability": 0.9445297718048096
+        },
+        {
+          "start": 78.92,
+          "end": 79.28,
+          "word": " yazdı.",
+          "probability": 0.9970223307609558
+        }
+      ]
+    },
+    {
+      "start": 79.64,
+      "end": 80.92,
+      "text": " Meğer susturduğumuz sesler kaybolmuyormuş.",
+      "words": [
+        {
+          "start": 79.64,
+          "end": 79.88,
+          "word": " Meğer",
+          "probability": 0.6237053573131561
+        },
+        {
+          "start": 79.88,
+          "end": 80.46,
+          "word": " susturduğumuz",
+          "probability": 0.9761036157608032
+        },
+        {
+          "start": 80.46,
+          "end": 80.82,
+          "word": " sesler",
+          "probability": 0.9399538934230804
+        },
+        {
+          "start": 80.82,
+          "end": 81.13999999999999,
+          "word": " kaybolmuyormuş.",
+          "probability": 0.9832034587860108
+        }
+      ]
+    },
+    {
+      "start": 81.98,
+      "end": 86.58,
+      "text": " Söyledikleri duyulmayan ne varsa yıllardır kasabanın dışında birikmiş, sonunda bir şeye dönüşmüş.",
+      "words": [
+        {
+          "start": 81.98,
+          "end": 82.46,
+          "word": " Söyledikleri",
+          "probability": 0.9930955270926157
+        },
+        {
+          "start": 82.46,
+          "end": 82.96,
+          "word": " duyulmayan",
+          "probability": 0.8442981392145157
+        },
+        {
+          "start": 82.96,
+          "end": 83.1,
+          "word": " ne",
+          "probability": 0.9686663746833801
+        },
+        {
+          "start": 83.1,
+          "end": 83.38,
+          "word": " varsa",
+          "probability": 0.9944040775299072
+        },
+        {
+          "start": 83.38,
+          "end": 84.12,
+          "word": " yıllardır",
+          "probability": 0.9087585061788559
+        },
+        {
+          "start": 84.12,
+          "end": 84.58,
+          "word": " kasabanın",
+          "probability": 0.9590813914934794
+        },
+        {
+          "start": 84.58,
+          "end": 84.9,
+          "word": " dışında",
+          "probability": 0.9971553981304169
+        },
+        {
+          "start": 84.9,
+          "end": 85.3,
+          "word": " birikmiş,",
+          "probability": 0.9895381728808085
+        },
+        {
+          "start": 85.48,
+          "end": 85.84,
+          "word": " sonunda",
+          "probability": 0.9958978295326233
+        },
+        {
+          "start": 85.84,
+          "end": 85.98,
+          "word": " bir",
+          "probability": 0.9731403589248657
+        },
+        {
+          "start": 85.98,
+          "end": 86.14,
+          "word": " şeye",
+          "probability": 0.8890740275382996
+        },
+        {
+          "start": 86.14,
+          "end": 86.58,
+          "word": " dönüşmüş.",
+          "probability": 0.9975950916608175
+        }
+      ]
+    },
+    {
+      "start": 86.58,
+      "end": 89.26,
+      "text": " Tek istediği biri onu duysun da kapıyı açsın.",
+      "words": [
+        {
+          "start": 86.58,
+          "end": 87.18,
+          "word": " Tek",
+          "probability": 0.8565525412559509
+        },
+        {
+          "start": 87.18,
+          "end": 87.7,
+          "word": " istediği",
+          "probability": 0.9947419166564941
+        },
+        {
+          "start": 87.7,
+          "end": 87.94,
+          "word": " biri",
+          "probability": 0.903287410736084
+        },
+        {
+          "start": 87.94,
+          "end": 88.14,
+          "word": " onu",
+          "probability": 0.9584172368049622
+        },
+        {
+          "start": 88.14,
+          "end": 88.54,
+          "word": " duysun",
+          "probability": 0.9691216548283895
+        },
+        {
+          "start": 88.54,
+          "end": 88.64,
+          "word": " da",
+          "probability": 0.9719687104225159
+        },
+        {
+          "start": 88.64,
+          "end": 88.94,
+          "word": " kapıyı",
+          "probability": 0.981490969657898
+        },
+        {
+          "start": 88.94,
+          "end": 89.26,
+          "word": " açsın.",
+          "probability": 0.9855765998363495
+        }
+      ]
+    },
+    {
+      "start": 89.66,
+      "end": 91.5,
+      "text": " Kendi sesi olmadığı için de ödünç alıyormuş.",
+      "words": [
+        {
+          "start": 89.66,
+          "end": 89.88,
+          "word": " Kendi",
+          "probability": 0.9194369316101074
+        },
+        {
+          "start": 89.88,
+          "end": 90.04,
+          "word": " sesi",
+          "probability": 0.9100967049598694
+        },
+        {
+          "start": 90.04,
+          "end": 90.5,
+          "word": " olmadığı",
+          "probability": 0.9394945104916891
+        },
+        {
+          "start": 90.5,
+          "end": 90.66,
+          "word": " için",
+          "probability": 0.8481767773628235
+        },
+        {
+          "start": 90.66,
+          "end": 90.78,
+          "word": " de",
+          "probability": 0.9439095258712769
+        },
+        {
+          "start": 90.78,
+          "end": 91.14,
+          "word": " ödünç",
+          "probability": 0.9531634896993637
+        },
+        {
+          "start": 91.14,
+          "end": 91.5,
+          "word": " alıyormuş.",
+          "probability": 0.9927372733751932
+        }
+      ]
+    },
+    {
+      "start": 91.86,
+      "end": 92.94,
+      "text": " O hafta benimkini almış.",
+      "words": [
+        {
+          "start": 91.86,
+          "end": 91.96,
+          "word": " O",
+          "probability": 0.9504026174545288
+        },
+        {
+          "start": 91.96,
+          "end": 92.22,
+          "word": " hafta",
+          "probability": 0.9850925207138062
+        },
+        {
+          "start": 92.22,
+          "end": 92.58,
+          "word": " benimkini",
+          "probability": 0.9684057434399923
+        },
+        {
+          "start": 92.58,
+          "end": 92.94,
+          "word": " almış.",
+          "probability": 0.9951881170272827
+        }
+      ]
+    },
+    {
+      "start": 93.38,
+      "end": 97.04,
+      "text": " Şimdi her gece 12'de annen beni sessiz alıyor, sonra gelip yanıma yatıyor.",
+      "words": [
+        {
+          "start": 93.38,
+          "end": 93.52,
+          "word": " Şimdi",
+          "probability": 0.9847822785377502
+        },
+        {
+          "start": 93.52,
+          "end": 93.8,
+          "word": " her",
+          "probability": 0.978669285774231
+        },
+        {
+          "start": 93.8,
+          "end": 94.0,
+          "word": " gece",
+          "probability": 0.9909626841545105
+        },
+        {
+          "start": 94.0,
+          "end": 94.52,
+          "word": " 12'de",
+          "probability": 0.7782795627911886
+        },
+        {
+          "start": 94.52,
+          "end": 94.92,
+          "word": " annen",
+          "probability": 0.6534185409545898
+        },
+        {
+          "start": 94.92,
+          "end": 95.04,
+          "word": " beni",
+          "probability": 0.9968509078025818
+        },
+        {
+          "start": 95.04,
+          "end": 95.4,
+          "word": " sessiz",
+          "probability": 0.8534207940101624
+        },
+        {
+          "start": 95.4,
+          "end": 95.74,
+          "word": " alıyor,",
+          "probability": 0.8284727036952972
+        },
+        {
+          "start": 96.02,
+          "end": 96.14,
+          "word": " sonra",
+          "probability": 0.9733071327209473
+        },
+        {
+          "start": 96.14,
+          "end": 96.46,
+          "word": " gelip",
+          "probability": 0.995662122964859
+        },
+        {
+          "start": 96.46,
+          "end": 96.72,
+          "word": " yanıma",
+          "probability": 0.9976808130741119
+        },
+        {
+          "start": 96.72,
+          "end": 97.04,
+          "word": " yatıyor.",
+          "probability": 0.9967212080955505
+        }
+      ]
+    },
+    {
+      "start": 97.44,
+      "end": 99.72,
+      "text": " Dışarıdaki hala anne diye sesleniyor.",
+      "words": [
+        {
+          "start": 97.44,
+          "end": 97.88,
+          "word": " Dışarıdaki",
+          "probability": 0.9631064891815185
+        },
+        {
+          "start": 97.88,
+          "end": 98.28,
+          "word": " hala",
+          "probability": 0.7595851421356201
+        },
+        {
+          "start": 98.28,
+          "end": 98.76,
+          "word": " anne",
+          "probability": 0.2220764309167862
+        },
+        {
+          "start": 98.76,
+          "end": 99.16,
+          "word": " diye",
+          "probability": 0.3744262158870697
+        },
+        {
+          "start": 99.16,
+          "end": 99.72,
+          "word": " sesleniyor.",
+          "probability": 0.9854535659154257
+        }
+      ]
+    },
+    {
+      "start": 100.06,
+      "end": 102.36,
+      "text": " Kumandaya her bastığımızda biraz daha büyüyor.",
+      "words": [
+        {
+          "start": 100.06,
+          "end": 100.5,
+          "word": " Kumandaya",
+          "probability": 0.9278526504834493
+        },
+        {
+          "start": 100.5,
+          "end": 100.72,
+          "word": " her",
+          "probability": 0.9824492931365967
+        },
+        {
+          "start": 100.72,
+          "end": 101.38,
+          "word": " bastığımızda",
+          "probability": 0.9424506425857544
+        },
+        {
+          "start": 101.38,
+          "end": 101.76,
+          "word": " biraz",
+          "probability": 0.9217743277549744
+        },
+        {
+          "start": 101.76,
+          "end": 102.02,
+          "word": " daha",
+          "probability": 0.9959470629692078
+        },
+        {
+          "start": 102.02,
+          "end": 102.36,
+          "word": " büyüyor.",
+          "probability": 0.9889428317546844
+        }
+      ]
+    }
+  ]
+}

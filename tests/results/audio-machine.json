@@ -1,0 +1,42 @@
+{
+  "01-cizgiler": {
+    "duration": 103.93333333333334,
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_peak_dbfs": -4.99,
+    "clipped_samples": 0,
+    "finite": true,
+    "asr_retry": [],
+    "listening": "not_performed"
+  },
+  "02-kumanda": {
+    "duration": 112.43333333333334,
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_peak_dbfs": -4.98,
+    "clipped_samples": 0,
+    "finite": true,
+    "asr_retry": [],
+    "listening": "not_performed"
+  },
+  "probe-en": {
+    "duration": 8.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_peak_dbfs": -5.0,
+    "clipped_samples": 0,
+    "finite": true,
+    "asr_retry": [],
+    "listening": "not_performed"
+  },
+  "probe-de": {
+    "duration": 8.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_peak_dbfs": -5.0,
+    "clipped_samples": 0,
+    "finite": true,
+    "asr_retry": [],
+    "listening": "not_performed"
+  }
+}

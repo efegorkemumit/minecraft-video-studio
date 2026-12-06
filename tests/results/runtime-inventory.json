@@ -1,0 +1,23 @@
+{
+  "platform": "Windows",
+  "base_python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+  "blender": "4.5.17 LTS",
+  "gpu": "NVIDIA RTX 3070 8 GB",
+  "tts": {
+    "package": "chatterbox-tts 0.1.7",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.2.0",
+    "numpy": "1.26.4",
+    "soundfile": "0.14.0",
+    "model_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "scope": "Existing configured environment; clean installation not tested"
+  },
+  "asr": {
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "deps": "Configured in runtime.local.json on each machine"
+  },
+  "paid_services": false,
+  "git": "Production evidence predates the separate GitHub distribution; see tests/results/distribution.json."
+}

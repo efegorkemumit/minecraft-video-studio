@@ -1,0 +1,148 @@
+{
+  "shot-015": {
+    "type": "reading_table",
+    "purpose": "Keep both hands in contact with the newspaper."
+  },
+  "shot-004": {
+    "type": "scene_details",
+    "purpose": "Seat the grandfather on a visible bench instead of leaving a seated pose unsupported.",
+    "boxes": [
+      {
+        "name": "Grandfather bench seat",
+        "position": [
+          0,
+          0.03,
+          0.53
+        ],
+        "size": [
+          1.35,
+          0.65,
+          0.12
+        ],
+        "color": "#ae7549"
+      },
+      {
+        "name": "Grandfather bench back",
+        "position": [
+          0,
+          0.38,
+          1.0
+        ],
+        "size": [
+          1.35,
+          0.12,
+          0.85
+        ],
+        "color": "#bb8857"
+      },
+      {
+        "name": "Grandfather bench leg",
+        "position": [
+          -0.52,
+          -0.17,
+          0.25
+        ],
+        "size": [
+          0.1,
+          0.1,
+          0.5
+        ],
+        "color": "#665449"
+      },
+      {
+        "name": "Grandfather bench leg",
+        "position": [
+          -0.52,
+          0.25,
+          0.25
+        ],
+        "size": [
+          0.1,
+          0.1,
+          0.5
+        ],
+        "color": "#665449"
+      },
+      {
+        "name": "Grandfather bench leg",
+        "position": [
+          0.52,
+          -0.17,
+          0.25
+        ],
+        "size": [
+          0.1,
+          0.1,
+          0.5
+        ],
+        "color": "#665449"
+      },
+      {
+        "name": "Grandfather bench leg",
+        "position": [
+          0.52,
+          0.25,
+          0.25
+        ],
+        "size": [
+          0.1,
+          0.1,
+          0.5
+        ],
+        "color": "#665449"
+      }
+    ]
+  },
+  "shot-024": {
+    "type": "scene_details",
+    "purpose": "Keep the unmarked forehead visible by removing its overlapping label.",
+    "texts": {
+      "Story label": ""
+    }
+  },
+  "shot-028": {
+    "type": "blocking_walk",
+    "purpose": "Step around the dining chairs with an actual gait instead of sliding."
+  },
+  "shot-042": {
+    "type": "scene_details",
+    "purpose": "Make the fallen striped towel visible below the uncovered mirror.",
+    "move": {
+      "Fallen towel": [
+        0.4,
+        1.7,
+        0.04
+      ]
+    },
+    "boxes": [
+      {
+        "name": "Fallen towel stripe A",
+        "position": [
+          0.4,
+          1.45,
+          0.075
+        ],
+        "size": [
+          1.6,
+          0.06,
+          0.012
+        ],
+        "color": "#e8ccba"
+      },
+      {
+        "name": "Fallen towel stripe B",
+        "position": [
+          0.4,
+          1.95,
+          0.075
+        ],
+        "size": [
+          1.6,
+          0.06,
+          0.012
+        ],
+        "color": "#e8ccba"
+      }
+    ]
+  }
+}

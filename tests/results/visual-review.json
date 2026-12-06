@@ -1,0 +1,118 @@
+{
+  "scope": "Both final encoded films: all 102 shot midframes and 102 paired source frames, plus four temporal samples for each of 14 selected motion shots. Known observed framing/contact defects corrected and affected output frames rechecked.",
+  "normal_speed_full_playback": "not_performed",
+  "listening": "not_performed",
+  "probe-en": {
+    "summary": "Encoded final probe midframe inspected; actor, line, framing and scenery visible.",
+    "sample_time": 4.0,
+    "normal_speed_full_playback": "not_performed",
+    "listening": "not_performed",
+    "full_language_film": "not_tested"
+  },
+  "probe-de": {
+    "summary": "Encoded final probe midframe inspected; actor, line, framing and scenery visible.",
+    "sample_time": 4.0,
+    "normal_speed_full_playback": "not_performed",
+    "listening": "not_performed",
+    "full_language_film": "not_tested"
+  },
+  "01-cizgiler": {
+    "status": "sampled_frames_reviewed",
+    "summary": "48 final plan karesi, 48 kaynak karşılaştırması ve 5 hareket dizisi incelendi; kadraj, havlu ve temas sorunları düzeltildi",
+    "output_sha256": "01b17a2a3b549e84c8f9de00edada1de2c8d2a987496f8d9cad20f93138e9655",
+    "shots_reviewed": 48,
+    "reference_pairs": 48,
+    "motion_shots": [
+      "shot-013",
+      "shot-028",
+      "shot-036",
+      "shot-037",
+      "shot-045"
+    ],
+    "motion_samples_per_shot": 4,
+    "final_sheets": [
+      "build/01-cizgiler/review/final-1.jpg",
+      "build/01-cizgiler/review/final-2.jpg",
+      "build/01-cizgiler/review/final-3.jpg"
+    ],
+    "comparison_sheets": [
+      "build/01-cizgiler/review/compare-1.jpg",
+      "build/01-cizgiler/review/compare-2.jpg",
+      "build/01-cizgiler/review/compare-3.jpg",
+      "build/01-cizgiler/review/compare-4.jpg",
+      "build/01-cizgiler/review/compare-5.jpg",
+      "build/01-cizgiler/review/compare-6.jpg"
+    ],
+    "motion_sheets": [
+      "build/01-cizgiler/review/motion-final-1.jpg",
+      "build/01-cizgiler/review/motion-final-2.jpg"
+    ],
+    "findings": [
+      "Forehead changes, separate mirror line counts, question order, escape and final first lie remain legible",
+      "Fallen towel correction is visible in the encoded final",
+      "Walking camera tracks the character; crawl/run/hug samples inspected"
+    ],
+    "differences": [
+      "Some early short inserts and cut boundaries differ from the source",
+      "Camera distance, poses, expressions, set geometry and represented line density are approximations",
+      "Final duration 103.93 seconds versus source 91.61 seconds"
+    ],
+    "normal_speed_full_playback": "not_performed",
+    "listening": "not_performed",
+    "prior_mux_sha256": "1ded8331ebf91f18b704e005174b3ded05fee1c68833561b8ceb7364909f72e2",
+    "remux_verification": "Video bitstream hash is identical to the visually inspected version; only timestamps changed. See tests/results/timing.json."
+  },
+  "02-kumanda": {
+    "status": "sampled_frames_reviewed",
+    "summary": "54 final plan karesi, 54 kaynak karşılaştırması ve 9 hareket dizisi incelendi; yatak, kumanda ve yazı sahneleri düzeltildi",
+    "output_sha256": "f7df71241b0dcb5901ba68952e0c5cae97cd964c955a9c5597289a74f7ace93a",
+    "shots_reviewed": 54,
+    "reference_pairs": 54,
+    "motion_shots": [
+      "shot-019",
+      "shot-026",
+      "shot-031",
+      "shot-036",
+      "shot-037",
+      "shot-041",
+      "shot-046",
+      "shot-053",
+      "shot-054"
+    ],
+    "motion_samples_per_shot": 4,
+    "final_sheets": [
+      "build/02-kumanda/review/final-1.jpg",
+      "build/02-kumanda/review/final-2.jpg",
+      "build/02-kumanda/review/final-3.jpg",
+      "build/02-kumanda/review/final-4.jpg"
+    ],
+    "comparison_sheets": [
+      "build/02-kumanda/review/compare-1.jpg",
+      "build/02-kumanda/review/compare-2.jpg",
+      "build/02-kumanda/review/compare-3.jpg",
+      "build/02-kumanda/review/compare-4.jpg",
+      "build/02-kumanda/review/compare-5.jpg",
+      "build/02-kumanda/review/compare-6.jpg",
+      "build/02-kumanda/review/compare-7.jpg"
+    ],
+    "motion_sheets": [
+      "build/02-kumanda/review/motion-final-1.jpg",
+      "build/02-kumanda/review/motion-final-2.jpg",
+      "build/02-kumanda/review/motion-final-3.jpg"
+    ],
+    "findings": [
+      "Remote handoff, note, midnight clock, descent and growing silhouette readable in sampled frames",
+      "Hip-driven sit-up retains legs on the bed",
+      "Final shot 51 revised to place mother beside the mattress facing child, with remote visible; encoded final rechecked"
+    ],
+    "differences": [
+      "Camera distances, character poses, lighting and particle/glass effects differ from the source",
+      "Some source close-up inserts are represented by wider views",
+      "Final duration 112.43 seconds versus source 103.62 seconds"
+    ],
+    "normal_speed_full_playback": "not_performed",
+    "listening": "not_performed",
+    "prior_mux_sha256": "64b57ef4a6219139d7b1969784e6b0ac56aa329198687c21d75f4312ba2f35f1",
+    "remux_verification": "Video bitstream hash is identical to the visually inspected version; only timestamps changed. See tests/results/timing.json."
+  }
+}

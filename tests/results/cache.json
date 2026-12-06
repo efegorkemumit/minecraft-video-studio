@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "resolution": [
+    320,
+    568
+  ],
+  "fps": 30,
+  "shots": 2,
+  "frames": 60,
+  "samples": 8,
+  "cache": "all frames reused",
+  "recovery": "one truncated frame repaired, other frames unchanged",
+  "edit": "only the edited scene rendered",
+  "timings": {
+    "initial": 0.6345853805541992,
+    "cached": 0.8979907035827637,
+    "recovery": 41.505597829818726,
+    "edit": 9.630040407180786
+  },
+  "scope": "silent integration probe, not a full quality or long-film test"
+}

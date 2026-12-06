@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "Both films reassembled from the unpacked kit in a different folder on this same Windows machine, with no runtime.local.json. Existing system Python and FFmpeg were used.",
+  "new_machine_tts_or_render_installation": "not_tested",
+  "listening": "not_performed",
+  "source_archive_sha256": "b38552ea416446dd001d407d65a9c5e512adc264ffe0550b5772972a344486b1",
+  "extracted_to": "tests/artifacts/package-1796535034238595500/minecraft-video-studio",
+  "films": [
+    {
+      "project": "01-cizgiler",
+      "sha256": "01b17a2a3b549e84c8f9de00edada1de2c8d2a987496f8d9cad20f93138e9655",
+      "same_output": true,
+      "seconds": 9.36
+    },
+    {
+      "project": "02-kumanda",
+      "sha256": "f7df71241b0dcb5901ba68952e0c5cae97cd964c955a9c5597289a74f7ace93a",
+      "same_output": true,
+      "seconds": 9.95
+    }
+  ]
+}

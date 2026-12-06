@@ -1,0 +1,48 @@
+{
+  "technical": "passed",
+  "full_decode": true,
+  "sha256": "23f0b95b066cdc2fb0788542d3bb6b9f3923f15a4ec0b65089e8c5c12f7565fc",
+  "duration": 16.021367,
+  "chapters": [
+    {
+      "title": "English probe",
+      "video": "outputs/probe-en-en-576x1024.mp4",
+      "qa": "outputs/probe-en-en-576x1024.qa.json",
+      "language": "en",
+      "continuity_id": "probe-v1",
+      "state_in": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "state_out": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "duration": 8.0,
+      "start": 0,
+      "sha256": "501c35da88811d464458e637776a31d65a5deb39e1ad2579cbfb60002f5cb860"
+    },
+    {
+      "title": "English probe",
+      "video": "outputs/probe-en-en-576x1024.mp4",
+      "qa": "outputs/probe-en-en-576x1024.qa.json",
+      "language": "en",
+      "continuity_id": "probe-v1",
+      "state_in": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "state_out": {
+        "scene": "town",
+        "actor": "grandpa"
+      },
+      "duration": 8.0,
+      "start": 8.0,
+      "sha256": "501c35da88811d464458e637776a31d65a5deb39e1ad2579cbfb60002f5cb860"
+    }
+  ],
+  "visual": "not_reviewed",
+  "listening": "not_performed",
+  "continuity": "manifest_state_checked",
+  "stress_test": true
+}

@@ -1,0 +1,402 @@
+{
+  "file": "02-kumanda-tr-1080x1920.mp4",
+  "sha256": "f7df71241b0dcb5901ba68952e0c5cae97cd964c955a9c5597289a74f7ace93a",
+  "full_decode": true,
+  "frames": 3373,
+  "duration": 112.433333,
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "audio_duration": 112.433333,
+  "source_duration": 103.615986,
+  "shot_count": 54,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 52,
+      "sha256": "07702257181f4975798c3d0742475c9d524c38079b5bd3926586705e2d1f178b",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-001/video.mp4"
+    },
+    {
+      "shot": "shot-002",
+      "frames": 42,
+      "sha256": "6ee2a572755108438718ab3c620c680dc2771132a7ecf3ebd94cd246fae4c4f3",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-002/video.mp4"
+    },
+    {
+      "shot": "shot-003",
+      "frames": 44,
+      "sha256": "05fb7cbc3d286791ebc34406b7fe73326c63ad4682e76c665b463ae0e28ab28c",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-003/video.mp4"
+    },
+    {
+      "shot": "shot-004",
+      "frames": 54,
+      "sha256": "2a537629168a64a524d2c3e8dae1de054657cb240fe9cddfae476678680459d2",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-004/video.mp4"
+    },
+    {
+      "shot": "shot-005",
+      "frames": 24,
+      "sha256": "fffca222a73469a17ad21891f9c4b086fc2a361cc5aa173fc73e8f0ebced9039",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-005/video.mp4"
+    },
+    {
+      "shot": "shot-006",
+      "frames": 63,
+      "sha256": "69691df12ec7828a305dcf262709b6c638885d0aef9c5b63a89b93ecfd53db43",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-006/video.mp4"
+    },
+    {
+      "shot": "shot-007",
+      "frames": 81,
+      "sha256": "a59bea9ad9b65b13fbb7b578ccae0aedb14deeaa0ca36d74c6e7445e3926e1f2",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-007/video.mp4"
+    },
+    {
+      "shot": "shot-008",
+      "frames": 72,
+      "sha256": "8592e712879610c22e24cb4f280b88ff20bbbc79ce0a618095fd916ccde01b4d",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-008/video.mp4"
+    },
+    {
+      "shot": "shot-009",
+      "frames": 67,
+      "sha256": "f054efee9b283dcb8bfd78a03c1430ec84b05522ffde2c5c5596f9a69fdc163e",
+      "override": true,
+      "source": "build/02-kumanda/overrides/shot-009/video.mp4"
+    },
+    {
+      "shot": "shot-010",
+      "frames": 68,
+      "sha256": "6b7eeb072d91afcc210ba1ba897a97eba1a3b5c0ae36d950e14c9368bd53b977",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-010/video.mp4"
+    },
+    {
+      "shot": "shot-011",
+      "frames": 36,
+      "sha256": "74b64c404fcc246cce25706b465fa2fab01c1cfa1f99ed272dea9be2b9671dab",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-011/video.mp4"
+    },
+    {
+      "shot": "shot-012",
+      "frames": 54,
+      "sha256": "76248adb2c6065ea2f5c4b40602e2f2e008f8474dbd8b6fd3772bdb25fd44223",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-012/video.mp4"
+    },
+    {
+      "shot": "shot-013",
+      "frames": 51,
+      "sha256": "3e48118886b6ffb8870cb3f4f0a6c978ea39030ed2e75443112eb9ebc37dbf56",
+      "override": true,
+      "source": "build/02-kumanda/overrides/shot-013/video.mp4"
+    },
+    {
+      "shot": "shot-014",
+      "frames": 54,
+      "sha256": "1f14ae4a09c7072cf8503282651a12670f180c6a6bb91a34e51b8d712aba0b1b",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-014/video.mp4"
+    },
+    {
+      "shot": "shot-015",
+      "frames": 45,
+      "sha256": "2570e5311224f36666e229a2187b85050773d5581eedbdbcfb4eca8a6126fdc4",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-015/video.mp4"
+    },
+    {
+      "shot": "shot-016",
+      "frames": 107,
+      "sha256": "c53013ac46568d9cda060c2785e346991af748fcce9ddf854560023613e4169c",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-016/video.mp4"
+    },
+    {
+      "shot": "shot-017",
+      "frames": 61,
+      "sha256": "21e145658c83f7c34824e0c2bd31eeb59f4f961a048f11767d97ce6db09b98ed",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-017/video.mp4"
+    },
+    {
+      "shot": "shot-018",
+      "frames": 59,
+      "sha256": "9d9cf4e7ee0edfb5e7b676a78810406ddae1bee33c37ca63a7612366ac03b4f6",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-018/video.mp4"
+    },
+    {
+      "shot": "shot-019",
+      "frames": 66,
+      "sha256": "f741a809bada0c2c5b45aff1cd8e9929111f9f554b3f2cc6ef4f163a376c2c1e",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-019/video.mp4"
+    },
+    {
+      "shot": "shot-020",
+      "frames": 65,
+      "sha256": "d9803f393abfcc126de873a2a74ea0620334f0374393c393050a76abf2171aa4",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-020/video.mp4"
+    },
+    {
+      "shot": "shot-021",
+      "frames": 43,
+      "sha256": "a5828c1029d9beb3c6426f2f0818946435b11b16b0e060a19373557529761c44",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-021/video.mp4"
+    },
+    {
+      "shot": "shot-022",
+      "frames": 64,
+      "sha256": "9912b969c6d5e175075105b1cdc08f60b2fdd2a9bf70e055ef9e0ea545e38b07",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-022/video.mp4"
+    },
+    {
+      "shot": "shot-023",
+      "frames": 40,
+      "sha256": "733a613f2368e3a50251facfacc97570d3f70b238954d988e314a2ae4d4e912d",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-023/video.mp4"
+    },
+    {
+      "shot": "shot-024",
+      "frames": 68,
+      "sha256": "0ce8f3a00e5ee539c8726475ece167b8427ef2b86c34dba60da66d59b77fd19c",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-024/video.mp4"
+    },
+    {
+      "shot": "shot-025",
+      "frames": 37,
+      "sha256": "0b1d91bedda5d0a53465a6d6e74a7493b409cdce5118c84014b7ff916bab3466",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-025/video.mp4"
+    },
+    {
+      "shot": "shot-026",
+      "frames": 38,
+      "sha256": "c5d89d328b19c9bc341baaeb3f6f56e6ccf87a1c56a70418a924e921e1c92351",
+      "override": true,
+      "source": "build/02-kumanda/overrides/shot-026/video.mp4"
+    },
+    {
+      "shot": "shot-027",
+      "frames": 108,
+      "sha256": "5a24212941f10170f82bda2ac2b12dbfd72863b30c826142f6a646a3e4a79230",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-027/video.mp4"
+    },
+    {
+      "shot": "shot-028",
+      "frames": 65,
+      "sha256": "7c844ae3da9a59a27d8bd6f7bd4bee9a215deb1f71a9fd759ac6143ad25840a0",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-028/video.mp4"
+    },
+    {
+      "shot": "shot-029",
+      "frames": 52,
+      "sha256": "b69872c7ca2591786fc62dc63c3d6afffed174ae8c60488c6ed03e31b5cec2c5",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-029/video.mp4"
+    },
+    {
+      "shot": "shot-030",
+      "frames": 47,
+      "sha256": "175e119e2767a3e5a977ca95bc4cb836d3a2c12811190d8591d7564170372318",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-030/video.mp4"
+    },
+    {
+      "shot": "shot-031",
+      "frames": 43,
+      "sha256": "e5d9750b9659a4fb07af2082ec12b6ecf1b19cd8e06b7f7cbb37d78ee69d2c66",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-031/video.mp4"
+    },
+    {
+      "shot": "shot-032",
+      "frames": 94,
+      "sha256": "682c000dc171f9514c1609c8c41b8c8b2a5c24033ec471624066cb7b4fa96bc8",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-032/video.mp4"
+    },
+    {
+      "shot": "shot-033",
+      "frames": 66,
+      "sha256": "070bf5f54491637b251f91bbb68eef3f39b18e1c806832feacb48b7060da4d8c",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-033/video.mp4"
+    },
+    {
+      "shot": "shot-034",
+      "frames": 69,
+      "sha256": "3113e5e73b16463e27bd0b58ae99885d396e2305db1bb8efabc54080470cd29f",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-034/video.mp4"
+    },
+    {
+      "shot": "shot-035",
+      "frames": 62,
+      "sha256": "acbfead841c2e981a06792acc3b802af9168f9098185aedda99021e215e477cd",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-035/video.mp4"
+    },
+    {
+      "shot": "shot-036",
+      "frames": 74,
+      "sha256": "bc07669e71930a48643242749ea8dd81be96c308e7e48ac9d0e4a43ab7a91753",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-036/video.mp4"
+    },
+    {
+      "shot": "shot-037",
+      "frames": 85,
+      "sha256": "36381fe141fbf1f6abcf1bbbf54af4345ecc2ecb323b65404bf668af10dcf8fd",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-037/video.mp4"
+    },
+    {
+      "shot": "shot-038",
+      "frames": 67,
+      "sha256": "3585f360818d413c7f094ddd0c7bb1e98a88d9a3dc92d63ce62f2b1ca93af615",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-038/video.mp4"
+    },
+    {
+      "shot": "shot-039",
+      "frames": 62,
+      "sha256": "cd336e971377bfd1473840767d1c6af93f2e68cce1433987bc723fa24212ef00",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-039/video.mp4"
+    },
+    {
+      "shot": "shot-040",
+      "frames": 56,
+      "sha256": "7f093003f7dd9a17f5ef685a096df0a3f99c1b7627f59c57ea45773ed7f84afa",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-040/video.mp4"
+    },
+    {
+      "shot": "shot-041",
+      "frames": 84,
+      "sha256": "2953e39295f8d0f026d33aa8d3bf50333c927199b495d91305274afbdbf2b764",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-041/video.mp4"
+    },
+    {
+      "shot": "shot-042",
+      "frames": 71,
+      "sha256": "e3fc685b66a5bf883f9c79c57005fe6a526446aa1ba5e5169d076bf4510bfb40",
+      "override": true,
+      "source": "build/02-kumanda/overrides/shot-042/video.mp4"
+    },
+    {
+      "shot": "shot-043",
+      "frames": 65,
+      "sha256": "9d50436e6c25c93f241e50012635b0f259e3afb18df94f35caca2a343ae814be",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-043/video.mp4"
+    },
+    {
+      "shot": "shot-044",
+      "frames": 58,
+      "sha256": "518838525f09a92ebcb515202bc2fbb3749b096f0caf9dbd66c3349c21923960",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-044/video.mp4"
+    },
+    {
+      "shot": "shot-045",
+      "frames": 84,
+      "sha256": "9d86c57d0ab609e6b698f35e836022a6b8842e95055346dcb022ac6b0896c272",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-045/video.mp4"
+    },
+    {
+      "shot": "shot-046",
+      "frames": 72,
+      "sha256": "3e47df7b3a109e4ef6816938f5644440debf8045c136e253ffee41eda3b3ebe1",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-046/video.mp4"
+    },
+    {
+      "shot": "shot-047",
+      "frames": 60,
+      "sha256": "356916c80dde72b6726cd1b05b026db8a950c400044641fc8929443d2ec65f64",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-047/video.mp4"
+    },
+    {
+      "shot": "shot-048",
+      "frames": 79,
+      "sha256": "571cef3c69c3447ca38adddfc04d1bdebf913dbb71d98f88809ba4fce7e23107",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-048/video.mp4"
+    },
+    {
+      "shot": "shot-049",
+      "frames": 58,
+      "sha256": "f0f8648dddfc71633eb835b353864cf62dcbf8800e40b14f3e3ef58d6556154f",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-049/video.mp4"
+    },
+    {
+      "shot": "shot-050",
+      "frames": 47,
+      "sha256": "098df6a4599e2798a693e22d08eed293621dbbf36dfb1401222fde61f75675ad",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-050/video.mp4"
+    },
+    {
+      "shot": "shot-051",
+      "frames": 105,
+      "sha256": "82916d541a97ae2099be14f65bf17ec2a09cadbbee6bb7d875eb8e673ad5085a",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-051/video.mp4"
+    },
+    {
+      "shot": "shot-052",
+      "frames": 63,
+      "sha256": "6bd54cbeee1a6801437c2bbe88eaa6f195c993f7e652c204907300db22abf013",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-052/video.mp4"
+    },
+    {
+      "shot": "shot-053",
+      "frames": 49,
+      "sha256": "ce040034a2758520e71214ec549995fb90f24c6d4740daf4417a915a242656a1",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-053/video.mp4"
+    },
+    {
+      "shot": "shot-054",
+      "frames": 73,
+      "sha256": "d34c787d1e725865995a920869437406ec2af48fb393f5c26c5bff83e429755d",
+      "override": false,
+      "source": "build/02-kumanda/shots/shot-054/video.mp4"
+    }
+  ],
+  "constant_frame_grid": true,
+  "time_base": "1/30000",
+  "technical": "passed",
+  "visual": "sampled_frames_reviewed",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested",
+  "visual_evidence": "tests/results/visual-review.json",
+  "normal_speed_full_playback": "not_performed"
+}

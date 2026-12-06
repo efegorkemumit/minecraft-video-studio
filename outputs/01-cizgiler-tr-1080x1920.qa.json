@@ -1,0 +1,360 @@
+{
+  "file": "01-cizgiler-tr-1080x1920.mp4",
+  "sha256": "01b17a2a3b549e84c8f9de00edada1de2c8d2a987496f8d9cad20f93138e9655",
+  "full_decode": true,
+  "frames": 3118,
+  "duration": 103.933333,
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "audio_duration": 103.933333,
+  "source_duration": 91.605011,
+  "shot_count": 48,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 49,
+      "sha256": "48cae03c56c0bd6b5aff30d3e08b59f7eaf52507b64c9f1e37e3dd5ed0d089af",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-001/video.mp4"
+    },
+    {
+      "shot": "shot-002",
+      "frames": 27,
+      "sha256": "466850d5f99c59c226543cdf610673ac01b6a5e1a3b36a3479f1947e13aebcac",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-002/video.mp4"
+    },
+    {
+      "shot": "shot-003",
+      "frames": 75,
+      "sha256": "5ef43448277c38c08df512564a354a22ebe0adbcf04eae584fbf5e7d397aa377",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-003/video.mp4"
+    },
+    {
+      "shot": "shot-004",
+      "frames": 72,
+      "sha256": "cf6286acf90933472a375b9e401029327d78b9552f3ba3b509a620822e9a86f7",
+      "override": true,
+      "source": "build/01-cizgiler/overrides/shot-004/video.mp4"
+    },
+    {
+      "shot": "shot-005",
+      "frames": 63,
+      "sha256": "6484e7e29ba41fadcbf67f957c3c7a19dc7dbc15775b22365f8f51ee840618d4",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-005/video.mp4"
+    },
+    {
+      "shot": "shot-006",
+      "frames": 90,
+      "sha256": "482ef2ef19ac1fbd469e30760a0656f5d42c5911b3a6c172eb55316ba5a28d96",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-006/video.mp4"
+    },
+    {
+      "shot": "shot-007",
+      "frames": 66,
+      "sha256": "88108796a6d5148211a131e77c4f8640e7df09c2f36ae60b5babd9f0199c6844",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-007/video.mp4"
+    },
+    {
+      "shot": "shot-008",
+      "frames": 128,
+      "sha256": "dac5dce89959721ac1bf7e5f9761861043e4fb24c8e5450f9b03bcb867213115",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-008/video.mp4"
+    },
+    {
+      "shot": "shot-009",
+      "frames": 101,
+      "sha256": "c7e2a771e06a7d8dd35ebd85b6e4932f136c7bb15cc807e6b59a11d61751d3fb",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-009/video.mp4"
+    },
+    {
+      "shot": "shot-010",
+      "frames": 77,
+      "sha256": "402c687e0883eaed53b47e5929fd2f64cac4efdaac4b16127181a0a93437c092",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-010/video.mp4"
+    },
+    {
+      "shot": "shot-011",
+      "frames": 82,
+      "sha256": "a6f71e13b4eeea663eb534e682c04ea86eaa7822b9bac559758a50030fa72884",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-011/video.mp4"
+    },
+    {
+      "shot": "shot-012",
+      "frames": 50,
+      "sha256": "bd357de9f04e669e1dfd0727f6b4276c916fb73a7d9903d1f0e67907a82bb2c9",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-012/video.mp4"
+    },
+    {
+      "shot": "shot-013",
+      "frames": 44,
+      "sha256": "0aa76eec3740b6c79ef15811800d4784f75118bfe2fa2cd04c396c4e59e9c3e2",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-013/video.mp4"
+    },
+    {
+      "shot": "shot-014",
+      "frames": 47,
+      "sha256": "00f3338873d0a4ee2e873f613f5f844163e4baec3f7477fd6a4d60951b9a2da7",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-014/video.mp4"
+    },
+    {
+      "shot": "shot-015",
+      "frames": 43,
+      "sha256": "86d329c224bc31ff2807dc7ed89b6123759f1df4db149cc07ef694f2983b9f64",
+      "override": true,
+      "source": "build/01-cizgiler/overrides/shot-015/video.mp4"
+    },
+    {
+      "shot": "shot-016",
+      "frames": 82,
+      "sha256": "1653a3c772995a8cacdca2b614b63323b7a0a8f89b1ab8942b51d56de0ccdeb0",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-016/video.mp4"
+    },
+    {
+      "shot": "shot-017",
+      "frames": 83,
+      "sha256": "5eca520ae66a61da0f92dcddfdb977427163b4f865abff8ce26f5d59d7fe441b",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-017/video.mp4"
+    },
+    {
+      "shot": "shot-018",
+      "frames": 49,
+      "sha256": "967c1a1f17b12b7fb7c479cce3f6336dd2d5479a64474542e1d0ae8a5566113e",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-018/video.mp4"
+    },
+    {
+      "shot": "shot-019",
+      "frames": 57,
+      "sha256": "880779f9c78bbd1720bf25360d552a4b167d5a2441c7cc8f24d2e971fb461b8e",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-019/video.mp4"
+    },
+    {
+      "shot": "shot-020",
+      "frames": 61,
+      "sha256": "b978e4c640db63d57973b411500a961338166217d1c53973dd52d5c066a6c8f3",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-020/video.mp4"
+    },
+    {
+      "shot": "shot-021",
+      "frames": 84,
+      "sha256": "6806e8860b2504031ce94394161364cd6a6ecc98419100b457b20b56910ef587",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-021/video.mp4"
+    },
+    {
+      "shot": "shot-022",
+      "frames": 48,
+      "sha256": "89fa384eb3f55d5d4d0abd2beaa14fef2dc847cfc5f18753738bf18016b1fe10",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-022/video.mp4"
+    },
+    {
+      "shot": "shot-023",
+      "frames": 81,
+      "sha256": "0c6c8f34bfd6e7a347643dd16c0b89617cd371ad8d1cf658729c16a830a97831",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-023/video.mp4"
+    },
+    {
+      "shot": "shot-024",
+      "frames": 64,
+      "sha256": "6d3d5487f07f5ee88c12de425a5e7d473c663750ebc05aae63fb7995ad82dab3",
+      "override": true,
+      "source": "build/01-cizgiler/overrides/shot-024/video.mp4"
+    },
+    {
+      "shot": "shot-025",
+      "frames": 110,
+      "sha256": "b0d5a0d9498e32259be7e4c39d5911a40a7b197a3fe202dffb22a03b49e49b1e",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-025/video.mp4"
+    },
+    {
+      "shot": "shot-026",
+      "frames": 115,
+      "sha256": "97accff6194118cc139a0a97ad14b109b3de3d2704ce788b600c74384f1f1631",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-026/video.mp4"
+    },
+    {
+      "shot": "shot-027",
+      "frames": 65,
+      "sha256": "70ff7593521e6b58494b22ac87d45fe247b3c2798465f2e62ec1dd2eeef6d9a6",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-027/video.mp4"
+    },
+    {
+      "shot": "shot-028",
+      "frames": 71,
+      "sha256": "8d2c1bbbeb78eb54b8bd831c050d8420c850671b83cd2a60dbdf6f630fe69b3b",
+      "override": true,
+      "source": "build/01-cizgiler/overrides/shot-028/video.mp4"
+    },
+    {
+      "shot": "shot-029",
+      "frames": 99,
+      "sha256": "ab9374dfc19b065468a2e563c88bbe1d60595e0be28ffa77e52d8d6db8711377",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-029/video.mp4"
+    },
+    {
+      "shot": "shot-030",
+      "frames": 41,
+      "sha256": "da0c1b3ae1e4189a3e997cbef54b602e48e56f33747e6e50f1522187f24a3bc0",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-030/video.mp4"
+    },
+    {
+      "shot": "shot-031",
+      "frames": 31,
+      "sha256": "c6a3c2adcb2ff1c00832f48ba60c9427b2093cd2c6c77fd8369d9a36b841f9de",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-031/video.mp4"
+    },
+    {
+      "shot": "shot-032",
+      "frames": 38,
+      "sha256": "958cd6699bfcadcfea52dc4b2dc587d783c9fd7a75e7917b8716149549adad9e",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-032/video.mp4"
+    },
+    {
+      "shot": "shot-033",
+      "frames": 30,
+      "sha256": "2cebcc5a1c7988ad861e216cbd935cd1d6f91fa7b3e72883b15648bac4ae2ae0",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-033/video.mp4"
+    },
+    {
+      "shot": "shot-034",
+      "frames": 42,
+      "sha256": "f3da0034a076b1119d7031d6dc37b4182187437eb9d3001a22a4eeb898a246dc",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-034/video.mp4"
+    },
+    {
+      "shot": "shot-035",
+      "frames": 81,
+      "sha256": "65d3fcb935e0fc96f8a8ad07fc50907d885f173417338eb5b964ef8ff18a58e3",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-035/video.mp4"
+    },
+    {
+      "shot": "shot-036",
+      "frames": 42,
+      "sha256": "baf8accbcdc49b7ca712560a02c4d66f757492ead0f9dfb3c8997a1ebc4b8464",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-036/video.mp4"
+    },
+    {
+      "shot": "shot-037",
+      "frames": 30,
+      "sha256": "6134288d1f37fe86eba6336689993a9544e7797d8a9922777a943380a844b3e0",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-037/video.mp4"
+    },
+    {
+      "shot": "shot-038",
+      "frames": 74,
+      "sha256": "19133186db382a239a29523149297dfeeb028ad913fd37dddc7fd0d7e59a64eb",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-038/video.mp4"
+    },
+    {
+      "shot": "shot-039",
+      "frames": 50,
+      "sha256": "3ae021fadbe626d5bd60921f999f92f458b1521162bc0e602fed71dd9ab3e6d5",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-039/video.mp4"
+    },
+    {
+      "shot": "shot-040",
+      "frames": 55,
+      "sha256": "55fb4a1f2b635485833666a3ac36969aab700f465b3d829585797a5f32c79bfb",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-040/video.mp4"
+    },
+    {
+      "shot": "shot-041",
+      "frames": 58,
+      "sha256": "991c2974b73f3d938bf71ef78a3145bd433752bbeb2567a4db0b8f53fab860bc",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-041/video.mp4"
+    },
+    {
+      "shot": "shot-042",
+      "frames": 56,
+      "sha256": "d8303748489ccd2a253eec7e4df0a6cd6b161a6291b6d54b3e456a840ccb7044",
+      "override": true,
+      "source": "build/01-cizgiler/overrides/shot-042/video.mp4"
+    },
+    {
+      "shot": "shot-043",
+      "frames": 89,
+      "sha256": "38f7e590886b1c17414055baa99ea1e13ef68ce37b06d39e04bbb014e5fbe784",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-043/video.mp4"
+    },
+    {
+      "shot": "shot-044",
+      "frames": 49,
+      "sha256": "2a264cbe9d60c5fae9b718907dc47f711af7a5529945a5ac20eedb392601030c",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-044/video.mp4"
+    },
+    {
+      "shot": "shot-045",
+      "frames": 48,
+      "sha256": "e98bdcd2321e847b5f13ac83106789bb47989963fc85f588b6866aec28346eca",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-045/video.mp4"
+    },
+    {
+      "shot": "shot-046",
+      "frames": 64,
+      "sha256": "186ac307bd79f146afde02ac114d786a51df2128e23ca4e777635eb64dd824ce",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-046/video.mp4"
+    },
+    {
+      "shot": "shot-047",
+      "frames": 85,
+      "sha256": "2567e6ecc3296e87d0a5d74d347a82b8931d7249792de11dfd1396ff76558eaa",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-047/video.mp4"
+    },
+    {
+      "shot": "shot-048",
+      "frames": 72,
+      "sha256": "46ba000201dc185a5277baed7a96dd255e0034ba363fb640cdda2e8265dfcdd8",
+      "override": false,
+      "source": "build/01-cizgiler/shots/shot-048/video.mp4"
+    }
+  ],
+  "constant_frame_grid": true,
+  "time_base": "1/30000",
+  "technical": "passed",
+  "visual": "sampled_frames_reviewed",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested",
+  "visual_evidence": "tests/results/visual-review.json",
+  "normal_speed_full_playback": "not_performed"
+}

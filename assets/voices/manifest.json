@@ -1,0 +1,16 @@
+[
+  {
+    "file": "assets/voices/eren.de.wav",
+    "sha256": "1c4295502e004075f1ff805d459cc5cb0e147d4dfdde7b304f5394fd08994697",
+    "identity": "Eren / ses-e02",
+    "source": "Efe Görkem Ümit / Çöp Adam Studio",
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "assets/voices/eren.tr.wav",
+    "sha256": "4cf1b02650c735b6825986f865b37c55577fb6a3f483157c5c42e1bfd3b34678",
+    "identity": "Eren / ses-e02",
+    "source": "Efe Görkem Ümit / Çöp Adam Studio",
+    "license": "CC BY 4.0"
+  }
+]
