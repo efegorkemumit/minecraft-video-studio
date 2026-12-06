@@ -11,7 +11,7 @@ def portable_page(content):
     setup = '''    <section id="kurulum"><p class="eyebrow">BAŞLANGIÇ</p><h2>Stüdyonu aç.</h2>
 <p><a class="button secondary" href="RELEASES">Tam çalışma paketini indir ↓</a> <a href="downloads/kit-manifest.json">Paket içeriği ve doğrulama ↗</a></p>
 <div class="platforms"><a href="codex/kurulum.html"><strong>Codex</strong><span>Skill, komutlar ve örnek istemler ↗</span></a><a href="claude/kurulum.html"><strong>Claude Code</strong><span>Proje içinde skill kurulumu ↗</span></a></div>
-<div class="twocol"><div><h3>İndir, aç, izle.</h3><p>Tam çalışma ZIP’ini bir klasöre çıkar ve index.html dosyasını aç. İki film ve karşılaştırma oynatıcıları hazır. İzlemek için Blender kurulumu gerekmez.</p><pre><code>cd minecraft-video-studio
+<div class="twocol"><div><h3>İndir, aç, izle.</h3><p>Tam çalışma ZIP’ini bir klasöre çıkar ve index.html dosyasını aç. İki referans filmi ve karşılaştırma oynatıcıları hazır. 18 dakikalık Satamadığım Şişe filmi ile dokuz Shorts için <a href="https://github.com/efegorkemumit/minecraft-video-studio/releases/download/v0.2.0/satamadigim-sise-media.zip">ayrı medya ZIP'ini</a> aynı klasöre çıkar. İzlemek için Blender kurulumu gerekmez.</p><pre><code>cd minecraft-video-studio
 python studio.py install codex
 python studio.py install claude
 python studio.py validate 01-cizgiler</code></pre><p>Git deposu kod, web sayfası, filmler ve raporları içerir. Düzenlenebilir Blender sahneleri, hazır sesler ve plan klipleri tam çalışma ZIP’indedir.</p></div>

@@ -1,0 +1,51 @@
+{
+  "total_seconds": 1079.9166666666667,
+  "minutes": 18.0,
+  "chapters": [
+    {
+      "chapter": 1,
+      "seconds": 123.29166666666667,
+      "lines": 16
+    },
+    {
+      "chapter": 2,
+      "seconds": 135.08333333333334,
+      "lines": 16
+    },
+    {
+      "chapter": 3,
+      "seconds": 124.04166666666667,
+      "lines": 16
+    },
+    {
+      "chapter": 4,
+      "seconds": 116.54166666666667,
+      "lines": 15
+    },
+    {
+      "chapter": 5,
+      "seconds": 109.91666666666667,
+      "lines": 15
+    },
+    {
+      "chapter": 6,
+      "seconds": 125.54166666666667,
+      "lines": 15
+    },
+    {
+      "chapter": 7,
+      "seconds": 116.08333333333333,
+      "lines": 15
+    },
+    {
+      "chapter": 8,
+      "seconds": 113.625,
+      "lines": 15
+    },
+    {
+      "chapter": 9,
+      "seconds": 115.79166666666667,
+      "lines": 15
+    }
+  ]
+}

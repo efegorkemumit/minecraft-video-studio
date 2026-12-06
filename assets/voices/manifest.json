@@ -12,5 +12,65 @@
     "identity": "Eren / ses-e02",
     "source": "Efe Görkem Ümit / Çöp Adam Studio",
     "license": "CC BY 4.0"
+  },
+  {
+    "file": "assets/voices/mert.tr.wav",
+    "sha256": "faa9933d6b1b0462a4b517a7f45e06ef9ff9ef8cab7bfda5ac31bfec98bcaf32",
+    "identity": "Mert / ses-e03",
+    "source": "Efe Gorkem Umit Animation Studio",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_voice": "am_puck",
+    "provenance": {
+      "reference_model": "hexgrad/Kokoro-82M",
+      "reference_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "reference_license": "Apache-2.0",
+      "speech_model": "ResembleAI/chatterbox",
+      "speech_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "speech_license": "MIT",
+      "real_person_cloning": false,
+      "checked_on": "2026-12-01"
+    },
+    "listening": "not_performed"
+  },
+  {
+    "file": "assets/voices/kaan.tr.wav",
+    "sha256": "090449fcb89436be4091b7b3412b87aa791686d16c2fa0b931aaf3b52516a16b",
+    "identity": "Kaan / ses-e04",
+    "source": "Efe Gorkem Umit Animation Studio",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_voice": "bm_george",
+    "provenance": {
+      "reference_model": "hexgrad/Kokoro-82M",
+      "reference_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "reference_license": "Apache-2.0",
+      "speech_model": "ResembleAI/chatterbox",
+      "speech_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "speech_license": "MIT",
+      "real_person_cloning": false,
+      "checked_on": "2026-12-01"
+    },
+    "listening": "not_performed"
+  },
+  {
+    "file": "assets/voices/ada.tr.wav",
+    "sha256": "367c0ebbb7df040a38510dbe6829937c201d05e878252c82a3603c195ac963c8",
+    "identity": "Ada / ses-k01",
+    "source": "Efe Gorkem Umit Animation Studio",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_voice": "af_heart",
+    "provenance": {
+      "reference_model": "hexgrad/Kokoro-82M",
+      "reference_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "reference_license": "Apache-2.0",
+      "speech_model": "ResembleAI/chatterbox",
+      "speech_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "speech_license": "MIT",
+      "real_person_cloning": false,
+      "checked_on": "2026-12-01"
+    },
+    "listening": "not_performed"
   }
 ]

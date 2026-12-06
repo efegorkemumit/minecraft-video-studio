@@ -7,6 +7,10 @@
 /tests/results/*.mp4
 /tests/results/*.png
 /downloads/*-kit.zip
+/downloads/satamadigim-sise-media.zip
+/outputs/sise-??-tr-tr-1280x720.mp4
+/outputs/satamadigim-sise/**/*.mp4
+/outputs/satamadigim-sise/*.mp4
 /runtime.local*.json
 .env
 .env.*

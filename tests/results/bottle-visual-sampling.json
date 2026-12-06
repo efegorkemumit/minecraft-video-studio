@@ -1,0 +1,77 @@
+{
+  "status": "reviewed_midpoint_frames",
+  "records": [
+    {
+      "chapter": 1,
+      "shots": 16,
+      "contact_sheet": "tests/results/bottle-contact-01.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 2,
+      "shots": 16,
+      "contact_sheet": "tests/results/bottle-contact-02.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 3,
+      "shots": 16,
+      "contact_sheet": "tests/results/bottle-contact-03.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 4,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-04.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 5,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-05.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 6,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-06.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 7,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-07.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 8,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-08.jpg",
+      "scope": "one middle frame per shot"
+    },
+    {
+      "chapter": 9,
+      "shots": 15,
+      "contact_sheet": "tests/results/bottle-contact-09.jpg",
+      "scope": "one middle frame per shot"
+    }
+  ],
+  "reviewed_shots": 138,
+  "review_scope": "One middle frame from every final shot, inspected in nine contact sheets; not continuous full-speed playback.",
+  "issues_corrected": [
+    "Chapter 1 moved to an interior shop set.",
+    "Chapter 3 trader appears and holds the sold bottle.",
+    "Chapter 4 repair shop and repairman are visible.",
+    "Chapters 7 and 8 show the bottle carrier and distinct buyers in transfer shots."
+  ],
+  "shorts_samples": [
+    "tests/results/bottle-short-02-opening.jpg",
+    "tests/results/bottle-short-02-middle.jpg"
+  ],
+  "shorts_scope": "Opening and middle frames of all nine Shorts reviewed in two contact sheets.",
+  "motion_review": "not_performed",
+  "listening": "not_performed",
+  "shorts_review": "tests/results/bottle-shorts-visual.json",
+  "chapter_joins": "tests/results/bottle-chapter-joins.json",
+  "join_scope": "Half-second before and after all eight joins reviewed (16 frames)."
+}

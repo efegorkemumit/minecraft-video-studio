@@ -1,0 +1,161 @@
+{
+  "id": "satamadigim-sise-tr",
+  "language": "tr",
+  "continuity_id": "satamadigim-sise-v1",
+  "output": "outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4",
+  "chapters": [
+    {
+      "title": "Satıcının şartı",
+      "video": "outputs/sise-01-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-01-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 0,
+        "owner": "seller",
+        "price": "64 gold"
+      },
+      "state_out": {
+        "part": 1,
+        "owner": "mert",
+        "price": "32 gold"
+      }
+    },
+    {
+      "title": "Dileğin bedeli",
+      "video": "outputs/sise-02-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-02-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 1,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "state_out": {
+        "part": 2,
+        "owner": "mert",
+        "price": "32 gold"
+      }
+    },
+    {
+      "title": "Şişeden kurtulmak",
+      "video": "outputs/sise-03-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-03-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 2,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "state_out": {
+        "part": 3,
+        "owner": "other",
+        "price": "20 gold"
+      }
+    },
+    {
+      "title": "Geri dönüş",
+      "video": "outputs/sise-04-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-04-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 3,
+        "owner": "other",
+        "price": "20 gold"
+      },
+      "state_out": {
+        "part": 4,
+        "owner": "mert",
+        "price": "1 copper"
+      }
+    },
+    {
+      "title": "Son para",
+      "video": "outputs/sise-05-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-05-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 4,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 5,
+        "owner": "mert",
+        "price": "1 copper"
+      }
+    },
+    {
+      "title": "Başka bir pazar",
+      "video": "outputs/sise-06-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-06-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 5,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 6,
+        "owner": "mert",
+        "price": "1 copper"
+      }
+    },
+    {
+      "title": "Gizli alıcı",
+      "video": "outputs/sise-07-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-07-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 6,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 7,
+        "owner": "duru",
+        "price": "8 shells"
+      }
+    },
+    {
+      "title": "Birbirini kurtarmak",
+      "video": "outputs/sise-08-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-08-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 7,
+        "owner": "duru",
+        "price": "8 shells"
+      },
+      "state_out": {
+        "part": 8,
+        "owner": "sailor",
+        "price": "7 shells"
+      }
+    },
+    {
+      "title": "Son sahibin kararı",
+      "video": "outputs/sise-09-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-09-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 8,
+        "owner": "sailor",
+        "price": "7 shells"
+      },
+      "state_out": {
+        "part": 9,
+        "owner": "sailor",
+        "price": "7 shells"
+      }
+    }
+  ]
+}

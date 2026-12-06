@@ -13,12 +13,21 @@ from pathlib import Path
 
 import numpy as np
 import audio_io as sf
+from project_checks import load_project, voice_for_line
 
 ROOT=Path(__file__).resolve().parents[1]
 
 
 def normalize(text):
     text=text.casefold().replace('i\u0307','i')
+    text=re.sub(r"\b10['’]?dan\b",'ondan',text)
+    text=re.sub(r"\b8\s*['’]?\s*e\b",'sekize',text)
+    text=re.sub(r'\b10\b','on',text)
+    for spoken,numeric,canonical in [('altmış dört','64','altmisdort'),('otuz iki','32','otuziki'),('yirmi','20','yirmi'),
+                                      ('dokuz','9','dokuz'),('sekiz','8','sekiz'),('yedi','7','yedi'),
+                                      ('iki','2','iki'),('bir','1','bir')]:
+        text=text.replace(spoken,canonical)
+        text=re.sub(r'\b'+numeric+r'\b',canonical,text)
     for old,new in [('312','üçyüzoniki'),('4.000','dörtbin'),('4000','dörtbin'),('12','oniki')]:
         text=text.replace(old,new)
     text=re.sub(r'[^\w\s]','',text)
@@ -57,12 +66,19 @@ def main():
     from faster_whisper import WhisperModel
     model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4,download_root=cfg['models'],local_files_only=True)
     for project_path in args.projects:
-        project=json.loads(project_path.read_text('utf8'))
+        project=load_project(project_path)
         folder=ROOT/'build'/project['id']/'audio'/project['language']
         lines=[];reviews=[];anchors=[[0,0]];newpos=0;outwords=[]
         for i,line in enumerate(project['narration']):
             raw=folder/'raw'/(line['id']+'.wav')
             digest=hashlib.sha256(raw.read_bytes()).hexdigest()
+            metadata=json.loads(raw.with_suffix('.json').read_text('utf8'))
+            reference=ROOT/voice_for_line(project,line)['reference']
+            if (metadata.get('text')!=line['text'] or metadata.get('language')!=project['language']
+                    or metadata.get('sha256')!=digest
+                    or metadata.get('reference_sha256')!=hashlib.sha256(reference.read_bytes()).hexdigest()
+                    or metadata.get('speaker')!=line.get('speaker')):
+                raise ValueError(f'Stale speech for {line["id"]}: run speech again')
             cached=raw.with_suffix('.asr.json')
             if cached.exists() and json.loads(cached.read_text('utf8')).get('sha256')==digest:
                 recognized=json.loads(cached.read_text('utf8'))['words']
@@ -104,7 +120,9 @@ def main():
             lines.append((newpos,clip,line))
             for w in selected:
                 if w['start']<b:
-                    outwords.append(dict(start=newpos+max(0,w['start']-a)/tempo,end=newpos+max(0,w['end']-a)/tempo,word=w['word'].strip(),line=line['id']))
+                    word=dict(start=newpos+max(0,w['start']-a)/tempo,end=newpos+max(0,w['end']-a)/tempo,word=w['word'].strip(),line=line['id'])
+                    if 'voices' in project:word['speaker']=line['speaker']
+                    outwords.append(word)
             heard_norm=normalize(' '.join(w['word'].strip() for w in selected))
             missing_anchors=[v for v in ['üçyüzoniki','dörtbin','oniki','onikiye','onikiyi'] if v in expected and v not in heard_norm]
             reviews.append(dict(id=line['id'],text=line['text'],recognized=' '.join(w['word'].strip() for w in selected),
@@ -112,6 +130,7 @@ def main():
                                 tempo=round(tempo,4),trim_start=a,trim_end=b,raw_sha256=digest,
                                 source_start=line['start'],source_end=nominal_end,start=newpos,end=newpos+duration,
                                 listening='not_performed'))
+            if 'voices' in project:reviews[-1]['speaker']=line['speaker']
             newpos+=duration
             anchors.append([nominal_end,newpos])
             print(project['id'],line['id'],'WER',round(error,2),'tempo',round(tempo,2),flush=True)

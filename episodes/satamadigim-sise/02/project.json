@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "id": "sise-02-tr",
+  "title": "Satamadığım Şişe — Dileğin bedeli",
+  "language": "tr",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 135.08333333333334,
+  "renderer": "bottle_story_v1",
+  "source_work": {
+    "title": "The Bottle Imp",
+    "author": "Robert Louis Stevenson",
+    "url": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "adaptation": "Yeni Türkçe Minecraft uyarlaması"
+  },
+  "continuity_id": "satamadigim-sise-v1",
+  "chapter": 2,
+  "voices": {
+    "anlatici": {
+      "id": "eren",
+      "reference": "assets/voices/eren.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 731
+    },
+    "mert": {
+      "id": "ses-e03",
+      "reference": "assets/voices/mert.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2032
+    },
+    "duru": {
+      "id": "ses-k01",
+      "reference": "assets/voices/ada.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2026
+    },
+    "satici": {
+      "id": "ses-e04",
+      "reference": "assets/voices/kaan.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2033
+    }
+  },
+  "narration": [
+    {
+      "id": "line-001",
+      "speaker": "anlatici",
+      "start": 0.0,
+      "text": "O gece kasabaya yağmur indi. Mert ve Duru, tepede yıllardır boş duran yıkık eve baktılar. Pencerelerinden yalnız rüzgâr geçiyordu."
+    },
+    {
+      "id": "line-002",
+      "speaker": "mert",
+      "start": 11.083333333333334,
+      "text": "Çocukluğumdan beri orada bir ev hayal ederim. Bahçesi olsun, kapısından içeri ışık girsin. Kendi emeğimle kuramadım."
+    },
+    {
+      "id": "line-003",
+      "speaker": "duru",
+      "start": 19.083333333333332,
+      "text": "Dileği söylemeden önce düşün. Şişenin saat için ne yaptığını gördük; ama saatin geri gelmesi kimseyi incitmedi."
+    },
+    {
+      "id": "line-004",
+      "speaker": "mert",
+      "start": 27.916666666666668,
+      "text": "Tepedeki evi yaşanacak en güzel eve dönüştür. İçinde birlikte yaşayabileceğimiz bir yer olsun."
+    },
+    {
+      "id": "line-005",
+      "speaker": "anlatici",
+      "start": 35.166666666666664,
+      "text": "Şişenin içinde ufak bir kıvılcım yandı ve söndü. Yıkık ev yerinde duruyordu. Mert dolandırıldığını sandı."
+    },
+    {
+      "id": "line-006",
+      "speaker": "satici",
+      "start": 43.875,
+      "text": "Dileklerin hepsi gözünün önünde gerçekleşmez. Bazen önce bir kapı kapanır; başka bir kapı o yüzden açılır."
+    },
+    {
+      "id": "line-007",
+      "speaker": "anlatici",
+      "start": 52.708333333333336,
+      "text": "Sabah bir haberci kapıya geldi. Mert'in uzakta yaşayan amcası gece hayatını kaybetmişti. Geriye tepedeki evin tapusu kalmıştı."
+    },
+    {
+      "id": "line-008",
+      "speaker": "mert",
+      "start": 62.166666666666664,
+      "text": "O evi bana bırakmış. Dün akşam ev istedim, bugün amcam öldü. Bu bir rastlantı olabilir mi?"
+    },
+    {
+      "id": "line-009",
+      "speaker": "duru",
+      "start": 70.04166666666667,
+      "text": "O ölümü dilemedin. Yine de bu evin bedelini anlamadan, şişeye ikinci kez hiçbir şey söyleme."
+    },
+    {
+      "id": "line-010",
+      "speaker": "anlatici",
+      "start": 77.20833333333333,
+      "text": "İkisi tepeye çıktı. Eski ahşapların yerini yeni taşlar almış, kırık camlar onarılmıştı. Bahçede daha dün bulunmayan çiçekler açıyordu."
+    },
+    {
+      "id": "line-011",
+      "speaker": "mert",
+      "start": 87.08333333333333,
+      "text": "Amcam yıllarca burada yalnız kaldı. Ben ise onunla konuşmak yerine bir ev düşledim. Bu kapı bana ağır geliyor."
+    },
+    {
+      "id": "line-012",
+      "speaker": "duru",
+      "start": 94.91666666666667,
+      "text": "Evi sevmek zorunda değilsin. Onun anısını burada yaşatabilirsin. Ama şişeyi her gece başucunda tutamazsın."
+    },
+    {
+      "id": "line-013",
+      "speaker": "anlatici",
+      "start": 102.08333333333333,
+      "text": "Yeni evin içindeki masanın üzerinde şişe duruyordu. Mert üstüne bir örtü attı. Örtünün altından yeşil ışık sızdı."
+    },
+    {
+      "id": "line-014",
+      "speaker": "mert",
+      "start": 110.75,
+      "text": "Yarın onu satacağım. Aldığımdan ucuza, açıkça anlatarak. Başkasını kandırırsam amcamdan kalan evde huzur bulamam."
+    },
+    {
+      "id": "line-015",
+      "speaker": "duru",
+      "start": 119.95833333333333,
+      "text": "Alacak kişi de aynı tehlikeyi bilmeli. Satıştan önce ona bütün şartları anlatacağına söz ver."
+    },
+    {
+      "id": "line-016",
+      "speaker": "anlatici",
+      "start": 126.95833333333333,
+      "text": "Mert söz verdi. Gece boyunca evin kapıları usulca açılıp kapandı. Her seste ikisi de masaya dönüp baktı."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0.0,
+      "end": 11.083333333333334,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-002",
+      "start": 11.083333333333334,
+      "end": 19.083333333333332,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-003",
+      "start": 19.083333333333332,
+      "end": 27.916666666666668,
+      "place": "town",
+      "camera": "close",
+      "action": "worried",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-004",
+      "start": 27.916666666666668,
+      "end": 35.166666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "determined",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-005",
+      "start": 35.166666666666664,
+      "end": 43.875,
+      "place": "exterior",
+      "camera": "house",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false,
+      "ruined_house": true
+    },
+    {
+      "id": "shot-006",
+      "start": 43.875,
+      "end": 52.708333333333336,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-007",
+      "start": 52.708333333333336,
+      "end": 62.166666666666664,
+      "place": "town",
+      "camera": "medium",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-008",
+      "start": 62.166666666666664,
+      "end": 70.04166666666667,
+      "place": "town",
+      "camera": "close",
+      "action": "shocked",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-009",
+      "start": 70.04166666666667,
+      "end": 77.20833333333333,
+      "place": "town",
+      "camera": "close",
+      "action": "sad",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-010",
+      "start": 77.20833333333333,
+      "end": 87.08333333333333,
+      "place": "exterior",
+      "camera": "house",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-011",
+      "start": 87.08333333333333,
+      "end": 94.91666666666667,
+      "place": "exterior",
+      "camera": "medium",
+      "action": "worried",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-012",
+      "start": 94.91666666666667,
+      "end": 102.08333333333333,
+      "place": "exterior",
+      "camera": "close",
+      "action": "sad",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "night": false
+    },
+    {
+      "id": "shot-013",
+      "start": 102.08333333333333,
+      "end": 110.75,
+      "place": "living",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-014",
+      "start": 110.75,
+      "end": 119.95833333333333,
+      "place": "living",
+      "camera": "close",
+      "action": "determined",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-015",
+      "start": 119.95833333333333,
+      "end": 126.95833333333333,
+      "place": "living",
+      "camera": "close",
+      "action": "worried",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-016",
+      "start": 126.95833333333333,
+      "end": 135.08333333333334,
+      "place": "living",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "mert"
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "pending",
+    "listening": "not_performed"
+  },
+  "timing_source": "Measured offline ASR selected speech bounds, plus 320 ms per line; no word-count estimate."
+}

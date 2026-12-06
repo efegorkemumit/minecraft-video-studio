@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "id": "sise-prova-tr",
+  "title": "Satamadığım Şişe — dört sesli açılış provası",
+  "language": "tr",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 50.4,
+  "source_work": {
+    "title": "The Bottle Imp",
+    "author": "Robert Louis Stevenson",
+    "url": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "adaptation": "Minecraft dünyası için yeni Türkçe diyaloglarla serbest uyarlama. Mert ve Duru bu uyarlamanın karakterleridir; kaynak metnin çevirisi değildir."
+  },
+  "production_stage": "audio_audition",
+  "series": {
+    "film_target_minutes": [
+      15,
+      20
+    ],
+    "delivery": [
+      "16:9 full film",
+      "9:16 consecutive story parts"
+    ],
+    "continuity_id": "satamadigim-sise-v1"
+  },
+  "voices": {
+    "anlatici": {
+      "id": "eren",
+      "name": "Anlatıcı",
+      "reference": "assets/voices/eren.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 731
+    },
+    "mert": {
+      "id": "ses-e03",
+      "name": "Mert",
+      "reference": "assets/voices/mert.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2032
+    },
+    "duru": {
+      "id": "ses-k01",
+      "name": "Duru / Ada ses ailesi",
+      "reference": "assets/voices/ada.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2026
+    },
+    "satici": {
+      "id": "ses-e04",
+      "name": "Satıcı / Kaan ses ailesi",
+      "reference": "assets/voices/kaan.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2033
+    }
+  },
+  "narration": [
+    {
+      "id": "line-001",
+      "speaker": "anlatici",
+      "start": 0.0,
+      "text": "Bu şişe bütün isteklerini yerine getirebilirdi. Ama son nefesini verdiğinde hâlâ senin elindeyse, ruhunu da alacaktı."
+    },
+    {
+      "id": "line-002",
+      "speaker": "duru",
+      "start": 9.2,
+      "text": "Mert, bırak onu. Böyle bir şey neden bir zümrüde satılsın?"
+    },
+    {
+      "id": "line-003",
+      "speaker": "mert",
+      "start": 14.0,
+      "text": "Haklısın. Ben de tam bunu soracaktım."
+    },
+    {
+      "id": "line-004",
+      "speaker": "satici",
+      "start": 16.9,
+      "text": "Çünkü yeni bir sahibinin olması gerekiyor."
+    },
+    {
+      "id": "line-005",
+      "speaker": "mert",
+      "start": 20.166666666666668,
+      "text": "Şişeyi kırıp kurtulamaz mıyım?"
+    },
+    {
+      "id": "line-006",
+      "speaker": "satici",
+      "start": 22.7,
+      "text": "Kıramazsın. Atsan da sana geri döner."
+    },
+    {
+      "id": "line-007",
+      "speaker": "duru",
+      "start": 25.8,
+      "text": "O zaman hiç almayız. Hadi gidelim."
+    },
+    {
+      "id": "line-008",
+      "speaker": "satici",
+      "start": 28.633333333333333,
+      "text": "Şu tepedeki yıkık evi bir saraya çevirebilir."
+    },
+    {
+      "id": "line-009",
+      "speaker": "mert",
+      "start": 32.4,
+      "text": "Sonra şişeyi başkasına satarım."
+    },
+    {
+      "id": "line-010",
+      "speaker": "satici",
+      "start": 34.833333333333336,
+      "text": "Bir şartla. Aldığından daha ucuza satacaksın."
+    },
+    {
+      "id": "line-011",
+      "speaker": "duru",
+      "start": 38.46666666666667,
+      "text": "Fiyat her satışta düşerse, bir gün biri bunu satamayacak."
+    },
+    {
+      "id": "line-012",
+      "speaker": "mert",
+      "start": 43.666666666666664,
+      "text": "O kişi ben olmayacağım."
+    },
+    {
+      "id": "line-013",
+      "speaker": "anlatici",
+      "start": 46.0,
+      "text": "Mert parayı masaya bıraktı. Satıcı ilk kez gülümsedi."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0.0,
+      "end": 9.2,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-002",
+      "start": 9.2,
+      "end": 14.0,
+      "place": "town",
+      "camera": "close",
+      "action": "worried",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-003",
+      "start": 14.0,
+      "end": 16.9,
+      "place": "town",
+      "camera": "close",
+      "action": "question",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-004",
+      "start": 16.9,
+      "end": 20.166666666666668,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-005",
+      "start": 20.166666666666668,
+      "end": 22.7,
+      "place": "town",
+      "camera": "close",
+      "action": "question",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-006",
+      "start": 22.7,
+      "end": 25.8,
+      "place": "town",
+      "camera": "close",
+      "action": "deny",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-007",
+      "start": 25.8,
+      "end": 28.633333333333333,
+      "place": "town",
+      "camera": "close",
+      "action": "determined",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-008",
+      "start": 28.633333333333333,
+      "end": 32.4,
+      "place": "town",
+      "camera": "close",
+      "action": "gesture",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-009",
+      "start": 32.4,
+      "end": 34.833333333333336,
+      "place": "town",
+      "camera": "close",
+      "action": "shrug",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-010",
+      "start": 34.833333333333336,
+      "end": 38.46666666666667,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-011",
+      "start": 38.46666666666667,
+      "end": 43.666666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "worried",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "mother",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-012",
+      "start": 43.666666666666664,
+      "end": 46.0,
+      "place": "town",
+      "camera": "close",
+      "action": "determined",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "boy",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "shot-013",
+      "start": 46.0,
+      "end": 50.4,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "lines": 0,
+      "actors": [
+        {
+          "kind": "grandpa",
+          "x": -1,
+          "y": 0
+        },
+        {
+          "kind": "boy",
+          "x": 1,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "not_performed",
+    "listening": "not_performed"
+  },
+  "notes": "Bu proje önce çok sesli ses provası olarak üretildi. Shot alanları taslaktır; animasyon ve konuşmacıya özel ağız senkronu bu provada doğrulanmaz.",
+  "timing_note": "Nominal source slots set from measured utterance lengths plus 220 ms; no speech acceleration intended."
+}

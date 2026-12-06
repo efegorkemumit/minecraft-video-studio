@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "id": "sise-03-tr",
+  "title": "Satamadığım Şişe — Şişeden kurtulmak",
+  "language": "tr",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 124.04166666666667,
+  "renderer": "bottle_story_v1",
+  "source_work": {
+    "title": "The Bottle Imp",
+    "author": "Robert Louis Stevenson",
+    "url": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "adaptation": "Yeni Türkçe Minecraft uyarlaması"
+  },
+  "continuity_id": "satamadigim-sise-v1",
+  "chapter": 3,
+  "voices": {
+    "anlatici": {
+      "id": "eren",
+      "reference": "assets/voices/eren.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 731
+    },
+    "mert": {
+      "id": "ses-e03",
+      "reference": "assets/voices/mert.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2032
+    },
+    "duru": {
+      "id": "ses-k01",
+      "reference": "assets/voices/ada.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2026
+    },
+    "satici": {
+      "id": "ses-e04",
+      "reference": "assets/voices/kaan.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2033
+    }
+  },
+  "narration": [
+    {
+      "id": "line-001",
+      "speaker": "anlatici",
+      "start": 0.0,
+      "text": "Ertesi gün pazar kurulurken Mert şişeyi küçük bir kutuya yerleştirdi. Duru, satış şartını yazdığı kâğıdı kutunun yanına koydu."
+    },
+    {
+      "id": "line-002",
+      "speaker": "mert",
+      "start": 10.25,
+      "text": "Yirmi altın. Dilediğini verebilir. Fakat sahibi ölmeden daha düşük fiyata satmalı. Aksi hâlde korkunç bir bedel öder."
+    },
+    {
+      "id": "line-003",
+      "speaker": "anlatici",
+      "start": 18.708333333333332,
+      "text": "İlk üç kişi onu oyuncak sandı. Dördüncüsü, uzak yollara çıkmak isteyen bir tüccardı. Şişeye uzun uzun baktı."
+    },
+    {
+      "id": "line-004",
+      "speaker": "duru",
+      "start": 27.208333333333332,
+      "text": "Dileğin sonuçları düz bir yol izlemiyor. Bizim istediğimiz ev geldi, ama arkasından bir ölüm haberi aldık."
+    },
+    {
+      "id": "line-005",
+      "speaker": "anlatici",
+      "start": 34.666666666666664,
+      "text": "Tüccar gözlerini kaçırmadı. Yirmi altını saydı. Şişe onun avucuna geçince camın içindeki gölge yeniden kıpırdadı."
+    },
+    {
+      "id": "line-006",
+      "speaker": "mert",
+      "start": 44.416666666666664,
+      "text": "Bitti. Artık bir daha şişeyi düşünmeyeceğim. Eve dönelim."
+    },
+    {
+      "id": "line-007",
+      "speaker": "duru",
+      "start": 48.75,
+      "text": "Bundan emin misin? Onu alan adamın yüzü seninkinden farklı değildi. O da kendini akıllı sanıyordu."
+    },
+    {
+      "id": "line-008",
+      "speaker": "anlatici",
+      "start": 55.791666666666664,
+      "text": "Günler geçti. Mert evin bahçesine ağaç dikti, Duru kırık çitleri onardı. Şişe başkasının sorunu olmuş gibi göründü."
+    },
+    {
+      "id": "line-009",
+      "speaker": "mert",
+      "start": 65.5,
+      "text": "Amcam burayı görse mutlu olurdu. Bahçenin altına küçük bir atölye kurup onun yaptığı masaları yeniden yapacağım."
+    },
+    {
+      "id": "line-010",
+      "speaker": "anlatici",
+      "start": 73.33333333333333,
+      "text": "Ama kasabada fısıltılar dolaşıyordu. Tüccar bir gemi dilemiş, sonra şişeyi bir madenciye satmıştı. Madenci de başka birine."
+    },
+    {
+      "id": "line-011",
+      "speaker": "duru",
+      "start": 83.375,
+      "text": "Her el değiştirdiğinde fiyat biraz daha düşüyor. Bir gün o zincirin sonunda birinin kalacağını biliyoruz."
+    },
+    {
+      "id": "line-012",
+      "speaker": "mert",
+      "start": 92.0,
+      "text": "Herkese kuralı söyledik. Ben kimseyi kandırmadım. Başkasının seçimini taşıyamam."
+    },
+    {
+      "id": "line-013",
+      "speaker": "anlatici",
+      "start": 98.04166666666667,
+      "text": "Mert o gece hafif bir ateşle uyandı. Avucunda küçük, soluk bir leke vardı. Yıkadı, sakladı, Duru'ya göstermedi."
+    },
+    {
+      "id": "line-014",
+      "speaker": "duru",
+      "start": 107.125,
+      "text": "Kahvaltıya gelmedin. Elini neden cebinden çıkarmıyorsun?"
+    },
+    {
+      "id": "line-015",
+      "speaker": "mert",
+      "start": 111.58333333333333,
+      "text": "Bir şey yok. Dün atölyede kıymık battı. Yarın geçer."
+    },
+    {
+      "id": "line-016",
+      "speaker": "anlatici",
+      "start": 116.95833333333333,
+      "text": "Mert doğruyu söylemediğini biliyordu. Cebindeki leke, görünmez bir şişenin soğukluğunu hatırlatıyordu."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0.0,
+      "end": 10.25,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-002",
+      "start": 10.25,
+      "end": 18.708333333333332,
+      "place": "town",
+      "camera": "medium",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-003",
+      "start": 18.708333333333332,
+      "end": 27.208333333333332,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "realtor",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-004",
+      "start": 27.208333333333332,
+      "end": 34.666666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert"
+    },
+    {
+      "id": "shot-005",
+      "start": 34.666666666666664,
+      "end": 44.416666666666664,
+      "place": "town",
+      "camera": "medium",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "realtor",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "friend",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "seller_actor_kind": "realtor"
+    },
+    {
+      "id": "shot-006",
+      "start": 44.416666666666664,
+      "end": 48.75,
+      "place": "town",
+      "camera": "close",
+      "action": "relieved",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-007",
+      "start": 48.75,
+      "end": 55.791666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-008",
+      "start": 55.791666666666664,
+      "end": 65.5,
+      "place": "living",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-009",
+      "start": 65.5,
+      "end": 73.33333333333333,
+      "place": "yard",
+      "camera": "medium",
+      "action": "smile",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-010",
+      "start": 73.33333333333333,
+      "end": 83.375,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-011",
+      "start": 83.375,
+      "end": 92.0,
+      "place": "yard",
+      "camera": "close",
+      "action": "worried",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-012",
+      "start": 92.0,
+      "end": 98.04166666666667,
+      "place": "yard",
+      "camera": "close",
+      "action": "deny",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-013",
+      "start": 98.04166666666667,
+      "end": 107.125,
+      "place": "bedroom",
+      "camera": "bed",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0,
+          "lying": true
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-014",
+      "start": 107.125,
+      "end": 111.58333333333333,
+      "place": "kitchen",
+      "camera": "close",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null
+    },
+    {
+      "id": "shot-015",
+      "start": 111.58333333333333,
+      "end": 116.95833333333333,
+      "place": "kitchen",
+      "camera": "close",
+      "action": "nervous",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null,
+      "bubble": "Bir şey yok. Dün atölyede kıymık battı. Yarın geçer."
+    },
+    {
+      "id": "shot-016",
+      "start": 116.95833333333333,
+      "end": 124.04166666666667,
+      "place": "kitchen",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "pending",
+    "listening": "not_performed"
+  },
+  "timing_source": "Measured offline ASR selected speech bounds, plus 320 ms per line; no word-count estimate."
+}

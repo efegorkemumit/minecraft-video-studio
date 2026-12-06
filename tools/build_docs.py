@@ -76,6 +76,16 @@ python tools/chapters.py examples/chapters/manifest.json</code></pre><p>Manifest
     <script>window.COMPARISONS='''+json.dumps(data)+''';</script><script src="site/app.js"></script></body></html>'''
     from distribution_docs import portable_page
     content=portable_page(content)
+    bottle=ROOT/'outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4'
+    bottle_qa=read('outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.qa.json',{})
+    audition=ROOT/'outputs/sise-prova-tr-tr.mp3'
+    if bottle.is_file() and bottle_qa.get('technical')=='passed':
+        section='''<section id="yeni-seri"><p class="eyebrow">YENİ HİKÂYE · 4 AYRI SES</p><h2>Satamadığım Şişe</h2><p class="intro">Robert Louis Stevenson'ın The Bottle Imp öyküsünden yeni Türkçe Minecraft uyarlaması. Tam film ve hikâye sırasındaki dokuz dikey parça hazır.</p><div class="actions"><a class="button" href="series.html">Tam filmi ve 9 parçayı izle ↗</a><a href="episodes/satamadigim-sise/YAYIN-SIRASI.md">Yayın sırası</a><a href="outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.qa.json">Teknik rapor</a></div></section>'''
+        content=content.replace('<a href="#filmler">İki film</a>','<a href="#filmler">İki film</a><a href="series.html">Yeni seri</a>',1)
+        content=content.replace('<section id="karsilastir">',section+'<section id="karsilastir">',1)
+    elif audition.is_file():
+        section='''<section id="ses-provasi"><p class="eyebrow">YENİ HİKÂYE · 4 AYRI SES</p><h2>Satamadığım Şişe</h2><p class="intro">Anlatıcı, Mert, Duru ve şişe satıcısı. Ücretsiz yerel seslerle hazırlanan kısa açılış provasını dinle.</p><audio controls preload="metadata" aria-label="Satamadığım Şişe dört sesli prova" src="outputs/sise-prova-tr-tr.mp3"></audio><p class="small">Yalnız ses provasıdır. Tam film henüz tamamlanmadı. Teknik ve otomatik metin kontrolleri dinleme değerlendirmesi değildir.</p></section>'''
+        content=content.replace('<section id="karsilastir">',section+'<section id="karsilastir">',1)
     (ROOT/'index.html').write_text(content,'utf8')
     for platform,command in [('codex','Codex'),('claude','Claude Code')]:
         page=f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{command} kurulumu · Minecraft Video Studio</title><link rel="stylesheet" href="../site/style.css"></head><body><header><a class="brand" href="../index.html">← Minecraft Video Studio</a></header><main class="guide"><p class="eyebrow">SKILL KURULUMU</p><h1>{command} ile<br><em>sahne üret.</em></h1><p class="lead">Projeyi aç, mevcut yerel araçları kontrol et ve skill paketini proje içine kur.</p><pre><code>Set-Location '.'

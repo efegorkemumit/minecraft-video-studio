@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checks": [
+    "four_speaker_measured_audio_passed",
+    "four_distinct_reference_files",
+    "all_speakers_preserved_in_lines_and_words",
+    "unknown_speaker_rejected",
+    "missing_speaker_rejected",
+    "empty_cast_rejected",
+    "changed_speaker_rejected",
+    "changed_voice_reference_rejected",
+    "legacy_single_voice_audio_and_all_102_render_signatures_preserved"
+  ],
+  "legacy": [
+    {
+      "id": "01-cizgiler",
+      "unchanged_render_signatures": 48
+    },
+    {
+      "id": "02-kumanda",
+      "unchanged_render_signatures": 54
+    }
+  ],
+  "listening": "not_performed",
+  "visual": "not_performed",
+  "scope": "TR audio audition; no EN/DE dubbing, dialogue animation or 15-20 minute film validated"
+}

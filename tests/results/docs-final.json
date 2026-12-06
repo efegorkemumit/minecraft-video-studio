@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "local_file_open": true,
-  "checked_links": 59,
+  "checked_links": 82,
   "broken_links": [],
   "javascript_errors": [],
   "viewport_desktop": [
@@ -64,12 +64,68 @@
     }
   ],
   "paired_play_pause": "passed",
-  "playback_scope": "Automated short muted starts, not a full normal-speed visual or listening review",
-  "manual_layout_review": {
-    "desktop_hero": "reviewed",
-    "mobile_hero": "reviewed",
-    "scope": "Screenshots inspected after portable packaging; no full video or audio listening",
-    "setup_section": "reviewed",
-    "codex_setup_page": "reviewed"
-  }
+  "audio": [],
+  "series_media": [
+    {
+      "src": "outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4",
+      "duration": 1079.938,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-01.mp4",
+      "duration": 123.291667,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-02.mp4",
+      "duration": 135.083333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-03.mp4",
+      "duration": 124.041667,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-04.mp4",
+      "duration": 116.541667,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-05.mp4",
+      "duration": 109.916667,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-06.mp4",
+      "duration": 125.541667,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-07.mp4",
+      "duration": 116.083333,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-08.mp4",
+      "duration": 113.625,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "src": "outputs/satamadigim-sise/shorts/part-09.mp4",
+      "duration": 115.791667,
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "playback_scope": "Automated short muted starts and media metadata, not a full normal-speed visual or listening review"
 }

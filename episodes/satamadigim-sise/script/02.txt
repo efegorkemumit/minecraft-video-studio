@@ -1,0 +1,16 @@
+anlatici|town|wide|still|O gece kasabaya yağmur indi. Mert ve Duru, tepede yıllardır boş duran yıkık eve baktılar. Pencerelerinden yalnız rüzgâr geçiyordu.
+mert|town|close|talk|Çocukluğumdan beri orada bir ev hayal ederim. Bahçesi olsun, kapısından içeri ışık girsin. Kendi emeğimle kuramadım.
+duru|town|close|worried|Dileği söylemeden önce düşün. Şişenin saat için ne yaptığını gördük; ama saatin geri gelmesi kimseyi incitmedi.
+mert|town|close|determined|Tepedeki evi yaşanacak en güzel eve dönüştür. İçinde birlikte yaşayabileceğimiz bir yer olsun.
+anlatici|exterior|house|still|Şişenin içinde ufak bir kıvılcım yandı ve söndü. Yıkık ev yerinde duruyordu. Mert dolandırıldığını sandı.
+satici|town|close|talk|Dileklerin hepsi gözünün önünde gerçekleşmez. Bazen önce bir kapı kapanır; başka bir kapı o yüzden açılır.
+anlatici|town|medium|still|Sabah bir haberci kapıya geldi. Mert'in uzakta yaşayan amcası gece hayatını kaybetmişti. Geriye tepedeki evin tapusu kalmıştı.
+mert|town|close|shocked|O evi bana bırakmış. Dün akşam ev istedim, bugün amcam öldü. Bu bir rastlantı olabilir mi?
+duru|town|close|sad|O ölümü dilemedin. Yine de bu evin bedelini anlamadan, şişeye ikinci kez hiçbir şey söyleme.
+anlatici|exterior|house|still|İkisi tepeye çıktı. Eski ahşapların yerini yeni taşlar almış, kırık camlar onarılmıştı. Bahçede daha dün bulunmayan çiçekler açıyordu.
+mert|exterior|medium|worried|Amcam yıllarca burada yalnız kaldı. Ben ise onunla konuşmak yerine bir ev düşledim. Bu kapı bana ağır geliyor.
+duru|exterior|close|sad|Evi sevmek zorunda değilsin. Onun anısını burada yaşatabilirsin. Ama şişeyi her gece başucunda tutamazsın.
+anlatici|living|wide|still|Yeni evin içindeki masanın üzerinde şişe duruyordu. Mert üstüne bir örtü attı. Örtünün altından yeşil ışık sızdı.
+mert|living|close|determined|Yarın onu satacağım. Aldığımdan ucuza, açıkça anlatarak. Başkasını kandırırsam amcamdan kalan evde huzur bulamam.
+duru|living|close|worried|Alacak kişi de aynı tehlikeyi bilmeli. Satıştan önce ona bütün şartları anlatacağına söz ver.
+anlatici|living|wide|still|Mert söz verdi. Gece boyunca evin kapıları usulca açılıp kapandı. Her seste ikisi de masaya dönüp baktı.

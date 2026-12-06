@@ -1,0 +1,15 @@
+anlatici|bedroom|bed|still|Bir hafta sonra leke Mert'in bileğine yayılmıştı. Kasabanın şifacısı ilaç verdi, fakat geceleri yükselen ateş düşmedi.
+duru|bedroom|close|worried|Bana bunu saklamanın sebebi ne? İkimiz bu eve birlikte geldik. Başına geleni de birlikte anlamamız gerekiyor.
+mert|bedroom|close|sad|Şişe beni bıraktı sanmıştım. Ama evin bedelini ödeyen tek kişi amcam olmayabilir.
+anlatici|living|wide|still|Duru eski satış kâğıdını buldu. Tüccarın adını okudu ve ertesi sabah onun izini sürmek için pazara gitti.
+duru|town|medium|determined|Şişe hangi yoldan geçtiyse öğreneceğiz. Onu geri almak tehlikeli; seni burada beklemek daha tehlikeli.
+anlatici|town|wide|still|Tüccar şişeyi madenciye, madenci bir gemiciye, gemici de bir tamirciye satmıştı. Her alıcı yeni bir dilek peşindeydi.
+mert|town|close|question|Fiyat ne kadar düştü? Satın aldığım zamanki gibi altın mı isteyecek?
+duru|town|close|worried|Tamirci iki bakıra aldığını söyledi. Ona bir bakır verirsen satacak. Fakat sonra senin elinden nasıl çıkacak?
+anlatici|shed|medium|still|Mert şişeyi almak için acele etti. Tamircinin dükkânında aynı yeşil ışık yanıyordu. Masada iki bakır para duruyordu.
+mert|shed|close|talk|Bana sat. Bir bakır burada. Bu şişeyi neden aldığını sormayacağım.
+satici|shed|medium|talk|Dükkânı kurtarırım sandım. Önce borçlar bitti, sonra kızım evden ayrıldı. Şimdi onu yalnızca götürmeni istiyorum.
+anlatici|shed|close|still|Mert bir bakırı masaya itti. Şişe el değiştirdi. Duru onun bileğine baktı; leke, dilek söylenmeden hâlâ oradaydı.
+duru|shed|close|worried|Henüz dilemedin. Önce fiyatı anla. Bir bakırdan ucuzu bizim kasabada yok.
+mert|shed|close|sad|Ateş tekrar yükselirse hiç şansım kalmayacak. İyileşmeyi dileyeceğim, sonra bir çıkış yolu buluruz.
+anlatici|town|wide|still|Duru cevap vermedi. Korkusu Mert'in hastalığından değil, onu kurtaracak sözün ikisini de nereye götüreceğindendi.

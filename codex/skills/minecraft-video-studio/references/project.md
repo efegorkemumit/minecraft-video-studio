@@ -1,8 +1,9 @@
 # Proje sözleşmesi
 
-`schema_version: 1`, güvenli ve benzersiz `id`, `title`, `language` (`tr`, `en`, `de`), `fps`, çift `width/height`, kaynak zaman ölçeğinde `duration`, `voice`, `narration`, `shots` gerekir.
+`schema_version: 1`, güvenli ve benzersiz `id`, `title`, `language` (`tr`, `en`, `de`), `fps`, çift `width/height`, kaynak zaman ölçeğinde `duration`, `voice` veya `voices`, `narration`, `shots` gerekir.
 
 - `voice`: `id`, proje köküne göre `reference` WAV yolu, `engine`, tekrar üretim için `seed`.
+- Çok sesli projede `voices`, kararlı konuşmacı kimliğini (`mert`, `duru` vb.) aynı ses alanlarına eşleyen sözlüktür. Her `narration` satırında zorunlu `speaker` bu sözlükte bulunmalıdır. Eksik konuşmacı sessizce anlatıcıya dönüştürülmez. Ses referansı ve konuşmacı cümle önbelleği imzasına dahildir; kadro değişince speech/audio adımlarını yenile. Timeline satırları ve kelimeleri `speaker` taşır. Çalışan ses provası: `examples/sise-prova-tr/project.json`; teknik test: `python tools/test_multivoice.py` (yerel üretilmiş ses önbelleğini gerektirir). Bu ses özelliği sahnede konuşmacıya özel ağız animasyonunu henüz doğrulamaz.
 - `narration`: benzersiz `id`, artan `start`, `text`. Sonraki cümlenin başlangıcı ses slotunun sınırıdır. Uzun ses en fazla 1.25 kat hızlandırılır; gerekiyorsa sahneler uzar. `audio` adımı gerçek ASR kelime zamanlarını ve kaynak→yeni zaman haritasını yazar.
 - `shots`: benzersiz `id`, `start/end`. İlk plan 0'dan başlar; boşluk/çakışma yok; son `end`, `duration` ile aynı. `place`, `camera`, `action`, `actors` gerekir.
 - `actors`: `kind`, `x/y/z`, isteğe bağlı `heading` (radyan), `lines`, `remote`, `mute`, `seated`, `lying`, `tired`, `tear`.

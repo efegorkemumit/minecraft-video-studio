@@ -1,0 +1,15 @@
+anlatici|exterior|wide|still|Sabah denizcinin gemisi limandan ayrılmaya hazırdı. Yelkenler yeni, güverte sağlamdı. Şişenin bir dileği daha yerine gelmişti.
+duru|town|close|worried|Gemiyi gördün mü? Dilek gerçekleşmiş. Umarım onun bedeli başka birinin başına düşmez.
+mert|town|close|talk|Gidip son kez konuşacağım. Satarsa yardım ederiz. Satmazsa onun kararını zorla değiştiremeyiz.
+anlatici|town|wide|still|Mert rıhtıma koştu. Denizci şişeyi güvertedeki bir sandığa yerleştiriyordu. Sabah ışığı camın içindeki gölgeyi saklamıyordu.
+mert|town|close|talk|Denizci, gemi hazır. Şişeyi şimdi daha ucuza satmana yardım edebilirim. Sonra denize korkmadan çıkarsın.
+satici|town|close|deny|Kuralı duydum. Bu sabah fikrimi yeniden sordum kendime. Cevabım aynı. Bir süre daha benimle kalacak.
+mert|town|close|question|Kendini ölümsüz sanma. Dileklerin seni korumayacağını ikimiz de biliyoruz.
+satici|town|close|talk|Biliyorum. Yine de korkunun bütün kararlarımı vermesine izin vermeyeceğim. Yardım teklifini hatırlayacağım.
+anlatici|exterior|wide|still|Mert karşılık vermedi. Gemideki sandık kapandı, yelken açıldı. Şişenin geleceği denizciyle birlikte ufka taşındı.
+duru|town|close|question|Geri almaya çalıştın mı? Seni uzun süre orada gördüm.
+mert|town|close|sad|Hayır. Bütün gerçeği anlattık. Son karar onun. Birini kurtarmak için onun seçimini elimizden alamayız.
+anlatici|town|wide|still|İkisi eve döndü. Tepedeki büyük ev hâlâ ayaktaydı, ama Mert ilk defa kapıdan içeri girmek için acele etmedi.
+mert|yard|close|talk|Amcamın diktiği eski ağacın yanına bir fidan koyalım. Bu evin benden önce bir hayatı vardı.
+duru|yard|close|smile|Birlikte büyütürüz. Her yeni dal, kolay bir dileğin yerine yaptığımız bir işi hatırlatsın.
+anlatici|yard|wide|still|Mert ve Duru bahçeye fidanı dikti. Uzakta bir gemi küçüldü. Şişe artık görünmüyordu; verdikleri kararlar ise yerli yerindeydi.

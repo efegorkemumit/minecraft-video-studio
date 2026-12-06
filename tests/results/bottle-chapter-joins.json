@@ -1,0 +1,107 @@
+{
+  "status": "reviewed_sampled_frames",
+  "film": "outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4",
+  "sample_count": 16,
+  "contact": "tests/results/bottle-chapter-joins.jpg",
+  "samples": [
+    {
+      "boundary": 1,
+      "side": "before",
+      "seconds": 122.79166666666667,
+      "frame": "tests/results/bottle-join-01-before.jpg"
+    },
+    {
+      "boundary": 1,
+      "side": "after",
+      "seconds": 123.79166666666667,
+      "frame": "tests/results/bottle-join-01-after.jpg"
+    },
+    {
+      "boundary": 2,
+      "side": "before",
+      "seconds": 257.875,
+      "frame": "tests/results/bottle-join-02-before.jpg"
+    },
+    {
+      "boundary": 2,
+      "side": "after",
+      "seconds": 258.875,
+      "frame": "tests/results/bottle-join-02-after.jpg"
+    },
+    {
+      "boundary": 3,
+      "side": "before",
+      "seconds": 381.9166666666667,
+      "frame": "tests/results/bottle-join-03-before.jpg"
+    },
+    {
+      "boundary": 3,
+      "side": "after",
+      "seconds": 382.9166666666667,
+      "frame": "tests/results/bottle-join-03-after.jpg"
+    },
+    {
+      "boundary": 4,
+      "side": "before",
+      "seconds": 498.45833333333337,
+      "frame": "tests/results/bottle-join-04-before.jpg"
+    },
+    {
+      "boundary": 4,
+      "side": "after",
+      "seconds": 499.45833333333337,
+      "frame": "tests/results/bottle-join-04-after.jpg"
+    },
+    {
+      "boundary": 5,
+      "side": "before",
+      "seconds": 608.375,
+      "frame": "tests/results/bottle-join-05-before.jpg"
+    },
+    {
+      "boundary": 5,
+      "side": "after",
+      "seconds": 609.375,
+      "frame": "tests/results/bottle-join-05-after.jpg"
+    },
+    {
+      "boundary": 6,
+      "side": "before",
+      "seconds": 733.9166666666666,
+      "frame": "tests/results/bottle-join-06-before.jpg"
+    },
+    {
+      "boundary": 6,
+      "side": "after",
+      "seconds": 734.9166666666666,
+      "frame": "tests/results/bottle-join-06-after.jpg"
+    },
+    {
+      "boundary": 7,
+      "side": "before",
+      "seconds": 850.0,
+      "frame": "tests/results/bottle-join-07-before.jpg"
+    },
+    {
+      "boundary": 7,
+      "side": "after",
+      "seconds": 851.0,
+      "frame": "tests/results/bottle-join-07-after.jpg"
+    },
+    {
+      "boundary": 8,
+      "side": "before",
+      "seconds": 963.625,
+      "frame": "tests/results/bottle-join-08-before.jpg"
+    },
+    {
+      "boundary": 8,
+      "side": "after",
+      "seconds": 964.625,
+      "frame": "tests/results/bottle-join-08-after.jpg"
+    }
+  ],
+  "scope": "Half-second before and after each of eight joins; no continuous playback",
+  "observation": "All eight joins show expected neighboring scenes, with no black or missing sampled frame.",
+  "continuous_motion_review": "not_performed"
+}

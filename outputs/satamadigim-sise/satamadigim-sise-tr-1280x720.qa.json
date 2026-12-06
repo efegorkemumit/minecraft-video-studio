@@ -1,0 +1,192 @@
+{
+  "technical": "passed",
+  "full_decode": true,
+  "sha256": "f0090c8c122dfb9a98fb85d90f108e4b77676c21482219a307f812e5806b57c9",
+  "duration": 1079.938,
+  "chapters": [
+    {
+      "title": "Satıcının şartı",
+      "video": "outputs/sise-01-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-01-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 0,
+        "owner": "seller",
+        "price": "64 gold"
+      },
+      "state_out": {
+        "part": 1,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "duration": 123.29166666666667,
+      "start": 0,
+      "sha256": "c93009c0e9a4af3bc670365af5f503a76f5326ab75b199abff7ec199cf94be2c"
+    },
+    {
+      "title": "Dileğin bedeli",
+      "video": "outputs/sise-02-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-02-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 1,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "state_out": {
+        "part": 2,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "duration": 135.08333333333334,
+      "start": 123.29166666666667,
+      "sha256": "0fb5056f695741ecf2bfbb3605b8049f803c6d5b28ded95f97cbecee7dc5eef2"
+    },
+    {
+      "title": "Şişeden kurtulmak",
+      "video": "outputs/sise-03-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-03-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 2,
+        "owner": "mert",
+        "price": "32 gold"
+      },
+      "state_out": {
+        "part": 3,
+        "owner": "other",
+        "price": "20 gold"
+      },
+      "duration": 124.04166666666667,
+      "start": 258.375,
+      "sha256": "1681a3f38d088fc03f5ac93ba5c9985f3880d20bcf67eae023e9e90673bf2883"
+    },
+    {
+      "title": "Geri dönüş",
+      "video": "outputs/sise-04-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-04-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 3,
+        "owner": "other",
+        "price": "20 gold"
+      },
+      "state_out": {
+        "part": 4,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "duration": 116.54166666666667,
+      "start": 382.4166666666667,
+      "sha256": "57195230a979d2e794b8197bb5f2f6e8aeccd0a12b789a79cb8cca887c9a1ccd"
+    },
+    {
+      "title": "Son para",
+      "video": "outputs/sise-05-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-05-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 4,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 5,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "duration": 109.91666666666667,
+      "start": 498.95833333333337,
+      "sha256": "75b2dae95b4555d3f7db9c3be1ef06a7ba6db92ca28cdab9515c8f740fc323ac"
+    },
+    {
+      "title": "Başka bir pazar",
+      "video": "outputs/sise-06-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-06-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 5,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 6,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "duration": 125.54166666666667,
+      "start": 608.875,
+      "sha256": "22e9d042ddbc4f8e6831c28f133b9ab5794bceaab075d767b90edfaa02ef2ee5"
+    },
+    {
+      "title": "Gizli alıcı",
+      "video": "outputs/sise-07-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-07-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 6,
+        "owner": "mert",
+        "price": "1 copper"
+      },
+      "state_out": {
+        "part": 7,
+        "owner": "duru",
+        "price": "8 shells"
+      },
+      "duration": 116.08333333333333,
+      "start": 734.4166666666666,
+      "sha256": "ef2b7e698ad1bea2f953a77c5e23efc9c5e55fe6a4951cf72c79a7014b7266b0"
+    },
+    {
+      "title": "Birbirini kurtarmak",
+      "video": "outputs/sise-08-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-08-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 7,
+        "owner": "duru",
+        "price": "8 shells"
+      },
+      "state_out": {
+        "part": 8,
+        "owner": "sailor",
+        "price": "7 shells"
+      },
+      "duration": 113.625,
+      "start": 850.5,
+      "sha256": "e085e77966993af4493059c8ef081a71703fb3c7866fafce066c95a872cf36b9"
+    },
+    {
+      "title": "Son sahibin kararı",
+      "video": "outputs/sise-09-tr-tr-1280x720.mp4",
+      "qa": "outputs/sise-09-tr-tr-1280x720.qa.json",
+      "language": "tr",
+      "continuity_id": "satamadigim-sise-v1",
+      "state_in": {
+        "part": 8,
+        "owner": "sailor",
+        "price": "7 shells"
+      },
+      "state_out": {
+        "part": 9,
+        "owner": "sailor",
+        "price": "7 shells"
+      },
+      "duration": 115.79166666666667,
+      "start": 964.125,
+      "sha256": "4b9ffed3aab3f39fd40e83bf9d9b6f6ac5db99f4528c4830d1593cd6ddc7bf6a"
+    }
+  ],
+  "visual": "not_reviewed",
+  "listening": "not_performed",
+  "continuity": "manifest_state_checked",
+  "stress_test": false
+}

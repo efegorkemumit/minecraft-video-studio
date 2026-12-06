@@ -9,6 +9,8 @@
 
 ## Örnek istemler
 
+Çok sesli diyalog örneği: [Satamadığım Şişe ses provası](../examples/sise-prova-tr/README.md). Projede `voices` sözlüğünü ve her replikte `speaker` alanını doldur. Ses üretimi ve ölçümden sonra `python studio.py audio-export examples/sise-prova-tr/project.json` dinlenebilir MP3 ve teknik rapor çıkarır. Bu komut animasyon üretmez.
+
 > Minecraft Video Studio ile 01-cizgiler projesinin 36. planını incele. Masa altındaki baş ve el temasını düzelt, ilgili planı üret ve filmi yeniden birleştir. Teknik sonucu ve incelediğin kareleri ayrı raporla.
 
 > 02-kumanda için ayrı İngilizce proje oluştur. Hikâye sırasını koru; anlatım ve konuşma balonlarını hedef dile uyarla. Sesi ayrı üret, süreleri ölç ve önce üç temsilî planı kontrol et.

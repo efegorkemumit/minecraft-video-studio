@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "id": "sise-09-tr",
+  "title": "Satamadığım Şişe — Son sahibin kararı",
+  "language": "tr",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 115.79166666666667,
+  "renderer": "bottle_story_v1",
+  "source_work": {
+    "title": "The Bottle Imp",
+    "author": "Robert Louis Stevenson",
+    "url": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "adaptation": "Yeni Türkçe Minecraft uyarlaması"
+  },
+  "continuity_id": "satamadigim-sise-v1",
+  "chapter": 9,
+  "voices": {
+    "anlatici": {
+      "id": "eren",
+      "reference": "assets/voices/eren.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 731
+    },
+    "mert": {
+      "id": "ses-e03",
+      "reference": "assets/voices/mert.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2032
+    },
+    "duru": {
+      "id": "ses-k01",
+      "reference": "assets/voices/ada.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2026
+    },
+    "satici": {
+      "id": "ses-e04",
+      "reference": "assets/voices/kaan.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2033
+    }
+  },
+  "narration": [
+    {
+      "id": "line-001",
+      "speaker": "anlatici",
+      "start": 0.0,
+      "text": "Sabah denizcinin gemisi limandan ayrılmaya hazırdı. Yelkenler yeni, güverte sağlamdı. Şişenin bir dileği daha yerine gelmişti."
+    },
+    {
+      "id": "line-002",
+      "speaker": "duru",
+      "start": 9.666666666666666,
+      "text": "Gemiyi gördün mü? Dilek gerçekleşmiş. Umarım onun bedeli başka birinin başına düşmez."
+    },
+    {
+      "id": "line-003",
+      "speaker": "mert",
+      "start": 16.041666666666668,
+      "text": "Gidip son kez konuşacağım. Satarsa yardım ederiz. Satmazsa onun kararını zorla değiştiremeyiz."
+    },
+    {
+      "id": "line-004",
+      "speaker": "anlatici",
+      "start": 23.791666666666668,
+      "text": "Mert rıhtıma koştu. Denizci şişeyi güvertedeki bir sandığa yerleştiriyordu. Sabah ışığı camın içindeki gölgeyi saklamıyordu."
+    },
+    {
+      "id": "line-005",
+      "speaker": "mert",
+      "start": 33.333333333333336,
+      "text": "Denizci, gemi hazır. Şişeyi şimdi daha ucuza satmana yardım edebilirim. Sonra denize korkmadan çıkarsın."
+    },
+    {
+      "id": "line-006",
+      "speaker": "satici",
+      "start": 41.208333333333336,
+      "text": "Kuralı duydum. Bu sabah fikrimi yeniden sordum kendime. Cevabım aynı. Bir süre daha benimle kalacak."
+    },
+    {
+      "id": "line-007",
+      "speaker": "mert",
+      "start": 49.25,
+      "text": "Kendini ölümsüz sanma. Dileklerin seni korumayacağını ikimiz de biliyoruz."
+    },
+    {
+      "id": "line-008",
+      "speaker": "satici",
+      "start": 54.541666666666664,
+      "text": "Biliyorum. Yine de korkunun bütün kararlarımı vermesine izin vermeyeceğim. Yardım teklifini hatırlayacağım."
+    },
+    {
+      "id": "line-009",
+      "speaker": "anlatici",
+      "start": 63.041666666666664,
+      "text": "Mert karşılık vermedi. Gemideki sandık kapandı, yelken açıldı. Şişenin geleceği denizciyle birlikte ufka taşındı."
+    },
+    {
+      "id": "line-010",
+      "speaker": "duru",
+      "start": 71.75,
+      "text": "Geri almaya çalıştın mı? Seni uzun süre orada gördüm."
+    },
+    {
+      "id": "line-011",
+      "speaker": "mert",
+      "start": 76.375,
+      "text": "Hayır. Bütün gerçeği anlattık. Son karar onun. Birini kurtarmak için onun seçimini elimizden alamayız."
+    },
+    {
+      "id": "line-012",
+      "speaker": "anlatici",
+      "start": 83.83333333333333,
+      "text": "İkisi eve döndü. Tepedeki büyük ev hâlâ ayaktaydı, ama Mert ilk defa kapıdan içeri girmek için acele etmedi."
+    },
+    {
+      "id": "line-013",
+      "speaker": "mert",
+      "start": 92.5,
+      "text": "Amcamın diktiği eski ağacın yanına bir fidan koyalım. Bu evin benden önce bir hayatı vardı."
+    },
+    {
+      "id": "line-014",
+      "speaker": "duru",
+      "start": 98.91666666666667,
+      "text": "Birlikte büyütürüz. Her yeni dal, kolay bir dileğin yerine yaptığımız bir işi hatırlatsın."
+    },
+    {
+      "id": "line-015",
+      "speaker": "anlatici",
+      "start": 106.0,
+      "text": "Mert ve Duru bahçeye fidanı dikti. Uzakta bir gemi küçüldü. Şişe artık görünmüyordu; verdikleri kararlar ise yerli yerindeydi."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0.0,
+      "end": 9.666666666666666,
+      "place": "exterior",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "father",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "friend",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father"
+    },
+    {
+      "id": "shot-002",
+      "start": 9.666666666666666,
+      "end": 16.041666666666668,
+      "place": "town",
+      "camera": "close",
+      "action": "worried",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-003",
+      "start": 16.041666666666668,
+      "end": 23.791666666666668,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-004",
+      "start": 23.791666666666668,
+      "end": 33.333333333333336,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "father",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "friend",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-005",
+      "start": 33.333333333333336,
+      "end": 41.208333333333336,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-006",
+      "start": 41.208333333333336,
+      "end": 49.25,
+      "place": "town",
+      "camera": "close",
+      "action": "deny",
+      "actors": [
+        {
+          "kind": "father",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-007",
+      "start": 49.25,
+      "end": 54.541666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-008",
+      "start": 54.541666666666664,
+      "end": 63.041666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "father",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-009",
+      "start": 63.041666666666664,
+      "end": 71.75,
+      "place": "exterior",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father"
+    },
+    {
+      "id": "shot-010",
+      "start": 71.75,
+      "end": 76.375,
+      "place": "town",
+      "camera": "close",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "bubble": "Geri almaya çalıştın mı? Seni uzun süre orada gördüm.",
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-011",
+      "start": 76.375,
+      "end": 83.83333333333333,
+      "place": "town",
+      "camera": "close",
+      "action": "sad",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-012",
+      "start": 83.83333333333333,
+      "end": 92.5,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father",
+      "port_scene": true
+    },
+    {
+      "id": "shot-013",
+      "start": 92.5,
+      "end": 98.91666666666667,
+      "place": "yard",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father"
+    },
+    {
+      "id": "shot-014",
+      "start": 98.91666666666667,
+      "end": 106.0,
+      "place": "yard",
+      "camera": "close",
+      "action": "smile",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father"
+    },
+    {
+      "id": "shot-015",
+      "start": 106.0,
+      "end": 115.79166666666667,
+      "place": "yard",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": null,
+      "night": false,
+      "seller_actor_kind": "father"
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "pending",
+    "listening": "not_performed"
+  },
+  "timing_source": "Measured offline ASR selected speech bounds, plus 320 ms per line; no word-count estimate."
+}

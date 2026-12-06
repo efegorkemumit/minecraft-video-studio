@@ -1,0 +1,15 @@
+anlatici|exterior|aerial|still|Gemi günler sonra yabancı bir limana yanaştı. Çarşıdaki tabelalar farklıydı; kasabanın bakır parası burada on kabuğa denk geliyordu.
+mert|town|medium|talk|Dokuz kabuk. Dilek şişesi. Nasıl çalıştığını ve neden ucuz olduğunu anlatacağım; ondan sonra karar verin.
+anlatici|town|wide|still|İlk alıcı güldü. İkincisi dinledi, ölüm koşulunu duyunca uzaklaştı. Üçüncüsü şişeyi görmeden koşmaya başladı.
+duru|town|close|worried|Birine sadece faydasını söylesek belki alır. Ama o zaman bizim kurtuluşumuz onun habersiz kalmasına bağlı olur.
+mert|town|close|deny|Yapmam. Satıcı bana her şeyi söyledi. Buna rağmen aldım. Aynı seçme hakkını başkasına da vereceğim.
+anlatici|town|wide|still|Gün boyu pazar dolaştılar. Güneş batarken şişe hâlâ Mert'in çantasındaydı. Cam, her reddedişte biraz daha kararıyor gibiydi.
+mert|town|close|sad|İyileştim ama hayatım kalmadı gibi hissediyorum. Ne kadar uzaklaşırsam uzaklaşayım o benimle geliyor.
+duru|town|close|talk|Yarın yeniden deneriz. Bugün uyuyalım. Aceleyle verdiğimiz ilk kararın bizi buraya getirdiğini unutma.
+anlatici|living|wide|still|Küçük bir oda kiraladılar. Mert uyuyunca Duru masaya oturdu, dokuz kabuğu tek tek saydı.
+duru|living|close|worried|Bir bakır on kabuk ediyor. Balıkçı Mert'ten dokuz kabuğa alır. Ben ondan sekize alırım. Sonra yediye satmalıyım.
+anlatici|living|medium|still|Duru, pazarın arka sokağında tanıştığı yaşlı balıkçıya bir mektup yazdı. Kendi adını kullanmadan şişeyi almasını istedi.
+duru|living|close|sad|Mert bunu öğrenirse izin vermez. Belki de ilk defa onun benden sakladığını ben ondan saklamak zorundayım.
+anlatici|bedroom|bed|still|Sabah Mert uyandığında Duru çoktan dışarı çıkmıştı. Masada dokuz kabuk ve katlanmış bir kâğıt duruyordu.
+mert|bedroom|close|shocked|Dokuz kabuk. Bu parayı dün Duru saymıştı. Bana haber vermeden ne yapmaya çalışıyor?
+anlatici|exterior|wide|still|Mert kapıya yöneldi. Dar sokakta balıkçı onların odasına doğru yürüyordu. Duru ise birkaç adım geriden, gözlerini yere indirmişti.

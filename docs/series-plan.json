@@ -1,0 +1,156 @@
+{
+  "status": "completed_local_media_verified",
+  "user_selected_topics": [
+    {
+      "original_number": 1,
+      "title": "Satamadığım Şişe",
+      "source": "Robert Louis Stevenson — The Bottle Imp",
+      "stage": "tr_feature_and_nine_ordered_shorts_completed"
+    },
+    {
+      "original_number": 2,
+      "title": "Gölge Benim Yerime Yaşamaya Başladı",
+      "source": "Hans Christian Andersen — The Shadow",
+      "stage": "selected"
+    },
+    {
+      "original_number": 3,
+      "title": "Ölümü Kandıran Şifacı",
+      "source": "Grimm — Godfather Death",
+      "stage": "selected"
+    },
+    {
+      "original_number": 8,
+      "title": "Üç İmkânsız Hırsızlık",
+      "source": "Grimm — The Master Thief",
+      "stage": "selected"
+    },
+    {
+      "original_number": 9,
+      "title": "Hayaletin Korktuğu Aile",
+      "source": "Oscar Wilde — The Canterville Ghost",
+      "stage": "selected"
+    },
+    {
+      "original_number": 10,
+      "title": "Güneş Batmadan Geri Dön",
+      "source": "Leo Tolstoy — How Much Land Does a Man Need?",
+      "stage": "selected"
+    }
+  ],
+  "production_decisions": {
+    "budget": "free_local_tools_and_synthetic_voices_only",
+    "user_recording_required": false,
+    "user_review_format": "short_watchable_or_listenable_proofs_no_long_script_reading",
+    "voices": "distinct_and_consistent_narrator_and_character_voices",
+    "full_film_minutes": [
+      15,
+      20
+    ],
+    "full_film_aspect": "16:9",
+    "parts_aspect": "9:16",
+    "parts_coverage": "complete_story_in_order_not_only_highlights",
+    "languages": [
+      "tr",
+      "en",
+      "de"
+    ],
+    "languages_now": [
+      "tr_feature_and_nine_ordered_shorts"
+    ],
+    "publish_status": "release_target_v0.2.0"
+  },
+  "first_film": {
+    "continuity_id": "satamadigim-sise-v1",
+    "target_seconds": 1080,
+    "audio_cast_project": "examples/sise-prova-tr/project.json",
+    "outline_status": "produced_and_technically_verified",
+    "chapters": [
+      {
+        "part": 1,
+        "target_seconds": 120,
+        "title": "Satıcının şartı",
+        "beat": "Mert ve Duru şişenin dilek gücünü ve giderek düşen satış fiyatı kuralını öğrenir. Mert şişeyi alır.",
+        "state_out": "owner=mert; price=32_gold",
+        "measured_seconds": 123.29166666666667
+      },
+      {
+        "part": 2,
+        "target_seconds": 120,
+        "title": "Dileğin bedeli",
+        "beat": "Mert'in ev dileği gerçekleşir, fakat kazancın bir aile kaybıyla geldiği anlaşılır. Duru dileklerin sonucundan kuşkulanır.",
+        "state_out": "owner=mert; wish_house=granted; family_loss=true",
+        "measured_seconds": 135.08333333333334
+      },
+      {
+        "part": 3,
+        "target_seconds": 120,
+        "title": "Şişeden kurtulmak",
+        "beat": "Mert şişeyi daha ucuza satar. Kendini kurtulmuş sayar; şişe köylüler arasında el değiştirir.",
+        "state_out": "owner=other; price=20_gold_then_2_copper",
+        "measured_seconds": 124.04166666666667
+      },
+      {
+        "part": 4,
+        "target_seconds": 120,
+        "title": "Geri dönüş",
+        "beat": "Mert ağır bir hastalığa yakalanır. Şişeyi bulmak için satış zincirini takip eder ve son sahibine ulaşır.",
+        "state_out": "owner=mert; price=1_copper; illness=true",
+        "measured_seconds": 116.54166666666667
+      },
+      {
+        "part": 5,
+        "target_seconds": 120,
+        "title": "Son para",
+        "beat": "Mert şişeyi en küçük yerel para birimi karşılığında geri alır ve iyileşir. Daha düşük fiyatla satamayacağını anlar.",
+        "state_out": "owner=mert; price=1_copper; healed=true",
+        "measured_seconds": 109.91666666666667
+      },
+      {
+        "part": 6,
+        "target_seconds": 120,
+        "title": "Başka bir pazar",
+        "beat": "Duru, başka bir limanda daha küçük para birimi olduğunu keşfeder. Birlikte yola çıkarlar; şişenin ünü alıcıları korkutur.",
+        "state_out": "owner=mert; location=foreign_port; 1_copper=10_shells",
+        "measured_seconds": 125.54166666666667
+      },
+      {
+        "part": 7,
+        "target_seconds": 120,
+        "title": "Gizli alıcı",
+        "beat": "Duru bir aracı üzerinden şişeyi kendisi alır; Mert'i kurtarırken tehlikeyi üstlenir.",
+        "state_out": "owner=duru; price=8_shells; mert=free",
+        "measured_seconds": 116.08333333333333
+      },
+      {
+        "part": 8,
+        "target_seconds": 120,
+        "title": "Birbirini kurtarmak",
+        "beat": "Mert gerçeği öğrenir ve bir denizciyle şişeyi geri alma planı yapar. İki karakterin fedakârlığı açığa çıkar.",
+        "state_out": "owner=sailor; price=7_shells; duru=free",
+        "measured_seconds": 113.625
+      },
+      {
+        "part": 9,
+        "target_seconds": 120,
+        "title": "Son sahibin kararı",
+        "beat": "Denizci şişeyi alır fakat gücünden vazgeçmeyip geri satmayı reddeder. Mert ve Duru zenginlik arzusunun bedelini görerek evlerine döner.",
+        "state_out": "owner=sailor; bottle_future=uncertain; mert_and_duru=free",
+        "measured_seconds": 115.79166666666667
+      }
+    ],
+    "continuity_before_script": [
+      "Implemented in episodes/satamadigim-sise/continuity.json. Keep price, owner, character and voice identity consistent across all nine projects.",
+      "Speech and timings measured independently for each Turkish chapter. English and German full versions are not produced."
+    ],
+    "source": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "project_folder": "episodes/satamadigim-sise",
+    "measured_seconds": 1079.938,
+    "price_chain": "64 gold -> 32 gold -> 20 gold -> 2 copper -> 1 copper = 10 shells -> 9 shells -> 8 shells -> 7 shells",
+    "film": "outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4",
+    "shorts": "outputs/satamadigim-sise/shorts/part-01.mp4 through part-09.mp4",
+    "technical_report": "tests/results/bottle-technical-summary.json",
+    "visual_report": "tests/results/bottle-visual-sampling.json",
+    "audio_report": "tests/results/bottle-audio-summary.json"
+  }
+}

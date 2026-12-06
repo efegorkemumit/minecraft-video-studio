@@ -1,0 +1,134 @@
+{
+  "file": "sise-03-tr-tr-1280x720.mp4",
+  "sha256": "1681a3f38d088fc03f5ac93ba5c9985f3880d20bcf67eae023e9e90673bf2883",
+  "full_decode": true,
+  "frames": 2977,
+  "duration": 124.041667,
+  "width": 1280,
+  "height": 720,
+  "fps": "24/1",
+  "audio_duration": 124.041667,
+  "source_duration": 124.04166666666667,
+  "shot_count": 16,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 246,
+      "sha256": "86d5c094534ca080c58ff66a52448123b0c175060f6fea05a301e5fa0b0aacb8",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-001/video.mp4"
+    },
+    {
+      "shot": "shot-002",
+      "frames": 203,
+      "sha256": "c0bf628e54eaff1f4cebea8fd799dfa6eea182a1b8fd9967543491fa057c7d2a",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-002/video.mp4"
+    },
+    {
+      "shot": "shot-003",
+      "frames": 204,
+      "sha256": "91ac5e61ca2e94721431a3b145b4d33f853111bd7a12df91f778f6bf03ba2240",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-003/video.mp4"
+    },
+    {
+      "shot": "shot-004",
+      "frames": 179,
+      "sha256": "fa42f6a38394d6f4bf72eb27875c54d075bef565e2f48e8975f0f0d96dcfd520",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-004/video.mp4"
+    },
+    {
+      "shot": "shot-005",
+      "frames": 234,
+      "sha256": "71033061dddb947e2ecb252767752bc6635e5d3b578016b310f222f320ed328c",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-005/video.mp4"
+    },
+    {
+      "shot": "shot-006",
+      "frames": 104,
+      "sha256": "609011aeb1194124cbee34386c918f8ffcf3d8f79a6bec690a2b1dde3ec139ed",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-006/video.mp4"
+    },
+    {
+      "shot": "shot-007",
+      "frames": 169,
+      "sha256": "6bd705284fffc57beab2b082e1808674a7281cfc9567c6a98483af7cdf397f4c",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-007/video.mp4"
+    },
+    {
+      "shot": "shot-008",
+      "frames": 233,
+      "sha256": "c85f02d79a12f306dc72c8395ed68356d357738780d379806fa9666d1c354014",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-008/video.mp4"
+    },
+    {
+      "shot": "shot-009",
+      "frames": 188,
+      "sha256": "b19cb21e149d4a0d8bc5b56d06c5a8ecf230195f3008ceceaa49133e3f573831",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-009/video.mp4"
+    },
+    {
+      "shot": "shot-010",
+      "frames": 241,
+      "sha256": "de8d205939e5cacc6bb4cc236cff2e02b617b8c7aaed18d0de1b4bb51e213fe1",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-010/video.mp4"
+    },
+    {
+      "shot": "shot-011",
+      "frames": 207,
+      "sha256": "1a920679f39214865c00657d7a2451dc9ae379fee307e4a87d1bf08ddad2baa5",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-011/video.mp4"
+    },
+    {
+      "shot": "shot-012",
+      "frames": 145,
+      "sha256": "96547c2dda8f2f4965baf2d33ed955e07e4166c2ab8fbbe22129b8f346391766",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-012/video.mp4"
+    },
+    {
+      "shot": "shot-013",
+      "frames": 218,
+      "sha256": "8fd053e7011048c5a0e2547370ba8857bc5d0cd143c86c8a201f1f98d0409402",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-013/video.mp4"
+    },
+    {
+      "shot": "shot-014",
+      "frames": 107,
+      "sha256": "334f0075c4176171fa77c0ee82a588f4771af4c42149f26465df7693a8f61881",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-014/video.mp4"
+    },
+    {
+      "shot": "shot-015",
+      "frames": 129,
+      "sha256": "1c953609030ec5b3a6163bfea8d827f0d8271d09e47eea9e34fb4ac0814ee296",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-015/video.mp4"
+    },
+    {
+      "shot": "shot-016",
+      "frames": 170,
+      "sha256": "5d23619500d52fee68ac5f0660865980af075519c6e02abd26bc018b0af7edd2",
+      "override": false,
+      "source": "build/sise-03-tr/shots/shot-016/video.mp4"
+    }
+  ],
+  "constant_frame_grid": true,
+  "time_base": "1/30000",
+  "technical": "passed",
+  "visual": "pending",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested"
+}

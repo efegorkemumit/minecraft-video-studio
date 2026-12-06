@@ -1,0 +1,23 @@
+{
+  "technical": "passed",
+  "full_decode": true,
+  "file": "outputs/sise-prova-tr-tr.mp3",
+  "sha256": "58bff4ef43be821fa2d467ea85f0c936d036d2a47fd212f72afbf9451ba3cdb5",
+  "duration": 50.4,
+  "timeline_duration": 50.4,
+  "sample_rate": 48000,
+  "channels": 2,
+  "sample_peak_dbfs": -5.2,
+  "mean_volume_dbfs": -20.6,
+  "speakers": [
+    "anlatici",
+    "mert",
+    "duru",
+    "satici"
+  ],
+  "line_count": 13,
+  "machine_asr": "all_lines_match_threshold",
+  "listening": "not_performed",
+  "visual": "not_applicable_audio_only",
+  "scope": "Audio audition only; not a completed animated film or subjective voice approval"
+}

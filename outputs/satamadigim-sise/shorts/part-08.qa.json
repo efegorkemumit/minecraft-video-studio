@@ -1,0 +1,16 @@
+{
+  "technical": "passed",
+  "full_decode": true,
+  "file": "outputs/satamadigim-sise/shorts/part-08.mp4",
+  "sha256": "7254f8772d39a40efea85a7beceb590b9ebe15e25436f862a6c4ff17cd6acf77",
+  "duration": 113.625,
+  "width": 1080,
+  "height": 1920,
+  "part": 8,
+  "story_order": 8,
+  "source": "outputs/sise-08-tr-tr-1280x720.mp4",
+  "source_sha256": "e085e77966993af4493059c8ef081a71703fb3c7866fafce066c95a872cf36b9",
+  "visual": "pending",
+  "listening": "not_performed",
+  "reframe": "center square with blurred background; review faces and bottle"
+}

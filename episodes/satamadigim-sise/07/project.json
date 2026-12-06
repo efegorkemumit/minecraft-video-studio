@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "id": "sise-07-tr",
+  "title": "Satamadığım Şişe — Gizli alıcı",
+  "language": "tr",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 116.08333333333333,
+  "renderer": "bottle_story_v1",
+  "source_work": {
+    "title": "The Bottle Imp",
+    "author": "Robert Louis Stevenson",
+    "url": "https://www.gutenberg.org/files/329/329-h/329-h.htm",
+    "adaptation": "Yeni Türkçe Minecraft uyarlaması"
+  },
+  "continuity_id": "satamadigim-sise-v1",
+  "chapter": 7,
+  "voices": {
+    "anlatici": {
+      "id": "eren",
+      "reference": "assets/voices/eren.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 731
+    },
+    "mert": {
+      "id": "ses-e03",
+      "reference": "assets/voices/mert.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2032
+    },
+    "duru": {
+      "id": "ses-k01",
+      "reference": "assets/voices/ada.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2026
+    },
+    "satici": {
+      "id": "ses-e04",
+      "reference": "assets/voices/kaan.tr.wav",
+      "engine": "chatterbox-v3",
+      "seed": 2033
+    }
+  },
+  "narration": [
+    {
+      "id": "line-001",
+      "speaker": "anlatici",
+      "start": 0.0,
+      "text": "Balıkçı odaya girdi ve Mert'ten şişeyi dokuz kabuğa satın almak istedi. Soruları hazırdı; Duru gözlerini kaçırıyordu."
+    },
+    {
+      "id": "line-002",
+      "speaker": "mert",
+      "start": 9.416666666666666,
+      "text": "Dilekleri biliyorsun. Peki ya onu senden daha ucuza alacak birini bulamazsan ne olacağını biliyor musun?"
+    },
+    {
+      "id": "line-003",
+      "speaker": "satici",
+      "start": 16.416666666666668,
+      "text": "Biliyorum. Yine de almak istiyorum. Fiyatı küçük, benim dileğim büyük."
+    },
+    {
+      "id": "line-004",
+      "speaker": "anlatici",
+      "start": 21.75,
+      "text": "Mert dokuz kabuğu aldı. Şişeyi balıkçıya uzattığı anda Duru'nun elleri titredi. Balıkçı kapıdan çıkınca Duru onun peşinden yürüdü."
+    },
+    {
+      "id": "line-005",
+      "speaker": "mert",
+      "start": 31.291666666666668,
+      "text": "Bitti galiba. Sen neden benimle kalmıyorsun? Balıkçının peşinden nereye gidiyorsun?"
+    },
+    {
+      "id": "line-006",
+      "speaker": "duru",
+      "start": 37.5,
+      "text": "Ona söylemem gereken bir şey var. Çarşıda buluşuruz. Lütfen bugün dinlen."
+    },
+    {
+      "id": "line-007",
+      "speaker": "anlatici",
+      "start": 43.541666666666664,
+      "text": "Duru balıkçıyı dar sokakta yakaladı. Balıkçı, Mert'i incitmeden verdiği sözü tutmuştu. Şişeyi çıkardı; Duru ona sekiz kabuk verdi."
+    },
+    {
+      "id": "line-008",
+      "speaker": "satici",
+      "start": 54.0,
+      "text": "Şişe şimdi senin. Bana bunu neden yaptığını sorma demiştin; ama yüzünden sebebi anlaşılıyor."
+    },
+    {
+      "id": "line-009",
+      "speaker": "duru",
+      "start": 61.541666666666664,
+      "text": "Mert korkmadan yaşasın istiyorum. Şişeyi yedi kabuğa satacak birini arayacağım. Bana yardım ettiğin için teşekkür ederim."
+    },
+    {
+      "id": "line-010",
+      "speaker": "anlatici",
+      "start": 70.0,
+      "text": "Balıkçı uzaklaşınca Duru şişeyi pelerininin altına sakladı. Camın içindeki gölge artık onun adımlarına ayak uyduruyordu."
+    },
+    {
+      "id": "line-011",
+      "speaker": "mert",
+      "start": 79.58333333333333,
+      "text": "Balıkçı seni tanıyordu. Ve senin cüzdanındaki dokuz kabuk kayıp. Bana gerçeği söyle."
+    },
+    {
+      "id": "line-012",
+      "speaker": "duru",
+      "start": 85.66666666666667,
+      "text": "Senden şişeyi aldım. O bunu bana sattı. Bunu yapmasaydım onu her sabah yanında görecektin."
+    },
+    {
+      "id": "line-013",
+      "speaker": "mert",
+      "start": 93.04166666666667,
+      "text": "Benim korkumu taşımana izin veremezdim. O yüzden bana söylemedin. Şimdi fiyat yedi kabuk oldu."
+    },
+    {
+      "id": "line-014",
+      "speaker": "anlatici",
+      "start": 99.625,
+      "text": "İkisi bir süre konuşmadı. Mert ilk kez şişeyi satın aldığı akşamı, Duru'nun kapıya bakışını hatırladı."
+    },
+    {
+      "id": "line-015",
+      "speaker": "duru",
+      "start": 107.75,
+      "text": "Bugün kimin haklı olduğunu tartışmayalım. Önce yedi kabuğa alacak birini bulalım. Sonra eve döneriz."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-001",
+      "start": 0.0,
+      "end": 9.416666666666666,
+      "place": "living",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -1.5,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "driver",
+          "x": 1.5,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "seller_actor_kind": "driver"
+    },
+    {
+      "id": "shot-002",
+      "start": 9.416666666666666,
+      "end": 16.416666666666668,
+      "place": "living",
+      "camera": "close",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "seller_actor_kind": "driver"
+    },
+    {
+      "id": "shot-003",
+      "start": 16.416666666666668,
+      "end": 21.75,
+      "place": "living",
+      "camera": "close",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "driver",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "mert",
+      "seller_actor_kind": "driver"
+    },
+    {
+      "id": "shot-004",
+      "start": 21.75,
+      "end": 31.291666666666668,
+      "place": "living",
+      "camera": "medium",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "driver",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "friend",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "seller_actor_kind": "driver"
+    },
+    {
+      "id": "shot-005",
+      "start": 31.291666666666668,
+      "end": 37.5,
+      "place": "living",
+      "camera": "close",
+      "action": "relieved",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "seller_actor_kind": "driver"
+    },
+    {
+      "id": "shot-006",
+      "start": 37.5,
+      "end": 43.541666666666664,
+      "place": "town",
+      "camera": "close",
+      "action": "nervous",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-007",
+      "start": 43.541666666666664,
+      "end": 54.0,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "driver",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "satici",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-008",
+      "start": 54.0,
+      "end": 61.541666666666664,
+      "place": "town",
+      "camera": "wide",
+      "action": "talk",
+      "actors": [
+        {
+          "kind": "driver",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-009",
+      "start": 61.541666666666664,
+      "end": 70.0,
+      "place": "town",
+      "camera": "close",
+      "action": "sad",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-010",
+      "start": 70.0,
+      "end": 79.58333333333333,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-011",
+      "start": 79.58333333333333,
+      "end": 85.66666666666667,
+      "place": "town",
+      "camera": "medium",
+      "action": "question",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-012",
+      "start": 85.66666666666667,
+      "end": 93.04166666666667,
+      "place": "town",
+      "camera": "close",
+      "action": "sad",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-013",
+      "start": 93.04166666666667,
+      "end": 99.625,
+      "place": "town",
+      "camera": "close",
+      "action": "shocked",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-014",
+      "start": 99.625,
+      "end": 107.75,
+      "place": "town",
+      "camera": "wide",
+      "action": "still",
+      "actors": [
+        {
+          "kind": "friend",
+          "x": -0.8,
+          "y": 0
+        },
+        {
+          "kind": "teacher",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    },
+    {
+      "id": "shot-015",
+      "start": 107.75,
+      "end": 116.08333333333333,
+      "place": "town",
+      "camera": "close",
+      "action": "determined",
+      "actors": [
+        {
+          "kind": "teacher",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "bottle_owner": "duru",
+      "night": false,
+      "seller_actor_kind": "driver",
+      "port_scene": true
+    }
+  ],
+  "checks": {
+    "technical": "pending",
+    "visual": "pending",
+    "listening": "not_performed"
+  },
+  "timing_source": "Measured offline ASR selected speech bounds, plus 320 ms per line; no word-count estimate."
+}

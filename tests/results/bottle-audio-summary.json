@@ -1,0 +1,94 @@
+{
+  "status": "machine_checks_passed",
+  "language": "tr",
+  "distinct_synthetic_voices": 4,
+  "lines": 138,
+  "chapters": [
+    {
+      "chapter": 1,
+      "project": "sise-01-tr",
+      "lines": 16,
+      "duration_seconds": 123.29166666666667,
+      "asr_average_word_error_rate": 0.0427,
+      "asr_worst_word_error_rate": 0.1429,
+      "requires_retry": []
+    },
+    {
+      "chapter": 2,
+      "project": "sise-02-tr",
+      "lines": 16,
+      "duration_seconds": 135.08333333333334,
+      "asr_average_word_error_rate": 0.0386,
+      "asr_worst_word_error_rate": 0.1765,
+      "requires_retry": []
+    },
+    {
+      "chapter": 3,
+      "project": "sise-03-tr",
+      "lines": 16,
+      "duration_seconds": 124.04166666666667,
+      "asr_average_word_error_rate": 0.0429,
+      "asr_worst_word_error_rate": 0.2,
+      "requires_retry": []
+    },
+    {
+      "chapter": 4,
+      "project": "sise-04-tr",
+      "lines": 15,
+      "duration_seconds": 116.54166666666667,
+      "asr_average_word_error_rate": 0.0805,
+      "asr_worst_word_error_rate": 0.2,
+      "requires_retry": []
+    },
+    {
+      "chapter": 5,
+      "project": "sise-05-tr",
+      "lines": 15,
+      "duration_seconds": 109.91666666666667,
+      "asr_average_word_error_rate": 0.0519,
+      "asr_worst_word_error_rate": 0.1818,
+      "requires_retry": []
+    },
+    {
+      "chapter": 6,
+      "project": "sise-06-tr",
+      "lines": 15,
+      "duration_seconds": 125.54166666666667,
+      "asr_average_word_error_rate": 0.0639,
+      "asr_worst_word_error_rate": 0.2143,
+      "requires_retry": []
+    },
+    {
+      "chapter": 7,
+      "project": "sise-07-tr",
+      "lines": 15,
+      "duration_seconds": 116.08333333333333,
+      "asr_average_word_error_rate": 0.0255,
+      "asr_worst_word_error_rate": 0.1333,
+      "requires_retry": []
+    },
+    {
+      "chapter": 8,
+      "project": "sise-08-tr",
+      "lines": 15,
+      "duration_seconds": 113.625,
+      "asr_average_word_error_rate": 0.0413,
+      "asr_worst_word_error_rate": 0.1875,
+      "requires_retry": []
+    },
+    {
+      "chapter": 9,
+      "project": "sise-09-tr",
+      "lines": 15,
+      "duration_seconds": 115.79166666666667,
+      "asr_average_word_error_rate": 0.0546,
+      "asr_worst_word_error_rate": 0.1875,
+      "requires_retry": []
+    }
+  ],
+  "asr_average_word_error_rate": 0.0489,
+  "asr_worst_word_error_rate": 0.2143,
+  "max_tempo": 1.0,
+  "listening": "not_performed",
+  "scope": "ASR text match, measured speech duration and per-line timing; naturalness and acting were not listened to"
+}

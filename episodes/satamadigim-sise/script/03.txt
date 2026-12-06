@@ -1,0 +1,16 @@
+anlatici|town|wide|still|Ertesi gün pazar kurulurken Mert şişeyi küçük bir kutuya yerleştirdi. Duru, satış şartını yazdığı kâğıdı kutunun yanına koydu.
+mert|town|medium|talk|Yirmi altın. Dilediğini verebilir. Fakat sahibi ölmeden daha düşük fiyata satmalı. Aksi hâlde korkunç bir bedel öder.
+anlatici|town|wide|still|İlk üç kişi onu oyuncak sandı. Dördüncüsü, uzak yollara çıkmak isteyen bir tüccardı. Şişeye uzun uzun baktı.
+duru|town|close|talk|Dileğin sonuçları düz bir yol izlemiyor. Bizim istediğimiz ev geldi, ama arkasından bir ölüm haberi aldık.
+anlatici|town|medium|still|Tüccar gözlerini kaçırmadı. Yirmi altını saydı. Şişe onun avucuna geçince camın içindeki gölge yeniden kıpırdadı.
+mert|town|close|relieved|Bitti. Artık bir daha şişeyi düşünmeyeceğim. Eve dönelim.
+duru|town|close|question|Bundan emin misin? Onu alan adamın yüzü seninkinden farklı değildi. O da kendini akıllı sanıyordu.
+anlatici|living|wide|still|Günler geçti. Mert evin bahçesine ağaç dikti, Duru kırık çitleri onardı. Şişe başkasının sorunu olmuş gibi göründü.
+mert|yard|medium|smile|Amcam burayı görse mutlu olurdu. Bahçenin altına küçük bir atölye kurup onun yaptığı masaları yeniden yapacağım.
+anlatici|town|wide|still|Ama kasabada fısıltılar dolaşıyordu. Tüccar bir gemi dilemiş, sonra şişeyi bir madenciye satmıştı. Madenci de başka birine.
+duru|yard|close|worried|Her el değiştirdiğinde fiyat biraz daha düşüyor. Bir gün o zincirin sonunda birinin kalacağını biliyoruz.
+mert|yard|close|deny|Herkese kuralı söyledik. Ben kimseyi kandırmadım. Başkasının seçimini taşıyamam.
+anlatici|bedroom|bed|still|Mert o gece hafif bir ateşle uyandı. Avucunda küçük, soluk bir leke vardı. Yıkadı, sakladı, Duru'ya göstermedi.
+duru|kitchen|close|question|Kahvaltıya gelmedin. Elini neden cebinden çıkarmıyorsun?
+mert|kitchen|close|nervous|Bir şey yok. Dün atölyede kıymık battı. Yarın geçer.
+anlatici|kitchen|wide|still|Mert doğruyu söylemediğini biliyordu. Cebindeki leke, görünmez bir şişenin soğukluğunu hatırlatıyordu.

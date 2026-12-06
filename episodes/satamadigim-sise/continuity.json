@@ -1,0 +1,26 @@
+{
+  "continuity_id": "satamadigim-sise-v1",
+  "language": "tr",
+  "full_film": "nine measured chapters in order",
+  "characters": {
+    "mert": {"actor_kind": "friend", "voice_id": "ses-e03", "voice_reference": "assets/voices/mert.tr.wav", "role": "protagonist"},
+    "duru": {"actor_kind": "teacher", "voice_id": "ses-k01", "voice_reference": "assets/voices/ada.tr.wav", "role": "protagonist"},
+    "anlatici": {"voice_id": "eren", "voice_reference": "assets/voices/eren.tr.wav", "role": "narrator"},
+    "satici": {"actor_kind": "grandpa", "voice_id": "ses-e04", "voice_reference": "assets/voices/kaan.tr.wav", "role": "first bottle seller"},
+    "tamirci": {"actor_kind": "realtor", "voice_id": "ses-e04", "role": "side role sharing a synthetic voice"},
+    "balikci": {"actor_kind": "driver", "voice_id": "ses-e04", "role": "side role sharing a synthetic voice"},
+    "denizci": {"actor_kind": "father", "voice_id": "ses-e04", "role": "side role sharing a synthetic voice"}
+  },
+  "price_chain": [
+    {"chapter": 1, "seller": "first seller", "buyer": "mert", "price": 32, "unit": "gold"},
+    {"chapter": 3, "seller": "mert", "buyer": "trader", "price": 20, "unit": "gold"},
+    {"chapter": 3, "seller": "intermediate owners", "buyer": "tamirci", "price": 2, "unit": "copper"},
+    {"chapter": 4, "seller": "tamirci", "buyer": "mert", "price": 1, "unit": "copper"},
+    {"chapter": 7, "seller": "mert", "buyer": "balikci", "price": 9, "unit": "shell"},
+    {"chapter": 7, "seller": "balikci", "buyer": "duru", "price": 8, "unit": "shell"},
+    {"chapter": 8, "seller": "duru", "buyer": "denizci", "price": 7, "unit": "shell"}
+  ],
+  "conversion": "One copper equals ten shells at the foreign port. Intermediate owners pay decreasing prices; exact steps between twenty gold and two copper are summarized in narration.",
+  "visual_owner_by_chapter": ["seller to mert", "mert", "mert to other", "other to mert", "mert", "mert", "mert to balikci to duru", "duru to denizci", "denizci"],
+  "continuity_note": "The three side buyers share the established Kaan synthetic voice but use different block-character appearances. No new human voice recording is used."
+}

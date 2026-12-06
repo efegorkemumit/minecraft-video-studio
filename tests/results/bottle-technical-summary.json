@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "film": {
+    "file": "outputs/satamadigim-sise/satamadigim-sise-tr-1280x720.mp4",
+    "duration": 1079.938,
+    "bytes": 180896786,
+    "sha256": "f0090c8c122dfb9a98fb85d90f108e4b77676c21482219a307f812e5806b57c9",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "chapters": 9
+  },
+  "horizontal_chapters": [
+    {
+      "chapter": 1,
+      "duration": 123.291667,
+      "bytes": 21872956,
+      "sha256": "c93009c0e9a4af3bc670365af5f503a76f5326ab75b199abff7ec199cf94be2c"
+    },
+    {
+      "chapter": 2,
+      "duration": 135.083333,
+      "bytes": 22122354,
+      "sha256": "0fb5056f695741ecf2bfbb3605b8049f803c6d5b28ded95f97cbecee7dc5eef2"
+    },
+    {
+      "chapter": 3,
+      "duration": 124.041667,
+      "bytes": 20006537,
+      "sha256": "1681a3f38d088fc03f5ac93ba5c9985f3880d20bcf67eae023e9e90673bf2883"
+    },
+    {
+      "chapter": 4,
+      "duration": 116.541667,
+      "bytes": 19455453,
+      "sha256": "57195230a979d2e794b8197bb5f2f6e8aeccd0a12b789a79cb8cca887c9a1ccd"
+    },
+    {
+      "chapter": 5,
+      "duration": 109.916667,
+      "bytes": 20543529,
+      "sha256": "75b2dae95b4555d3f7db9c3be1ef06a7ba6db92ca28cdab9515c8f740fc323ac"
+    },
+    {
+      "chapter": 6,
+      "duration": 125.541667,
+      "bytes": 20646107,
+      "sha256": "22e9d042ddbc4f8e6831c28f133b9ab5794bceaab075d767b90edfaa02ef2ee5"
+    },
+    {
+      "chapter": 7,
+      "duration": 116.083333,
+      "bytes": 21154993,
+      "sha256": "ef2b7e698ad1bea2f953a77c5e23efc9c5e55fe6a4951cf72c79a7014b7266b0"
+    },
+    {
+      "chapter": 8,
+      "duration": 113.625,
+      "bytes": 17236031,
+      "sha256": "e085e77966993af4493059c8ef081a71703fb3c7866fafce066c95a872cf36b9"
+    },
+    {
+      "chapter": 9,
+      "duration": 115.791667,
+      "bytes": 17826997,
+      "sha256": "4b9ffed3aab3f39fd40e83bf9d9b6f6ac5db99f4528c4830d1593cd6ddc7bf6a"
+    }
+  ],
+  "vertical_parts": [
+    {
+      "part": 1,
+      "duration": 123.291667,
+      "bytes": 40832028,
+      "sha256": "30b5e23b2532c70aabdf759a5f2d5a6572477077ea9d9ce3ec9dccfd571427f2"
+    },
+    {
+      "part": 2,
+      "duration": 135.083333,
+      "bytes": 42282784,
+      "sha256": "24ba00633e2adda8345da552ed43c75eac06347649b6c531d8f473f7396210b5"
+    },
+    {
+      "part": 3,
+      "duration": 124.041667,
+      "bytes": 37191495,
+      "sha256": "7e685e27f641cb110af08377071a72d5233dfa0513c8bf36345076acbf5e7393"
+    },
+    {
+      "part": 4,
+      "duration": 116.541667,
+      "bytes": 37178708,
+      "sha256": "e7290047c90d09573844b831b17c27cd2dff0fa11b7238c95b398f9985474d80"
+    },
+    {
+      "part": 5,
+      "duration": 109.916667,
+      "bytes": 37084459,
+      "sha256": "b1c649a20beca06ae490a162d59722e3cd1340d209222bb862c1f2a599cf1fd1"
+    },
+    {
+      "part": 6,
+      "duration": 125.541667,
+      "bytes": 38311943,
+      "sha256": "79b4991f3d3fbb13f110b3f46bd9ceac1fdee3fc819724e03c35de9bda64ee93"
+    },
+    {
+      "part": 7,
+      "duration": 116.083333,
+      "bytes": 39397161,
+      "sha256": "d7b2092b7bdf55fbe067cb3535a0b5e1dbd3fa5d885db35d6ce9f7ac481ceb3b"
+    },
+    {
+      "part": 8,
+      "duration": 113.625,
+      "bytes": 34454396,
+      "sha256": "7254f8772d39a40efea85a7beceb590b9ebe15e25436f862a6c4ff17cd6acf77"
+    },
+    {
+      "part": 9,
+      "duration": 115.791667,
+      "bytes": 35114708,
+      "sha256": "84ef75a6f5d5a71da02cd7d4b3b8a825fd251d9ce938701d40e5c292d3715454"
+    }
+  ],
+  "checks": "All 19 media files have passed full decode, metadata, SHA256 and duration checks. No listening or continuous visual review is implied."
+}

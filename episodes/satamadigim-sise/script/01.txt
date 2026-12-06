@@ -1,0 +1,16 @@
+anlatici|shed|wide|still|Kasabanın en eski dükkânında, tozlu rafların arasında yeşil bir şişe duruyordu. Mert onu görür görmez camın içindeki ışığın hareket ettiğini fark etti.
+duru|shed|close|worried|Mert, elini çek. Işık içeride yürüyormuş gibi. Bir eşyanın bize bakması hiç normal değil.
+mert|shed|close|question|Sadece şişe bu. Belki içine parlayan taş koymuşlardır. Hem şu etikette dilek yazıyor.
+satici|shed|medium|talk|Taş değil. Sahibini dinleyen bir varlık. Dilediğin evi, altını, sağlığı verebilir. Ama fiyatını bilmeden dokunma.
+anlatici|shed|wide|still|Satıcı şişeyi masaya koydu. Camın gölgesi, ışığın ters yönüne doğru uzandı. Duru kapıya baktı; Mert gözlerini şişeden ayıramadı.
+satici|shed|close|talk|Ben onu altmış dört altına aldım. Sana otuz iki altına satacağım. Daha fazlasını verirsen geri döner.
+mert|shed|close|question|Yarısını istemen garip. Dilekleri gerçekten veriyorsa, onu niçin elinden çıkarmaya çalışıyorsun?
+satici|shed|close|worried|Çünkü onunla ölürsen ödediğin bedel altın olmaz. Ruhun olur. Kurtulmanın tek yolu, aldığından ucuza satmak.
+duru|shed|close|question|Her satışta fiyat düşüyor. Son alıcı geldiğinde daha ucuz bir para kalmazsa ne olacak?
+satici|shed|close|talk|İşte bu yüzden kimse uzun süre yanında tutmuyor. İnanmıyorsan masadaki kırık saati dile. Hemen çalışsın.
+mert|shed|close|determined|Saat yeniden çalışsın. Şimdi.
+anlatici|shed|close|still|Akreple yelkovan birden dönmeye başladı. Masada görünmeyen biri parmağını cama vurmuş gibi ince bir ses duyuldu.
+duru|shed|close|worried|Gördün mü? Gerçek. Şimdi çıkalım; bu kanıta sahip olmamız yeterli.
+mert|shed|close|talk|Otuz iki altına alırım. Yalnız bir dilek. Sonra da yirmi altına satarım. Hesabı basit.
+satici|shed|close|talk|Dileğin basit olabilir, genç adam. Sonucunun ne olacağını kimse sana anlatamaz.
+anlatici|town|wide|still|Mert paraları masaya bıraktı. Satıcı ilk kez rahat nefes aldı. Duru ise şişeyi taşıyan Mert'in avucunda kıpırdayan gölgeyi izledi.

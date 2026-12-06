@@ -1,0 +1,127 @@
+{
+  "file": "sise-04-tr-tr-1280x720.mp4",
+  "sha256": "57195230a979d2e794b8197bb5f2f6e8aeccd0a12b789a79cb8cca887c9a1ccd",
+  "full_decode": true,
+  "frames": 2797,
+  "duration": 116.541667,
+  "width": 1280,
+  "height": 720,
+  "fps": "24/1",
+  "audio_duration": 116.541667,
+  "source_duration": 116.54166666666667,
+  "shot_count": 15,
+  "shots": [
+    {
+      "shot": "shot-001",
+      "frames": 224,
+      "sha256": "938cd921cf8da6dd67a12c2dd18ab2c7eb2511cf72aa10caeb9f1d242674eb6a",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-001/video.mp4"
+    },
+    {
+      "shot": "shot-002",
+      "frames": 188,
+      "sha256": "cdd22d7b0fd3e7a1f287799cf10d82ea15ed031e9e8eb4b8deb4daa78a7cfc5a",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-002/video.mp4"
+    },
+    {
+      "shot": "shot-003",
+      "frames": 150,
+      "sha256": "e981fd928c4a14c8d0c88935c1c3d0600749320369daa8d3d957349086df3952",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-003/video.mp4"
+    },
+    {
+      "shot": "shot-004",
+      "frames": 202,
+      "sha256": "52c16f5ce26c562c5e41aa00bc4bd120d4ece97e297dd563a4461fffe080873a",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-004/video.mp4"
+    },
+    {
+      "shot": "shot-005",
+      "frames": 199,
+      "sha256": "060fe82acd7f1e6020c903c1d8e0e816d81d7b1de878f1091430b12e6b4b0476",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-005/video.mp4"
+    },
+    {
+      "shot": "shot-006",
+      "frames": 223,
+      "sha256": "a1fe9756cd7932bc5ad78474c3cee6562263b65c8d60bd6f6756d7f8ba6879af",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-006/video.mp4"
+    },
+    {
+      "shot": "shot-007",
+      "frames": 119,
+      "sha256": "08ad0961e00590addb1048d443535f3f2118a43922a6cda727d3debb5cfb36f1",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-007/video.mp4"
+    },
+    {
+      "shot": "shot-008",
+      "frames": 188,
+      "sha256": "ce1423b472da2e76c2a97dcb4f3fada8fb0338b2dc991c8d01505cbe0a866ae9",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-008/video.mp4"
+    },
+    {
+      "shot": "shot-009",
+      "frames": 211,
+      "sha256": "0b761dea3f91ccf08ec7b5d4b2250fce20fb676c0acc430e415aa27c72df7504",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-009/video.mp4"
+    },
+    {
+      "shot": "shot-010",
+      "frames": 139,
+      "sha256": "853b86610b414bc9518ace4764dd13679e7cb04ccd87afc2abe8d6167fa4eb77",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-010/video.mp4"
+    },
+    {
+      "shot": "shot-011",
+      "frames": 196,
+      "sha256": "156be21c85dd9b15416fb6ca020d297352480bc462569bd1b40fe71358317dc7",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-011/video.mp4"
+    },
+    {
+      "shot": "shot-012",
+      "frames": 223,
+      "sha256": "79b4dac6f3504688a56c01a12f90e7ba6851a47c8cabc4b55b0c91b0b7aeceed",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-012/video.mp4"
+    },
+    {
+      "shot": "shot-013",
+      "frames": 139,
+      "sha256": "7ffab8a6cd0bbb1868792a5b99d00402236ea7aec722b6ed771fe78184580ca4",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-013/video.mp4"
+    },
+    {
+      "shot": "shot-014",
+      "frames": 181,
+      "sha256": "c54d498b1cf905949fe5cc3331f5f328e64f6369418f5cf39c178192afbd9f4a",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-014/video.mp4"
+    },
+    {
+      "shot": "shot-015",
+      "frames": 215,
+      "sha256": "177481f416576351cc9cceab196e551d695df36795d633a51e4cc27356fc5a3c",
+      "override": false,
+      "source": "build/sise-04-tr/shots/shot-015/video.mp4"
+    }
+  ],
+  "constant_frame_grid": true,
+  "time_base": "1/30000",
+  "technical": "passed",
+  "visual": "pending",
+  "listening": "not_performed",
+  "other_languages": "not_tested",
+  "one_hour_production": "not_tested"
+}

@@ -1,10 +1,10 @@
 {
   "file": "minecraft-video-studio-kit.zip",
-  "bytes": 331529025,
-  "sha256": "b38552ea416446dd001d407d65a9c5e512adc264ffe0550b5772972a344486b1",
-  "entries": 751,
+  "bytes": 338179689,
+  "sha256": "7922d68521db00a797f2eee1ca7418a201f6071bf755f3f1239fce43b0af71fd",
+  "entries": 891,
   "archive_crc": "passed",
-  "packaged_html_links": 59,
+  "packaged_html_links": 63,
   "includes": "Source renderer, CLI, voices, two projects, editable Blender scenes, rendered scene caches, audio tracks, skills, documentation, final videos and test evidence",
   "excludes": "Blender binary, TTS/ASR runtimes and model weights, full frame cache, one-hour repeated stress MP4",
   "clean_machine_installation": "not_tested"

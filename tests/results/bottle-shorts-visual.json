@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_sampled_frames",
+  "parts": [
+    {
+      "part": 1,
+      "duration": 123.291667,
+      "file": "outputs/satamadigim-sise/shorts/part-01.mp4"
+    },
+    {
+      "part": 2,
+      "duration": 135.083333,
+      "file": "outputs/satamadigim-sise/shorts/part-02.mp4"
+    },
+    {
+      "part": 3,
+      "duration": 124.041667,
+      "file": "outputs/satamadigim-sise/shorts/part-03.mp4"
+    },
+    {
+      "part": 4,
+      "duration": 116.541667,
+      "file": "outputs/satamadigim-sise/shorts/part-04.mp4"
+    },
+    {
+      "part": 5,
+      "duration": 109.916667,
+      "file": "outputs/satamadigim-sise/shorts/part-05.mp4"
+    },
+    {
+      "part": 6,
+      "duration": 125.541667,
+      "file": "outputs/satamadigim-sise/shorts/part-06.mp4"
+    },
+    {
+      "part": 7,
+      "duration": 116.083333,
+      "file": "outputs/satamadigim-sise/shorts/part-07.mp4"
+    },
+    {
+      "part": 8,
+      "duration": 113.625,
+      "file": "outputs/satamadigim-sise/shorts/part-08.mp4"
+    },
+    {
+      "part": 9,
+      "duration": 115.791667,
+      "file": "outputs/satamadigim-sise/shorts/part-09.mp4"
+    }
+  ],
+  "opening_sheet": "tests/results/bottle-shorts-opening.jpg",
+  "middle_sheet": "tests/results/bottle-shorts-middle.jpg",
+  "scope": "Two sampled frames per part; no full-speed viewing or listening",
+  "reviewed_frames": 18,
+  "review_scope": "Opening at 2 seconds and midpoint from each of 9 final Shorts, inspected in two contact sheets; no complete full-speed viewing.",
+  "observation": "Both characters and the bottle remain visible in opening wide frames; close views fill the central square, with blurred top and bottom bands.",
+  "listening": "not_performed"
+}

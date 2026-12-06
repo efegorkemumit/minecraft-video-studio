@@ -1,0 +1,15 @@
+anlatici|living|wide|still|Mert şişeyi evin penceresine koydu. Sabah ışığı camdan geçerken, içinde ince bir gölge yüzüyordu.
+mert|living|close|determined|Hastalığım geçsin. Başka birinin acısına dönüşmeden. Sadece bedenim iyileşsin.
+anlatici|living|medium|still|Bileğindeki leke gözlerinin önünde silindi. Ateşi düştü. Bir an için her şey mümkün göründü.
+duru|living|close|relieved|Nefesin düzeldi. Ellerini göster. Evet, iz kalmamış. Şimdi şişeyi masadan uzaklaştıralım.
+mert|living|close|shocked|Bir bakıra aldım. Bu kasabada yarım bakır yok. Kime satarsam satayım fiyatı düşüremem.
+anlatici|kitchen|wide|still|Mert kapıyı kilitledi. Şişeyi toprağa gömdü. Akşam mutfak masasında aynı şişe yeniden ortaya çıktı.
+mert|kitchen|close|panic|Bunu bahçenin en derin yerine koydum. Kazmayı da üzerine bıraktım. Nasıl benden önce içeri girdi?
+duru|kitchen|close|talk|Satıcı söylemişti. Atınca geri geliyor. Kırarsak da dönebilir. Önce kuralın etrafından değil, içinden geçmeliyiz.
+anlatici|yard|wide|still|Bir sonraki gün Mert şişeyi boş bir sandığa kilitledi. Kilit yerinde kaldı, ama şişe gece yastığının yanında duruyordu.
+mert|bedroom|close|worried|Hiç uyuyamıyorum. Ölümden kurtulmak için aldığım şeyi her sabah elimde buluyorum.
+duru|bedroom|close|determined|Yalnız değilsin. Başka bir para birimi bulabiliriz. Bir bakırın altında değer taşıyan bir yer olmalı.
+anlatici|town|wide|still|Duru eski gemi kayıtlarını inceledi. Uzak limanda, bir bakır karşılığında on küçük kabuk para kullanıldığını öğrendi.
+duru|town|close|talk|Orada dokuz kabuğa satabilirsin. Bizim bir bakırımızdan daha az. Kural bozulmaz.
+mert|town|close|question|Biri alacak mı? Son fiyatı öğrenince kim kendi elini bu camın üzerine koyar?
+anlatici|town|wide|still|Duru cevap vermedi. Ama o gece iki bilet aldı. İkisinin de üzerinde aynı limanın adı yazıyordu.

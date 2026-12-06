@@ -14,7 +14,7 @@ from run_lock import project_lock
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('command',choices=['doctor','validate','speech','audio','preview','render','assemble','review','install'])
+    p.add_argument('command',choices=['doctor','validate','speech','audio','audio-export','preview','render','assemble','review','install'])
     p.add_argument('project',nargs='?',help='Episode slug or project.json; install accepts codex or claude')
     p.add_argument('--shots')
     p.add_argument('--scale',type=float,default=1)
@@ -51,17 +51,18 @@ def main():
     if args.command=='validate':
         print(json.dumps(dict(id=spec['id'],shots=len(spec['shots']),language=spec['language'],status='valid'),indent=2));return
     if args.command in ['preview','render']:
-        cmd=[cfg['blender'],'--background','--python',str(ROOT/'engine/render.py'),'--','--project',str(project),
+        renderer=ROOT/('tools/story_renderer.py' if spec.get('renderer')=='bottle_story_v1' else 'engine/render.py')
+        cmd=[cfg['blender'],'--background','--python',str(renderer),'--','--project',str(project),
              '--scale',str(args.scale),'--samples',str(args.samples)]
         if args.command=='preview':cmd+=['--preview']
         if args.shots:cmd+=['--shots',args.shots]
         if args.force:cmd+=['--force']
     else:
-        tool={'speech':'synthesize.py','audio':'finalize_audio.py','assemble':'assemble.py','review':'review.py'}[args.command]
+        tool={'speech':'synthesize.py','audio':'finalize_audio.py','audio-export':'export_audio.py','assemble':'assemble.py','review':'review.py'}[args.command]
         python=cfg['tts']['python'] if args.command=='speech' else cfg['asr']['python'] if args.command=='audio' else sys.executable
         cmd=[python,str(ROOT/'tools'/tool),str(project)]
         if args.command=='assemble':cmd+=['--samples',str(args.samples)]
-    if args.command in ['render','preview','assemble','speech','audio']:
+    if args.command in ['render','preview','assemble','speech','audio','audio-export']:
         with project_lock(ROOT/'build'/spec['id']/'render.lock'):
             subprocess.run(cmd,cwd=ROOT,check=True)
             if args.command in ['render','preview'] and project.with_name('overrides.json').exists():

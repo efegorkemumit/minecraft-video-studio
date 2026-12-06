@@ -1,0 +1,15 @@
+anlatici|town|wide|still|Limanın iç tarafında denizcilerin toplandığı bir han vardı. Mert oraya girdi. Duru şişeyi çantasının dibinde taşıyordu.
+mert|town|close|talk|Yedi kabuğa mucize satıyoruz. Şartını da saklamıyoruz. Dinlemek isteyenler önce bütün hikâyeyi duysun.
+anlatici|town|wide|still|Çoğu kişi eğlence sandı. Bir denizci, şişeyi görmek için ayağa kalktı. Yaşlıydı, fakat gözleri dikkatle bakıyordu.
+satici|town|medium|question|Dilediğim şey olacak mı? Dönüşüm için sağlam bir gemi istiyorum. Fiyatı gerçekten yalnız yedi kabuk mu?
+duru|town|close|talk|Olabilir. Ama sahipken ölürsen tehlikesi var. Satmak istersen yediden daha azına satman gerekir.
+anlatici|town|medium|still|Denizci uzun süre sustu. Mert ve Duru, onun da herkes gibi kalkıp gideceğini sandılar.
+satici|town|close|talk|Hayatımın çoğu denizde geçti. Korkacağım şeyi biliyorum. Yine de seçimi kendim yapacağım.
+mert|town|close|worried|Seni kandırmak istemiyorum. Bu şişe bir evi verdi. Onun ardından ölüm haberi geldi. Beni iyileştirdi, sonra uykumu aldı.
+satici|town|close|determined|Yeterince anlattın. Yedi kabuk burada. Şişeyi ver.
+anlatici|town|wide|still|Duru şişeyi masaya bıraktı. Denizci kabukları önüne itti. Şişenin gölgesi bir an için iki kişinin elleri arasında kaldı.
+duru|town|close|relieved|Artık bitti mi? Her sabah onu yeniden görmeyeceğim, değil mi?
+mert|town|close|sad|Görmeyeceğiz. Ama adamın başına ne geleceğini bilmiyoruz. Onu şişeyi satmaya yönlendirmeden bırakmak içime sinmiyor.
+anlatici|town|wide|still|Denizci şişeyi paltosuna koyup hana geri döndü. Mert peşinden yürüdü ve elindeki boş kâğıdı masanın üstüne bıraktı.
+mert|town|close|talk|Fikrini değiştirirsen birlikte başka bir alıcı buluruz. Kimseyi tek başına bırakmak istemiyorum.
+satici|town|close|smile|Sözünü duydum. Ama henüz şişeyi geri vermeyeceğim. Önce kendi dileğimi düşünmek istiyorum.

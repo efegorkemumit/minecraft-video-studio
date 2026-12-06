@@ -1,0 +1,15 @@
+anlatici|living|wide|still|Balıkçı odaya girdi ve Mert'ten şişeyi dokuz kabuğa satın almak istedi. Soruları hazırdı; Duru gözlerini kaçırıyordu.
+mert|living|close|question|Dilekleri biliyorsun. Peki ya onu senden daha ucuza alacak birini bulamazsan ne olacağını biliyor musun?
+satici|living|close|talk|Biliyorum. Yine de almak istiyorum. Fiyatı küçük, benim dileğim büyük.
+anlatici|living|medium|still|Mert dokuz kabuğu aldı. Şişeyi balıkçıya uzattığı anda Duru'nun elleri titredi. Balıkçı kapıdan çıkınca Duru onun peşinden yürüdü.
+mert|living|close|relieved|Bitti galiba. Sen neden benimle kalmıyorsun? Balıkçının peşinden nereye gidiyorsun?
+duru|town|close|nervous|Ona söylemem gereken bir şey var. Çarşıda buluşuruz. Lütfen bugün dinlen.
+anlatici|town|wide|still|Duru balıkçıyı dar sokakta yakaladı. Balıkçı, Mert'i incitmeden verdiği sözü tutmuştu. Şişeyi çıkardı; Duru ona sekiz kabuk verdi.
+satici|town|wide|talk|Şişe şimdi senin. Bana bunu neden yaptığını sorma demiştin; ama yüzünden sebebi anlaşılıyor.
+duru|town|close|sad|Mert korkmadan yaşasın istiyorum. Şişeyi yedi kabuğa satacak birini arayacağım. Bana yardım ettiğin için teşekkür ederim.
+anlatici|town|wide|still|Balıkçı uzaklaşınca Duru şişeyi pelerininin altına sakladı. Camın içindeki gölge artık onun adımlarına ayak uyduruyordu.
+mert|town|medium|question|Balıkçı seni tanıyordu. Ve senin cüzdanındaki dokuz kabuk kayıp. Bana gerçeği söyle.
+duru|town|close|sad|Senden şişeyi aldım. O bunu bana sattı. Bunu yapmasaydım onu her sabah yanında görecektin.
+mert|town|close|shocked|Benim korkumu taşımana izin veremezdim. O yüzden bana söylemedin. Şimdi fiyat yedi kabuk oldu.
+anlatici|town|wide|still|İkisi bir süre konuşmadı. Mert ilk kez şişeyi satın aldığı akşamı, Duru'nun kapıya bakışını hatırladı.
+duru|town|close|determined|Bugün kimin haklı olduğunu tartışmayalım. Önce yedi kabuğa alacak birini bulalım. Sonra eve döneriz.
